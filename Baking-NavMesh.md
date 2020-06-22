@@ -7,7 +7,7 @@ Every object you want to be included within the NavMesh baking must be marked as
 ![](https://i.imgur.com/z9Yy8zv.png)
 
 ## Part 2
-When you have marked all desired all objects as static, you can open up the Navigation tab. This should be to the right of the Inspector tab. However, if it's missing, you can find it at Window > AI > Navigation.
+When you have marked all desired all objects as static, you can open up the Navigation tab and press the Bake button. The Navigation tab should be to the right of the Inspector tab. However, if it's missing, you can find it at Window > AI > Navigation.
 
 ![](https://i.imgur.com/CsLttJj.png)
 
