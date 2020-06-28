@@ -55,6 +55,7 @@
 * [Game Kit Controller Integration]
 * [UFPS Integration Tutorial]
 * [RFPS Integration]
+* [Horror FPS Kit Integration]
 
 [Home]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki
 [Example Scenes]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Example-Scenes
@@ -73,6 +74,7 @@
 [RFPS Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/RFPS-Integration-Tutorial
 [UFPS Integration Tutorial]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/UFPS-Integration-Tutorial
 [Game Kit Controller Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Game-Kit-Controller-Integration
+[Horror FPS Kit Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Horror-FPS-Kit-Integration
 [Offensive Abilities]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-Ability-Object#offensive-abilities
 [Support Abilities]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-Ability-Object#support-abilities
 [Summoning Abilities]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-Ability-Object#summoning-abilities
