@@ -19,6 +19,7 @@
    * [Setting up an AI with Ragdoll Deaths]
    * [Creating a Shooter AI]
    * [Using Emerald AI's Built in Object Pool]
+   * [Using the Emerald AI Needs System]
 
 ### Emerald AI Editor
 * [Behaviors and Confidence Levels]
@@ -101,3 +102,4 @@
 [Enabling an AI's Debugging Tools]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Enabling-an-AI's-Debug-Tools
 [Creating a Shooter AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-Shooter-AI
 [Using Emerald AI's Built in Object Pool]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Emerald-AI's-Built-in-Object-Pool
+[Using the Emerald AI Needs System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Emerald-AI-Needs-System
