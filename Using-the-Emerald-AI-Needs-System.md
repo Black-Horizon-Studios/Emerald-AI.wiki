@@ -10,7 +10,7 @@ After an AI has reached its full limit, it will switch to the Dynamic Wander Typ
 Lastly, there is a Gathering Event that is triggered each time an AI successfully collects a resource. This can be used to run custom code to add items to custom inventories or add values to custom variables.
 
 # Using the Emerald AI Needs System
-Before using the Emerald AI Needs System, it is advised that you try out the included demo scene to see how it works. This demo scene can be found by searching for the **AI Gather (Food, Water, Resources, Etc) System Example** scene. Here, you will see a Golem AI wandering around. After its hunger reaches 0, it will search for the specified layer for resources and generate waypoints to the bushes in the scene. After it hunger levels are met, it will begin wandering again.
+Before using the Emerald AI Needs System, it is advised that you try out the included demo scene to see how it works. This demo scene can be found by searching for the **AI Gather (Food, Water, Resources, Etc) System Example** scene. Here, you will see a Golem AI wandering around. After its hunger reaches 0, it will search for the specified layer for resources and generate waypoints to the bushes in the scene. After its hunger levels are met, it will begin wandering again.
 
 ![](https://i.imgur.com/fN8bRVg.png)
 
