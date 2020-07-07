@@ -20,4 +20,8 @@ To use the Needs System, search for the included EmeraldAINeedsSystem script and
 ![](https://i.imgur.com/UGSCznq.png)
 
 ## Step 2
-The Needs System's Editor will explain what every setting does. Your AI should have been through the initial setup process and have at least 1 Idle animation. The Gather Animation Index determines what idle animation plays when your AI arrives at a resource which can be anything such as collecting, drinking, eating, etc.
+The Needs System's Editor will explain what every setting does and is pretty straight forward from this point. Your AI should have been through the initial setup process and have at least 1 Idle animation. The Gather Animation Index determines what idle animation plays when your AI arrives at a resource which can be anything such as collecting, drinking, eating, etc.
+
+For added functionality, users can use Emerald AI's Animation Events for added functionality such as enabling and disabling items or playing sounds at certain frames of the gathering animation like shown below. For more information on this, see the Animation Event tutorial here: [Enable and Disable Interactive Items with Animation Events](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-Animation-Events#enable-and-disable-interactive-items-with-animation-events) 
+
+![](https://camo.githubusercontent.com/420f654b7edce597515db5e4a242a20e297a2f38/68747470733a2f2f692e696d6775722e636f6d2f46324e743774742e676966)
