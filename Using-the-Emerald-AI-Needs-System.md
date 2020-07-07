@@ -20,4 +20,4 @@ To use the Needs System, search for the included EmeraldAINeedsSystem script and
 ![](https://i.imgur.com/UGSCznq.png)
 
 ## Step 2
-The Needs System's Editor will explain what every setting does. Your AI needs to have been through the initial setup process and have at least 1 Idle animation. The Gather Animation Index determines what idle animation plays when your AI arrives at a resource which can be anything such as collecting, drinking, eating, etc.
+The Needs System's Editor will explain what every setting does. Your AI should have been through the initial setup process and have at least 1 Idle animation. The Gather Animation Index determines what idle animation plays when your AI arrives at a resource which can be anything such as collecting, drinking, eating, etc.
