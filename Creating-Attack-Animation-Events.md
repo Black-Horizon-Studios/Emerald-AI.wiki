@@ -15,6 +15,7 @@ This will bring you to the Project tab where the animation's location is. Select
 
 ## Part 3
 When scrolling down within this tab, you will see the Events tab. Click it to expand it which will reveal options to create an Animation Event.
+
 ![](https://i.imgur.com/QiX0Iue.gif)
 
 ## Part 4
