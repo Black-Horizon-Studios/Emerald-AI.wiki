@@ -88,7 +88,7 @@ Abilities are automatically calculated to maximize an AI’s chance at survival.
 ## Summoning Abilities
 ![](https://i.imgur.com/UDQokWI.gif)
 
-Summoning Abilities are abilities that allow the AI to heal them self if their healing threshold is met. Healing can happen instantly or over time. Support abilities outside of healing will come with future updates.
+Summoning Abilities are abilities that allow the AI to summon other AI to assist them in combat.
 
 ### Part 1 
 After you have created an Ability Object, ensure that the Ability Type is set to Summoning. Customize the Ability Name, Description, and Icon as needed.
