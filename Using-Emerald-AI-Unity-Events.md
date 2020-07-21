@@ -7,12 +7,15 @@ The Emerald AI Unity Events can be found on the AI's Settings>Events tab. Here, 
 ![](https://i.imgur.com/mZu6IOY.png)
 
 An empty Emerald AI Unity Event:
+
 ![](https://i.imgur.com/ODl6O2D.png)
 
 Creating a new, unassigned, Emerald AI Unity Event after pressing the + button:
+
 ![](https://i.imgur.com/cyOyoGo.png)
 
 Assigning your AI object as the object reference on the Emerald AI Unity Event:
+
 ![](https://i.imgur.com/FI5K7mN.png)
 
 All available scripts, functions, components, and API on reference object for the Emerald AI Unity Event. An Emerald AI Unity Event is called when the specified event is invoked. In this Event's case, it's called each time the AI is damaged.
