@@ -4,6 +4,7 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.1.
 
 ## 2.4.1
 **Features**
+
 • Redid the AI's Name UI using Unity's UI system instead of the TextMesh system. This allows for further control and more customization.
 
 • Redid the AI's Level UI using Unity's UI system instead of the TextMesh system. This allows for further control and more customization.
