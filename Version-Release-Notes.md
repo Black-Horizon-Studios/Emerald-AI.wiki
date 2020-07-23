@@ -1,7 +1,8 @@
 # Emerald AI Version Release Notes
 Here you can see all of Emerald AI's Release Notes starting from version 2.4.1.
 
-Table of Contents
+## Table of Contents
+
 [https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#241](2.4.1)
 
 ## 2.4.1
