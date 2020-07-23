@@ -5,6 +5,7 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.1.
 ## 2.4.1
 **Features**
 	• Redid the AI's Name UI using Unity's UI system instead of the TextMesh system. This allows for further control and more customization.
+
 	• Redid the AI's Level UI using Unity's UI system instead of the TextMesh system. This allows for further control and more customization.
         • Emerald AI's built-in UI system now supports Rich Text so users can utilize Unity's Markup Format system such as <size=6><color=yellow>AI's Title</color></size> or <b>AI's Name</b> right from within the Emerald AI Editor. This also allows an AI title to be a different color than their name.
 	• A button has been added to the Emerald AI Editor to copy an AI's non-combat movement animations to their combat movement animations, given that they use the same animations, to avoid having to manually reapply the same animations.
