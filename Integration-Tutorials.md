@@ -15,6 +15,7 @@ If you need any help, feel free to send a message on the Emerald AI Support Disc
 * [Game Kit Controller Integration]
 * [UFPS Integration Tutorial]
 * [RFPS Integration]
+* [Horror FPS Kit Integration]
 
 [Invector Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Invector-Integration-Tutorial
 [Integration Tutorials]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Integration-Tutorials
@@ -22,3 +23,4 @@ If you need any help, feel free to send a message on the Emerald AI Support Disc
 [UFPS Integration Tutorial]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/UFPS-Integration-Tutorial
 [Game Kit Controller Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Game-Kit-Controller-Integration
 [Emerald AI on Discord]: (https://discordapp.com/invite/XpWYzjp)
+[Horror FPS Kit Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Horror-FPS-Kit-Integration
