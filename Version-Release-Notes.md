@@ -3,13 +3,8 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.1.
 
 
 ## 2.4.1
-Hey everyone!
 
-Emerald AI 2.4.1 has been submitted and is awaiting approval. I call this update the Quality of Life Update. It addresses all of the bugs users have been having, adds tons of new features to decrease the amount of time it takes to create an AI, and adds some much needed API. This update also replaces AI Name, Title, and Level UI with Unity's UI system instead of using the Text Mesh system which allows for more features and cleaner looking text (There shouldn't be anything users have to do on their end). All of the new features, improvements, and bug fixes are detailed below.
-
-This is just one update of many updates to help Emerald AI be the most solid and dependable AI system out there. If you have any requests for future updates or improvements, feel free to let me know.
-
-Features
+**Features**
 * Redid the AI's Name UI using Unity's UI system instead of the TextMesh system. This allows for further control and more customization.
 * Redid the AI's Level UI using Unity's UI system instead of the TextMesh system. This allows for further control and more customization.
 * Emerald AI's built-in UI system now supports Rich Text so users can utilize Unity's Markup Format system such as <size=6><color=yellow>AI's Title</color></size> or <b>AI's Name</b> right from within the Emerald AI Editor. This also allows an AI title to be a different color than their name.
@@ -42,7 +37,7 @@ Features
 * Added an OnCtricalHitEvent to Emerald AI's Event than that is called when an AI successfully lands a critical hit.
 * Added Critical Hits Sound List to the Sounds tab. Critical hit sounds will play when an AI successfully lands a critical hit when using the Melee Weapon Type. This feature can be disabled by simply leaving the Critical Hits Sounds List empty.
 
-* Bug Fixes
+**Bug Fixes**
 * Fixed an issue where Emerald AI would through incorrect "Missing Death Animation" warning message.
 * Fixed an issue with the First Detected option when using the Line of Sight Detection Type that would not properly detect the target.
 * Fixed an issue that resulted in the AI getting stuck at a speed of 0.05 when generating a destination to enclosed areas such as a room.
@@ -62,7 +57,7 @@ Features
 * Improved use of turning animations when wandering.
 * Improved the Combat Text System's Animation Types' movements so they work with a wider range of camera angles/types.
 
-* New API
+**New API**
 * Added UpdateHealth(int MaxHealth, int CurrentHealth) to EmeraldAIEventsManager to update the AI's Max Health, Current Health, and health bar, if it's enabled
 * Added SearchForClosestTarget() to EmeraldAIEventsManager to search for a new target that's closest to the AI within an its detection radius.
 * Added SearchForRandomTarget() to EmeraldAIEventsManager to search for a new random target that's within an AI's detection radius.
