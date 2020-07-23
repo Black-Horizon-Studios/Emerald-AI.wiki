@@ -58,6 +58,9 @@
 * [RFPS Integration]
 * [Horror FPS Kit Integration]
 
+### Release Notes
+* [Version Release Notes]
+
 [Home]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki
 [Example Scenes]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Example-Scenes
 [Creating a New AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-New-AI
@@ -103,3 +106,4 @@
 [Creating a Shooter AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-Shooter-AI
 [Using Emerald AI's Built in Object Pool]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Emerald-AI's-Built-in-Object-Pool
 [Using the Emerald AI Needs System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Emerald-AI-Needs-System
+[Version Release Notes]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes
