@@ -47,7 +47,7 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.1.
 * Fixed an issue that would sometimes cause AI using Root Motion to stutter when arriving to their destinations.
 * Fixed some scripts that had inconsistent line endings messages.
 * Fixed a bug that caused run attacks to generate damage from stationary attacks.
-* Fixed an issue that would make make run attacks aim towards an incorrect destination.
+* Fixed an issue that would make make run attacks aim towards an incorrect destination, when using Root Motion.
 * Smoothed out transition of AI using Root Motion when transitioning between idling and moving animations.
 * Updated Ability Object editor so it properly serializes to allow undo and redo to work. This also allows changes to mark the scene as dirty, which could have lead to changes not being saved to Ability Objects.
 * Made the new default Behavior Type Aggressive when setting up a new AI since most users use this setting. This will help make things easier for newer users in case it's missed.
