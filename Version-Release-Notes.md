@@ -1,6 +1,7 @@
 # Emerald AI Version Release Notes
 Here you can see all of Emerald AI's Release Notes starting from version 2.4.1.
 
+Table of Contents
 
 ## 2.4.1
 
