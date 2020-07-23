@@ -75,3 +75,45 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.1.
 * Added RotateAIAwayFromPosition(Vector3 TargetPosition, int Duration) to EmeraldAIEventsManager. An alternative to RotateAIAwayFromTarget if for some reason a Transform can't be used. If a Duration of -1 is used, the length will be indefinite and can be canceled with CancelRotateAIAwayFromPosition().
 * Added CancelRotateAIAwayFromTarget() to EmeraldAIEventsManager to cancel RotateAIAwayFromTarget as explained above.
 * Added CancelRotateAIAwayFromPosition() to EmeraldAIEventsManager to cancel RotateAIAwayFromPosition as explained above.
+
+
+## 2.4.0
+
+**Features**
+* The Completely redesigned faction system has been improved to support as many faction relations as needed so users are no longer capped at 5. This new method also allows factions to be added, removed, and modified during runtime. New faction API has been added to the EmeraldAIEventsManager.
+* Redesigned the player relation system to 3 categories like the faction system; Enemy (An AI will react to the player according to their Behavior Type), Neutral (An AI will need to be hit by the player to react to their Behavior Type), and Friendly (An AI will not react to the player, even if they are damaged by them)
+* Added OnKillTargetEvent Emerald AI Unity Event to the Emerald AI Editor. 
+* Added OnDoDamageEvent Emerald AI Unity Event to the Emerald AI Editor. 
+* Put the faction options in its own tab called Faction Options to keep the Detection Options section less cluttered.
+* Added a Random option to the Target Picking setting. This allows an AI to pick a random  targets from all available targets within an AI's detection radius upon entering combat. This helps the AI target picking to feel more dynamic and less precise so the same, most logical target, isn’t always picked.
+* Included a few more example systems such as damage AI by collision, another damage AI example system limiting the damage to customizable angle, a test event script that can be used to debug logs Emerald AI Unity Events.
+* New documentation - All Emerald AI documentation has been moved to the Official Emerald AI Wiki site. This site is better formatted so much more information can be covered. 
+
+**Additional Animations**
+Animations have been increased to the following. This brings the total up to about 100 usable animations. Note: This requires all Animator Controllers to be regenerated to utilize new animations.
+* 6 Melee Hit Animations, up from 3
+* 6 Melee Attack Animations, up from 3
+* 6 Melee Death Animations, up from 3
+* 6 Ranged Hit Animations, up from 3
+* 6 Ranged Attack Animations, up from 3
+* 6 Ranged Death Animations, up from 3
+* 6 Hit (non-combat) Animations, up from 3
+* 6 Idle Animations, up from 3
+* 10 Emote Animations, up from 3
+
+
+**Fixes**
+* Fixed an issue with the GUILayout.SelectionGrid buttons' height in the Emerald AI editor and Unity 2019.3+
+* Fixed block angle calculations to be more accurate.
+* Fixed an issue that didn't allow ranged AI to move to their target when having low attack speed (near 0).
+* Fixed an issue that allowed a Cautious AI to play its warning animation while attempting to move to its wandering destination.
+* Fixed a rare issue that didn't allow the Animator Controller Updater to update some animations accurately.
+* Fixed the issue "ArgumentException: UnpackPrefabInstance must be called with a Prefab instance." that happened with newer version of Unity when using the Emerald AI Setup Manager and a non-prefab object.
+* Fixed an issue that applied the wrong speed settings to an AI's Backup state when using the Both Weapon Type setting.
+* Fixed an issue that allowed an AI to play a blocking sound if they were blocking than transitioning to its turn animations.
+* Fixed an issue that allowed an AI to get stuck in the SeachForTarget function for a few seconds when sometimes switching between targets.
+* Fixed a few Emerald AI console warning messages that happened even when the proper animations and animation events were applied. 
+* Fixed an issue that caused the AI's look at feature to glitch when no targets were left and it was transitioning back to its default look at position.
+* Fixed an issue that made AI walk or run slow when using Root Motion movement type (This was related to the Rigidbody Component and some newer versions of Unity)
+* Removed the Rigidbody component from the Emerald AI system as it is no longer needed and caused issues with the Animator Controller in some newer versions of Unity.
+Improved the AI's look at feature to be smoother and more responsive when switching between targets.
