@@ -60,6 +60,8 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.0.
 * Reduced capped Attack Distance from 1.5 to 0.5 within the Emerald AI Editor as some users were needing this value to be lower.
 * Improved use of turning animations when wandering.
 * Improved the Combat Text System's Animation Types' movements so they work with a wider range of camera angles/types.
+* Added a warning message to the Emerald AI Editor to create a Melee Run Attack if it's enabled and the Melee Run Attack List is empty.
+* Base Combat Text height is now based off of an AI's Hit Transform.
 
 **New API**
 * Added UpdateHealth(int MaxHealth, int CurrentHealth) to EmeraldAIEventsManager to update the AI's Max Health, Current Health, and health bar, if it's enabled
