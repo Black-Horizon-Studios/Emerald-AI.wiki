@@ -4,6 +4,7 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.1.
 ## Table of Contents
 
 [2.4.1](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#241)
+
 [2.4.0](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#240)
 
 ## 2.4.1
