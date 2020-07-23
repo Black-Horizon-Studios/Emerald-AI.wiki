@@ -4,11 +4,10 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.1.
 
 ## 2.4.1
 **Features**
-	• Redid the AI's Name UI using Unity's UI system instead of the TextMesh system. This allows for further control and more customization.
-
-	• Redid the AI's Level UI using Unity's UI system instead of the TextMesh system. This allows for further control and more customization.
-        • Emerald AI's built-in UI system now supports Rich Text so users can utilize Unity's Markup Format system such as <size=6><color=yellow>AI's Title</color></size> or <b>AI's Name</b> right from within the Emerald AI Editor. This also allows an AI title to be a different color than their name.
-	• A button has been added to the Emerald AI Editor to copy an AI's non-combat movement animations to their combat movement animations, given that they use the same animations, to avoid having to manually reapply the same animations.
+• Redid the AI's Name UI using Unity's UI system instead of the TextMesh system. This allows for further control and more customization.
+• Redid the AI's Level UI using Unity's UI system instead of the TextMesh system. This allows for further control and more customization.
+• Emerald AI's built-in UI system now supports Rich Text so users can utilize Unity's Markup Format system such as <size=6><color=yellow>AI's Title</color></size> or <b>AI's Name</b> right from within the Emerald AI Editor. This also allows an AI title to be a different color than their name.
+• A button has been added to the Emerald AI Editor to copy an AI's non-combat movement animations to their combat movement animations, given that they use the same animations, to avoid having to manually reapply the same animations.
 	• A button has been added to the Emerald AI Editor to check for any needed missing animations, while in the Unity Editor, and debug all missing animations to the Unity Console.
 	• A button has been added to the Emerald AI Editor to take users to a tutorial for creating and using Attack Sounds. Since they are done through Animation Events, this often lead to confusion on how they were created. Clarification has also been added that Attack Sounds use Animation Events and do not automatically play.
 	• A button has been added to the Emerald AI Editor to take users to a tutorial for creating and using Death Sounds (When using death animations). Since they are done through Animation Events, this often lead to confusion on how they were created. Clarification has also been added that Death Sounds (When using death animation) use Animation Events and do not automatically play.
