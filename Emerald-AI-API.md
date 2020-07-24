@@ -70,7 +70,7 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
    * [UpdateUIHealthBarBackgroundColor](#UpdateUIHealthBarBackgroundColor)
    * [UpdateUINameColor](#UpdateUINameColor)
    * [UpdateUINameText](#UpdateUINameText)
-
+   * [UpdateHealth](#UpdateHealth)
 
 ***
 
@@ -700,6 +700,14 @@ EventsManager.UpdateUINameColor(Color NewColor)
 Updates the AI's Name text
 ```c#
 EventsManager.UpdateUINameText(string NewName)
+```
+
+***
+
+### UpdateHealth
+Updates the AI's Max Health, Current Health, and health bar if it's enabled.
+```c#
+EventsManager.UpdateHealth(int MaxHealth, int CurrentHealth)
 ```
 
 ***
