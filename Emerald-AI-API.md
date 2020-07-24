@@ -389,6 +389,70 @@ EventsManager.CompanionGuardPosition(Vector3 PositionToGuard)
 
 ***
 
+### RotateAITowardsTarget
+Rotates the AI towards the specified target that utilizes the AI's turning animations. The angle in which the AI will stop rotating is based off of an AI's Turning Angle set within the Emerald AI editor. This will also stop the AI's movement for the Duration parameter. If a Duration of -1 is used, the duration period will be indefinite and can be canceled with CancelRotateAITowardsTarget().
+```c#
+EventsManager.RotateAITowardsTarget(Transform Target, int Duration)
+```
+
+***
+
+### CancelRotateAITowardsTarget
+Cancels the indefinite rotation towards the target after RotateAITowardsTarget has been called.
+```c#
+EventsManager.CancelRotateAITowardsTarget()
+```
+
+***
+
+### RotateAITowardsPosition
+Rotates the AI towards the specified position that utilizes the AI's turning animations. The angle in which the AI will stop rotating is based off of an AI's Turning Angle set within the Emerald AI editor. This will also stop the AI's movement for the Duration parameter. If a Duration of -1 is used, the duration period will be indefinite and can be canceled with CancelRotateAITowardsPosition().
+```c#
+EventsManager.RotateAITowardsPosition(Vector3 TargetPosition, int Duration)
+```
+
+***
+
+### CancelRotateAITowardsPosition
+Cancels the indefinite rotation towards the Position after RotateAITowardsPosition has been called.
+```c#
+EventsManager.CancelRotateAITowardsPosition()
+```
+
+***
+
+### RotateAIAwayFromTarget
+ Rotates the AI away from the specified target that utilizes the AI's turning animations. The angle in which the AI will stop rotating is based off of an AI's Turning Angle set within the Emerald AI editor. This will also stop the AI's movement for the Duration parameter. If a Duration of -1 is used, the duration period will be indefinite and can be canceled with CancelRotateAIAwayFromTarget().
+```c#
+EventsManager.RotateAIAwayFromTarget(Transform Target, int Duration)
+```
+
+***
+
+### CancelRotateAIAwayFromTarget
+Cancels the indefinite rotation away from the target after RotateAIAwayFromTarget has been called.
+```c#
+EventsManager.CancelRotateAIAwayFromTarget()
+```
+
+***
+
+### RotateAIAwayFromPosition
+Rotates the AI away from the specified position that utilizes the AI's turning animations. The angle in which the AI will stop rotating is based off of an AI's Turning Angle set within the Emerald AI editor. This will also stop the AI's movement for the Duration parameter. If a Duration of -1 is used, the duration period will be indefinite and can be canceled with CancelRotateAIAwayFromPosition().
+```c#
+EventsManager.RotateAIAwayFromPosition(Transform Target, int Duration)
+```
+
+***
+
+### CancelRotateAIAwayFromPosition
+Cancels the indefinite rotation away from the position after RotateAIAwayFromPosition has been called.
+```c#
+EventsManager.CancelRotateAIAwayFromPosition()
+```
+
+***
+
 
 &nbsp;
 
