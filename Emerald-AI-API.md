@@ -22,6 +22,8 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
    * [SearchForClosestTarget](#SearchForClosestTarget)
    * [SearchForRandomTarget](#SearchForRandomTarget)
    * [FleeFromTarget](#FleeFromTarget)
+   * [UpdateAIMeleeDamage](#UpdateAIMeleeDamage)
+   * [UpdateAIAttackSpeed](#UpdateAIAttackSpeed)
 * [Movement  Destination API](#Movement--Destination-API)
    * [UpdateDynamicWanderPosition](#UpdateDynamicWanderPosition)
    * [SetDynamicWanderPosition](#SetDynamicWanderPosition)
@@ -335,6 +337,22 @@ EventsManager.SearchForClosestTarget()
 Makes an AI flee from the specified target by overiding their behavior and confidence levels.
 ```c#
 EventsManager.FleeFromTarget(Transform FleeTarget)
+```
+
+***
+
+### UpdateAIMeleeDamage
+Updates the AI's Min and Max Melee Damage using the sent Melee Attack Number from the AI's Melee Attack List starting from 1. If the attack is not using randomized damage, the Min Damage will be used.
+```c#
+EventsManager.UpdateAIMeleeDamage(int MeleeAttackNumber, int MinDamage, int MaxDamage)
+```
+
+***
+
+### UpdateAIAttackSpeed
+Updates the AI's Minimum and Maximum Attack Speed.
+```c#
+EventsManager.UpdateAIAttackSpeed (int MinAttackSpeed, int MaxAttackSpeed)
 ```
 
 ***
