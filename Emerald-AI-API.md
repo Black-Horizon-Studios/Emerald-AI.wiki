@@ -19,6 +19,9 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
    * [AddFactionRelation](#AddFactionRelation)
    * [GetAIRelation](#GetAIRelation)
    * [GetPlayerRelation](#GetPlayerRelation)
+   * [SearchForClosestTarget](#SearchForClosestTarget)
+   * [SearchForRandomTarget](#SearchForRandomTarget)
+   * [FleeFromTarget](#FleeFromTarget)
 * [Movement  Destination API](#Movement--Destination-API)
    * [UpdateDynamicWanderPosition](#UpdateDynamicWanderPosition)
    * [SetDynamicWanderPosition](#SetDynamicWanderPosition)
@@ -308,6 +311,30 @@ EventsManager.ClearTarget(true);
 Tames the AI to become the Target object’s companion. Note: The tameable AI must have a Cautious Behavior Type and a Brave or Foolhardy Confidence Type. The AI must be tamed before the AI turns Aggressive to be successful.
 ```c#
 EventsManager.TameAI(Transform Target)
+```
+
+***
+
+### SearchForClosestTarget
+Searches for a new target within the AI's Attacking Range closest to the AI.
+```c#
+EventsManager.SearchForClosestTarget()
+```
+
+***
+
+### SearchForRandomTarget
+Searches for a new random target within the AI's Attacking Range.
+```c#
+EventsManager.SearchForClosestTarget()
+```
+
+***
+
+### FleeFromTarget
+Makes an AI flee from the specified target by overiding their behavior and confidence levels.
+```c#
+EventsManager.FleeFromTarget(Transform FleeTarget)
 ```
 
 ***
