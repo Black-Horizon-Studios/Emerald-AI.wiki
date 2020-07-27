@@ -36,4 +36,6 @@ After you have applied all needed animation, you can generate your AI's Animator
 After saving your Animator Controller, the generate process will finalize. This generates an Animator Controller using all of the animations you applied with the correct parameters and states Emerald AI needs. Now, each time you apply animations  to AI, your Animator Controller will automatically be updated so there's no need to regenerate it. If you haven't already done so, you will need to add attack animation events to your AI's attack animations. This can be found with the [Creating Attack Animation Events](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-Attack-Animation-Events) section.
 
 ## Step 6
-If your AI are using Root Motion animations, you will need to 
+If your AI are using Root Motion animations, you will need to set your AI's Movement Type to Root Motion. This allows the animation's movement to move your AI instead of the Nav Mesh Agent component. Not doing this can result in your AI's animations not functioning or moving correctly.
+
+![](https://i.imgur.com/2UsHKd6.png)
