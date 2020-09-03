@@ -1,5 +1,5 @@
 # Emerald AI Integration
-Integration with Emerald AI and Horror FPS Kit is provided by the developer of Horror FPS Kit. 
+Integration with Emerald AI and Horror FPS Kit is provided by the developer of Horror FPS Kit, the video tutorial can be found below. 
 
 Here are their instructions:
 
