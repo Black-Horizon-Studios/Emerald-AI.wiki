@@ -1,14 +1,8 @@
 # Emerald AI Integration
 Integration with Emerald AI and Horror FPS Kit is provided by the developer of Horror FPS Kit, the video tutorial can be found below. 
 
-Here are their instructions:
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=iX5voeju3MQ
+" target="_blank"><img src="http://img.youtube.com/vi/iX5voeju3MQ/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="440" height="280" border="10" /></a>
 
-1. Open an empty scene and import Emerald AI first and then Horror FPS KIT.
-2. Go to Horror FPS KIT\HFPS Assets\Content\Scripts\Core\Examples and
-unzip the EmeraldAI.zip package.
-3. Replace default EmeraldAIPlayerDamage.cs script with an extracted version.
-If the script already contains the DamageHFPSPlayer() function, uncomment it
-and skip this step.
-4. Move EmeralAISendDamage.cs script right after the enemy EmeraldAISystem
-script.
-5. Follow the Emerald AI instructions and create enemies.
+https://www.youtube.com/watch?v=iX5voeju3MQ
