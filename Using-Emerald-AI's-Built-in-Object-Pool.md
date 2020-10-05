@@ -1,5 +1,5 @@
 # Emerald AI Built-in Object Pool
-Emerald AI has built-in object pooling allowing Emerald AI projectiles and effects to automatically be recycled so they don't have to be instantiated every time they're used. Users can also utilize the object pooling system to spawn custom objects to help improve performance by not always instantiating the object. Objects created with Emerald AI's object pooling need to be despawned and cannot be destroyed using Unity's Destroy(gameObject); code. 
+Emerald AI has built-in object pooling allowing Emerald AI projectiles and effects to automatically be recycled so they don't have to be instantiated every time they're used. Users can also utilize the object pooling system to spawn custom objects and AI to help improve performance by not always instantiating the object. Objects created with Emerald AI's object pooling need to be despawned and cannot be destroyed using Unity's Destroy(gameObject); code. 
 
 **Note:** The ```using EmeraldAI.Utility;``` namespace needs to be added at the top of your script in order for the EmeraldAIObjectPool script to be visible.
 
