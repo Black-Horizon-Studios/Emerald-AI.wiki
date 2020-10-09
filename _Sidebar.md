@@ -20,6 +20,7 @@
    * [Creating a Shooter AI]
    * [Using Emerald AI's Built in Object Pool]
    * [Using the Emerald AI Needs System]
+   * [Using Emerald AI with Crux Spawner]
 
 ### Emerald AI Editor
 * [Behaviors and Confidence Levels]
@@ -107,3 +108,4 @@
 [Using Emerald AI's Built in Object Pool]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Emerald-AI's-Built-in-Object-Pool
 [Using the Emerald AI Needs System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Emerald-AI-Needs-System
 [Version Release Notes]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes
+[Using Emerald AI with Crux Spawner]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Emerald-AI-with-Crux-Spawner
