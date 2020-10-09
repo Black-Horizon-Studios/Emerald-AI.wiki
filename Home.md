@@ -27,6 +27,7 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
    * [Creating a Shooter AI]
    * [Using Emerald AI's Built in Object Pool]
    * [Using the Emerald AI Needs System]
+   * [Using Emerald AI with Crux Spawner]
 
 ### Emerald AI Editor
 * [Behaviors and Confidence Levels]
@@ -108,3 +109,4 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
 [Creating a Shooter AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-Shooter-AI
 [Using Emerald AI's Built in Object Pool]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Emerald-AI's-Built-in-Object-Pool
 [Using the Emerald AI Needs System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Emerald-AI-Needs-System
+[Using Emerald AI with Crux Spawner]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Emerald-AI-with-Crux-Spawner
