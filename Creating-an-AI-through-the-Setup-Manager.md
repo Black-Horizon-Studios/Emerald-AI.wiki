@@ -1,7 +1,7 @@
 # Creating an AI through the Setup Manager
 The Setup Manager allows users to quickly create AI by automating the process of applying all needed settings and components to the selected object. These settings include Emerald AI settings that are applied directly to the created AI. Once an AI has been created, you can adjust the settings as needed.
 
-**Note:** The object that is being used with the Setup Manager must be within the scene to work correctly. After you have created an AI and setup its animations, you can save it as a prefab. **Objects from the Project tab will not work. **
+**Note:** The object that is being used with the Setup Manager must be within the scene to work correctly. After you have created an AI and setup its animations, you can save it as a prefab. **Objects from the Project tab will not work and will result in an error.**
 
 ## Part 1
 To open the Setup Manager, press Ctrl+Shift+E or go to Window>Emerald AI>Setup Manager within Unity.
