@@ -1,0 +1,2 @@
+# Opsive UCC Integration
+Opsive UCC integration is not officially supported and is handled by another user (Magique) who has created an integration guide. This guide can be found here: [Opsive UCC Integration](https://drive.google.com/file/d/1lMJjA6JqG9cGm1BVKAl20kybU0mPq5B7/view)
