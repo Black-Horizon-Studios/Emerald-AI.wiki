@@ -58,6 +58,7 @@
 * [UFPS Integration Tutorial]
 * [RFPS Integration]
 * [Horror FPS Kit Integration]
+* [Opsive UCC Integration]
 
 ### Release Notes
 * [Version Release Notes]
@@ -109,3 +110,4 @@
 [Using the Emerald AI Needs System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Emerald-AI-Needs-System
 [Version Release Notes]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes
 [Using Emerald AI with Crux Spawner]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Emerald-AI-with-Crux-Spawner
+[Opsive UCC Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Opsive-UCC-Integration#opsive-ucc-integration
