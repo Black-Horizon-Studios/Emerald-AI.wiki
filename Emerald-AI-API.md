@@ -328,7 +328,7 @@ EventsManager.SearchForClosestTarget()
 ### SearchForRandomTarget
 Searches for a new random target within the AI's Attacking Range.
 ```c#
-EventsManager.SearchForClosestTarget()
+EventsManager.SearchForRandomTarget()
 ```
 
 ***
