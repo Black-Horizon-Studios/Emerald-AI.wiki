@@ -673,7 +673,7 @@ EventsManager.CreateDroppableWeapon()
 
 # Animation API
 ### PlayEmoteAnimation
-Plays an emote animation according to the Animation Clip parameter. Note: This function will only work if an AI is not in active combat mode. Up to 10 emote animations are supported.
+Plays an emote animation according to the Animation Clip parameter. Up to 10 emote animations are supported.
 ```c#
 EventsManager.PlayEmoteAnimation(int EmoteAnimationID)
 ```
