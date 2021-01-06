@@ -46,6 +46,7 @@
 * [Damaging an AI]
 * [Events Manager API]
    * [General API]
+   * [Movement & Destination API]
    * [Sound API]
    * [Items and Effect API]
    * [Animation API]
@@ -86,7 +87,7 @@
 [Summoning Abilities]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-Ability-Object#summoning-abilities
 [Events Manager API]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#emerald-ai-events-manager-api
 [General API]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#General-API
-[Destination API]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#Movement--Destination-API
+[Movement & Destination API]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#Movement--Destination-API
 [Sound API]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#Sound-API
 [Items and Effect API]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#items--effect-api
 [Animation API]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#animation-api
