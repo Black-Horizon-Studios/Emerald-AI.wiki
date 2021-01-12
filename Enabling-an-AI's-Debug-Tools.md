@@ -3,7 +3,7 @@ Emerald AI features built-in debugging tools for AI that are not behaving as exp
 
 To enable an AI's Debug Tools, go to an AI's Emerald AI editor and navigate to the Docs tab. At the bottom of this tab underneath the Report a Bug button, you will see Enable Debugging. Setting this setting to true will make more options available.
 
-![](https://i.imgur.com/aW6pG4N.png)
+![](https://i.imgur.com/SFCG9cO.png)
 
 The follow table explains what each debugging tool does.
 
