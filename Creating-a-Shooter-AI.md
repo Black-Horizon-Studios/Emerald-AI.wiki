@@ -102,7 +102,7 @@ After you have ensured your AI is using the Humanoid Animation Type, go to your 
 ![](https://i.imgur.com/WV7gL59.png)
 
 ## Step 2
-If you notice your AI's aim is off (when looking at a target), you can adjust the Y Axis Offset setting. This provides a height offset if the aim happens to be too high or too low.
+If you notice your AI's aim is off (when looking at a target), you can adjust the Y Axis Offset setting (located at the bottom of the Head Look Options). This provides a height offset if the aim happens to be too high or too low.
 
 Aim Incorrect (Aiming too high over the target's head)
 ![](https://i.imgur.com/mL66Biw.png)
