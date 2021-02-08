@@ -65,6 +65,8 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
 * [Game Kit Controller Integration]
 * [UFPS Integration Tutorial]
 * [RFPS Integration]
+* [Horror FPS Kit Integration]
+* [Opsive UCC Integration]
 
 [Home]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki
 [Example Scenes]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Example-Scenes
@@ -112,3 +114,5 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
 [Using the Emerald AI Needs System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Emerald-AI-Needs-System
 [Using Emerald AI with Crux Spawner]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Emerald-AI-with-Crux-Spawner
 [Creating a Floating or Hovering AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-that-Hovers-or-Floats#creating-an-ai-that-hovers-or-floats
+[Horror FPS Kit Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Horror-FPS-Kit-Integration
+[Opsive UCC Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Opsive-UCC-Integration#opsive-ucc-integration
