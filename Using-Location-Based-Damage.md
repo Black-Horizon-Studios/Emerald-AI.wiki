@@ -7,7 +7,9 @@ Select the AI you would like to add LBD to and add a LocationBasedDamage script 
 ![](https://i.imgur.com/a7237nm.png)
 
 ## Step 2
-Ensure that your AI has been setup through the Unity Ragdoll Wizard, or a 3rd Party ragdoll tool, so that there are colliders generated for each main bone transform within your AI. Press the Get Colliders button within the LBD editor to automatically get all colliders within the AI. 
+Ensure that your AI has been setup through the Unity Ragdoll Wizard, or a 3rd Party ragdoll tool, so that there are colliders generated for each main bone transform within your AI. Press the Get Colliders button within the LBD editor to automatically get all colliders within the AI. You will then be able to apply a custom modifier to each detected collider within your AI. 
+
+A value of 1 will apply no changes to the damage received. Any multiplier greater than 1 will multiply the damage received by the multiplier of the hit collider. So, for example, if the collider hit gets a base damage of 20 and its multiplier is 5, the AI will receive 100 damage towards the Emerald AI agent's health. Values less than 1 can also be used and will reduce the damage received according to the multiplier. This can be useful for making AI harder to kill or needing to hit a "weak spot" in order to damage the AI.
 
 ![](https://i.imgur.com/XKAoJte.gif)
 
