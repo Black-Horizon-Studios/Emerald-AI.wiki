@@ -29,6 +29,7 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
    * [Using Emerald AI's Built in Object Pool]
    * [Using the Emerald AI Needs System]
    * [Using Emerald AI with Crux Spawner]
+   * [Using Location Based Damage]
 
 ### Emerald AI Editor
 * [Behaviors and Confidence Levels]
@@ -116,3 +117,4 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
 [Creating a Floating or Hovering AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-that-Hovers-or-Floats#creating-an-ai-that-hovers-or-floats
 [Horror FPS Kit Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Horror-FPS-Kit-Integration
 [Opsive UCC Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Opsive-UCC-Integration#opsive-ucc-integration
+[Using Location Based Damage]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Location-Based-Damage
