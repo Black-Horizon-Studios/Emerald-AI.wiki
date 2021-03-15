@@ -25,3 +25,8 @@ if (hit.collider.GetComponent<LocationBasedDamageArea>())
    hit.collider.GetComponent<LocationBasedDamageArea>().DamageArea(DamageAmount, EmeraldAISystem.TargetType.Player, PlayerObject.transform, 400);
 }
 ```
+
+## Step 4
+Ensure that your AI's Death Type is set to Ragdoll (Located under AI's Settings>Combat>Combat Actions) as the AI will need the components within the AI when it dies to create a ragdoll effect. 
+
+![](https://i.imgur.com/eTBoEbW.png)
