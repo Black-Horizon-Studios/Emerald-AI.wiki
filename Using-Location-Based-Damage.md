@@ -4,7 +4,11 @@ Version 2.4.2 adds Location Based Damage (LBD) which allows colliders within an 
 ## Step 1
 Select the AI you would like to add LBD to and add a LocationBasedDamage script by dragging said script onto the AI object or by using the Add Component button at the bottom of the AI within the inspector.
 
+![](https://i.imgur.com/a7237nm.png)
+
 ## Step 2
-Ensure that your AI has been setup through the Unity Ragdoll Wizard, or a 3rd Party ragdoll tool, so that there are colliders generated for each main bone transform within your AI. Press the Get Colliders button within the LBD editor to automatically get all colliders within the AI.
+Ensure that your AI has been setup through the Unity Ragdoll Wizard, or a 3rd Party ragdoll tool, so that there are colliders generated for each main bone transform within your AI. Press the Get Colliders button within the LBD editor to automatically get all colliders within the AI. 
+
+![](https://i.imgur.com/XKAoJte.gif)
 
 ## Step 3
