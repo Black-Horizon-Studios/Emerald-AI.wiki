@@ -19,7 +19,7 @@ Emerald AI agents can automatically detect if an AI target has a LBD component. 
 If you want your player to damage an LBD component, an extra step is required as damaging an LBD component is different than damage the AI itself. To do this, you will need a reference to the AI collider hit, a reference to the LocationBasedDamageArea component, and a call the DamageArea function within the LocationBasedDamageArea component. The DamageArea parameters are the same as the EmeraldAISystem's Damage function to make the process easier.
 
 ```c#
-//Damages an AI based off of the collider hit and its multiplier.
+//Damages an AI based off of the collider hit and its multiplier. In this example, a raycast was used to get a reference to the object hit.
 if (hit.collider.GetComponent<LocationBasedDamageArea>())
 {
    hit.collider.GetComponent<LocationBasedDamageArea>().DamageArea(DamageAmount, EmeraldAISystem.TargetType.Player, PlayerObject.transform, 400);
