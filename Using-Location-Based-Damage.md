@@ -22,7 +22,7 @@ If you want your player to damage an LBD component, an extra step is required as
 //Damages an AI based off of the collider hit and its multiplier. In this example, a raycast was used to get a reference to the object hit.
 if (hit.collider.GetComponent<LocationBasedDamageArea>())
 {
-   hit.collider.GetComponent<LocationBasedDamageArea>().DamageArea(DamageAmount, EmeraldAISystem.TargetType.Player, PlayerObject.transform, 400);
+   hit.collider.GetComponent<LocationBasedDamageArea>().DamageArea(DamageAmount, EmeraldAISystem.TargetType.Player, PlayerTransform, 400);
 }
 ```
 
