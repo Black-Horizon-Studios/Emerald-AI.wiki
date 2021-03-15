@@ -22,6 +22,7 @@
    * [Using Emerald AI's Built in Object Pool]
    * [Using the Emerald AI Needs System]
    * [Using Emerald AI with Crux Spawner]
+   * [Using Location Based Damage]
 
 ### Emerald AI Editor
 * [Behaviors and Confidence Levels]
@@ -114,3 +115,4 @@
 [Using Emerald AI with Crux Spawner]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Emerald-AI-with-Crux-Spawner
 [Opsive UCC Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Opsive-UCC-Integration#opsive-ucc-integration
 [Creating a Floating or Hovering AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-that-Hovers-or-Floats#creating-an-ai-that-hovers-or-floats
+[Using Location Based Damage]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Location-Based-Damage
