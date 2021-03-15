@@ -14,3 +14,14 @@ A value of 1 will apply no changes to the damage received. Any multiplier greate
 ![](https://i.imgur.com/XKAoJte.gif)
 
 ## Step 3
+Emerald AI agents can automatically detect if an AI target has a LBD component. When this happens, the hit AI will be damaged according to the hit collider, its multiplier, and the damage received.
+
+If you want your player to damage an LBD component, an extra step is required as damaging an LBD component is different than damage the AI itself. To do this, you will need a reference to the AI collider hit, a reference to the LocationBasedDamageArea component, and a call the DamageArea function within the LocationBasedDamageArea component. The DamageArea parameters are the same as the EmeraldAISystem's Damage function to make the process easier.
+
+```c#
+//Damages an AI based off of the collider hit and its multiplier.
+if (hit.collider.GetComponent<LocationBasedDamageArea>())
+{
+   hit.collider.GetComponent<LocationBasedDamageArea>().DamageArea(DamageAmount, EmeraldAISystem.TargetType.Player, PlayerObject.transform, 400);
+}
+```
