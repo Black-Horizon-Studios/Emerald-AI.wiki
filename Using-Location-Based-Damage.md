@@ -26,7 +26,7 @@ if (hit.collider.GetComponent<LocationBasedDamageArea>())
 }
 ```
 
-If you would like to create an impact effect at the position the AI's collider is hit, there's a built-in function to do so. All you need to do is use a raycast and pass the hit.point as the CreateImpactEffect Vector3 parameter.
+If you would like to create an impact effect at the position the AI's collider is hit, there's a built-in function to do so. All you need to do is use a raycast and pass the hit.point as the CreateImpactEffect Vector3 parameter. The Impact Effect that is used is based off of the AI hit and its Hit Effect List (Located under AI's Settings>Combat>Hit Effect). Note: Use Hit Effect must be enabled in order to use this feature.
 
 ```c#
 hit.collider.GetComponent<EmeraldAI.LocationBasedDamageArea>().CreateImpactEffect(hit.point);
