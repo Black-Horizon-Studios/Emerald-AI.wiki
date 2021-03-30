@@ -13,6 +13,7 @@ An AI's Hit Transform used for controlling 3 important functionalities.
 
 
 Adjusting the Hit Transform slider will adjust the position of the red gizmo on your AI. This is the point that is used in the above explanations.
+
 ![](https://i.imgur.com/2FgrIdz.gif)
 
 This is used for a variety of functionality so it is important that this stays within your AI's area and its Box Collider.
