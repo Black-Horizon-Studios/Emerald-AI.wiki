@@ -1,5 +1,7 @@
 # Adjusting an AI's Hit Transform
-The Hit Transform setting is located in the AI's Settings>Combat>Combat Actions tab near the bottom. This tab must be open in order to see the Hit Transform gizmo. An AI's Hit Transform used for controlling 3 important functionalities.
+The Hit Transform setting is located under Detection & Tags>Detection Options at the top. This tab must be open in order to see the Hit Transform gizmo. 
+
+An AI's Hit Transform used for controlling 3 important functionalities.
 
 | Usage  | Description |
 | ------------- | ------------- |
