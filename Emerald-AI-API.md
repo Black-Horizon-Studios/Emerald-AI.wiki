@@ -17,6 +17,7 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
    * [TameAI](#TameAI)
    * [SetFactionLevel](#SetFactionLevel)
    * [AddFactionRelation](#AddFactionRelation)
+   * [ChangeFaction](#ChangeFaction)
    * [GetAIRelation](#GetAIRelation)
    * [GetPlayerRelation](#GetPlayerRelation)
    * [SearchForClosestTarget](#SearchForClosestTarget)
@@ -24,6 +25,9 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
    * [FleeFromTarget](#FleeFromTarget)
    * [UpdateAIMeleeDamage](#UpdateAIMeleeDamage)
    * [UpdateAIAttackSpeed](#UpdateAIAttackSpeed)
+   * [CheckForPlayerDetection](#CheckForPlayerDetection)
+   * [DebugLogMessage](#DebugLogMessage)
+   * [GetDistanceFromTarget](#GetDistanceFromTarget)
 * [Movement  Destination API](#Movement--Destination-API)
    * [UpdateDynamicWanderPosition](#UpdateDynamicWanderPosition)
    * [SetDynamicWanderPosition](#SetDynamicWanderPosition)
@@ -238,6 +242,19 @@ EventsManager.SetFactionLevel("Beast", "Friendly");
 
 ***
 
+### ChangeFaction
+Changes the AI's faction. (Note: The FactionName must exists within the Faction Manager's Current Faction list) 
+```c#
+EventsManager.ChangeFaction(string FactionName)
+```
+Example:
+```c#
+//Changes the AI's Faction to Undead
+EventsManager.ChangeFaction("Undead");
+```
+
+***
+
 ### AddFactionRelation
 Adds the Faction and Faction Relation to the AI's Faction Relations List. Note: The faction must exist within the Faction Manager's Current Faction List. 
 ```c#
@@ -353,6 +370,30 @@ EventsManager.UpdateAIMeleeDamage(int MeleeAttackNumber, int MinDamage, int MaxD
 Updates the AI's Minimum and Maximum Attack Speed.
 ```c#
 EventsManager.UpdateAIAttackSpeed (int MinAttackSpeed, int MaxAttackSpeed)
+```
+
+***
+
+### CheckForPlayerDetection
+Checks to see if the player is currently within the AI's detection radius by returning true or false.
+```c#
+EventsManager.CheckForPlayerDetection();
+```
+
+***
+
+### DebugLogMessage
+Debug logs a message to the Unity Console for testing purposes.
+```c#
+EventsManager.DebugLogMessage(string Message);
+```
+
+***
+
+### GetDistanceFromTarget
+Returns the current distance between the AI and their current target (Returns -1 if the Current Target is null).
+```c#
+EventsManager.GetDistanceFromTarget();
 ```
 
 ***
