@@ -133,12 +133,12 @@ Added ReturnToDefaultState to Emerald AI's API that sets an AI back to its wande
 
 ## 2.4.0.1
 Additions
-• Added GetAIRelation(EmeraldAISystem EmeraldTarget) to the EmeraldAIEventsManager to get an AI's current relation to the EmeraldTarget relation.
-• Added GetPlayerRelation() to the EmeraldAIEventsManager to get an AI's current relation to the player.
+* Added GetAIRelation(EmeraldAISystem EmeraldTarget) to the EmeraldAIEventsManager to get an AI's current relation to the EmeraldTarget relation.
+* Added GetPlayerRelation() to the EmeraldAIEventsManager to get an AI's current relation to the player.
 
 Fixes
-• Fixed an issue with the Run Attack Animation Event warning that would be displayed, even if the proper event was created.
-• Fixed an issue with the Faction Data not syncing or updating newly added factions properly.
+* Fixed an issue with the Run Attack Animation Event warning that would be displayed, even if the proper event was created.
+* Fixed an issue with the Faction Data not syncing or updating newly added factions properly.
 
 
 ## 2.4.0
