@@ -19,7 +19,7 @@ You can use a camera shake effect for wherever you want such as for an event, fo
 EmeraldAI.CameraShake.Instance.ShakeCamera(0.32f, 0.35f);
 ```
 
-An example of the camera shake effect
+An example of the camera shake effect that happens when the player has a critical hit towards the enemy.
 
 ![](https://i.imgur.com/WFxX3vx.gif)
 
