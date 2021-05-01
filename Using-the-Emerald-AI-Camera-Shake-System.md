@@ -20,5 +20,6 @@ EmeraldAI.CameraShake.Instance.ShakeCamera(0.32f, 0.35f);
 ```
 
 An example of the camera shake effect
+
 ![](https://i.imgur.com/WFxX3vx.gif)
 
