@@ -28,6 +28,8 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
    * [CheckForPlayerDetection](#CheckForPlayerDetection)
    * [DebugLogMessage](#DebugLogMessage)
    * [GetDistanceFromTarget](#GetDistanceFromTarget)
+   * [EnableObject](#EnableObject)
+   * [DisableObject](#DisableObject)
 * [Movement  Destination API](#Movement--Destination-API)
    * [UpdateDynamicWanderPosition](#UpdateDynamicWanderPosition)
    * [SetDynamicWanderPosition](#SetDynamicWanderPosition)
@@ -394,6 +396,22 @@ EventsManager.DebugLogMessage(string Message);
 Returns the current distance between the AI and their current target (Returns -1 if the Current Target is null).
 ```c#
 EventsManager.GetDistanceFromTarget();
+```
+
+***
+
+### EnableObject
+Enables the passed gameobject.
+```c#
+EventsManager.EnableObject();
+```
+
+***
+
+### DisableObject
+Disables the passed gameobject.
+```c#
+EventsManager.DisableObject();
 ```
 
 ***
