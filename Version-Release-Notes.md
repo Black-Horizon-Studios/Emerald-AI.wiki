@@ -10,8 +10,8 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.0.
 
 ## 2.4.2.1
 Improvements
-• Added Dynamic Waypoint Wander Layers LayerMask to the Emerald AI Editor (Located under Temperament>Wander Type Settings) to choose which layers will be detected when generating dynamic waypoints. By default, this is set to Everything.
-• Added an error message that's displayed in the Unity Console if an AI has a Faction Relation of Enemy that is also their current Faction as this leads to incorrect target detection.
+* Added Dynamic Waypoint Wander Layers LayerMask to the Emerald AI Editor (Located under Temperament>Wander Type Settings) to choose which layers will be detected when generating dynamic waypoints. By default, this is set to Everything.
+* Added an error message that's displayed in the Unity Console if an AI has a Faction Relation of Enemy that is also their current Faction as this leads to incorrect target detection.
 • Added ChangeFaction to Emerald AI's API that can change an AI's faction, given that it exists in the Faction Manager.
 • Added CheckForPlayerDetection to Emerald AI's API that checks if the player is currently detected within the AI's detection radius.
 • Added DebugLogMessage to Emerald AI's API that allows users to pass a message that's visible within the Unity Console.
