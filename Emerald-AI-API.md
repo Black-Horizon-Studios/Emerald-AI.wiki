@@ -403,7 +403,7 @@ EventsManager.GetDistanceFromTarget();
 ### EnableObject
 Enables the passed gameobject.
 ```c#
-EventsManager.EnableObject();
+EventsManager.EnableObject(GameObject Object);
 ```
 
 ***
@@ -411,7 +411,7 @@ EventsManager.EnableObject();
 ### DisableObject
 Disables the passed gameobject.
 ```c#
-EventsManager.DisableObject();
+EventsManager.DisableObject(GameObject Object);
 ```
 
 ***
