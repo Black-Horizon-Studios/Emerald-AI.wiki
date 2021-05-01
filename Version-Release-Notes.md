@@ -2,9 +2,60 @@
 Here you can see all of Emerald AI's Release Notes starting from version 2.4.0.
 
 ## Table of Contents
-
+* [2.4.2.1](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#2421)
+* [2.4.2](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#242)
+* [2.4.1.1](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#2411)
 * [2.4.1](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#241)
 * [2.4.0](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#240)
+
+## 2.4.2.1
+Improvements
+• Added Dynamic Waypoint Wander Layers LayerMask to the Emerald AI Editor (Located under Temperament>Wander Type Settings) to choose which layers will be detected when generating dynamic waypoints. By default, this is set to Everything.
+• Added an error message that's displayed in the Unity Console if an AI has a Faction Relation of Enemy that is also their current Faction as this leads to incorrect target detection.
+• Added ChangeFaction to Emerald AI's API that can change an AI's faction, given that it exists in the Faction Manager.
+• Added CheckForPlayerDetection to Emerald AI's API that checks if the player is currently detected within the AI's detection radius.
+• Added DebugLogMessage to Emerald AI's API that allows users to pass a message that's visible within the Unity Console.
+• Added GetDistanceFromTarget to Emerald AI's API that gets the distance between the AI and its current target.
+• Reworked the OnAttack event to be OnAttackStart event. This fires an event when the AI's attack animation starts playing. This event often lead to confusion. This rework, along with the addition of OnAttackEnd, should increase functionality and make the two events more clear with what they do. 
+• Added OnAttackEnd event. This fires an event when the AI's attack animation ends playing. Note: This event only works for Melee weapon types.
+	
+Bug Fixes
+• Stopped dynamic waypoints from detecting IsTrigger colliders as they often interfered with generating waypoints reliably. 
+• Fixed an error that would sometimes happen when using the LocationBasedDamage component.
+• Fixed a bug that didn't allow an AI to take damage if it was the child of another object.
+• Fixed an issue that would sometimes happen if there was a rigidbody attached to an AI and the AI was using LocationBasedDamage.
+• Fixed a bug that would sometimes allow an AI's projectiles to collide with its own colliders, when using the LocationBasedDamage component.
+• Fixed a bug that stopped brave AI to not reset their behavior back to brave when returning to their starting position.
+• Updated the description of the Obstruction Ignore Layers setting.
+• Updated the description of the OnStartCombat event.
+
+## 2.4.2
+• Added Location Based Damage which allows colliders within an AI to receive damage and have customizable damage multipliers, such as headshot doing more damage than hits to limbs. This is explained more in-depth here: <a href="https://forum.unity.com/threads/released-emerald-ai-2-4-1-the-ultimate-universal-aaa-quality-ai-solution.336521/page-110#post-6898877">Emerald AI Location Based Damage</a>
+• Improved how the obstruction code works by ignoring all internal colliders. If the detected collider is a child of the target, it is no longer considered obstructed. This issue has lead to a lot of confusion, especially with character controllers that have hidden colliders. 
+• Fixed a bug that didn't allow the Starting Distance Type to work correctly
+• Fixed a bug that didn’t allow an AI to return to their starting position correctly.
+
+## 2.4.1.1
+• Fixed an issue with the Emerald AI editor not being displayed correctly with computers that use Linux
+• Improved the way Emerald AI's Editor width is calculated so they editor scales more evenly and looks better (this goes for all operating systems).
+• Upgraded the minimum version Emerald AI uses to Unity 2018.3 as Unity automatically upgrading the project sometimes caused issues. 
+• Moved all Terrain Layers to proper folders so _TerrainAutoUpgrade isn't present upon importing.
+• Renamed all Terrain Layers.
+• Added Animator Culling Mode to the Emerald AI editor to control an AI's Animator's culling mode from within the Emerald AI editor. By default, this setting is set to Always Animate as Cull Update Transforms typically causes an issue with AI who die off-screen making them freeze in T-pose, when using animation deaths.
+• Added SetPlayerRelation to Emerald AI's API to change an AI's relation with the player during runtime.
+• Added ChangeOffsensiveAbilityObject to Emerald AI's API to change the ability object of the specified index within an AI's Offensive Abilities List.
+• Added ChangeSupportAbilityObject to Emerald AI's API to change the ability object of the specified index within an AI's Support Abilities List.
+• Added ChangeSummoningAbilityObject to Emerald AI's API to change the ability object of the specified index within an AI's Summoning Abilities List.
+• Added GetDistanceFromTarget to Emerald AI's API that returns the current distance between the AI and their current target.
+Added ReturnToDefaultState to Emerald AI's API that sets an AI back to its wandering Default State.
+• Fixed an issue with the Emerald AI editor not being displayed correctly with computers that use Linux.
+• Fixed a bug with Companion and Aggressive AI that would sometimes freeze if they were in combat and their target was destroyed or null.
+• Fixed a bug that would cause an AI to sometimes freeze in T-pose. The typical cause of this issue was when an AI's Animator was set to Cull Update Transforms and an AI would die off-screen.
+• Fixed a bug with the UpdateAIMeleeDamage function within the EmeraldAIEventsManager script.
+• Fixed a bug with the ReachedDestinationEvent that made it sometimes not trigger reliably.
+• Fixed a bug with an AI's projectiles that wouldn't set the projectiles collider radius properly with the first shot.
+• Fixed a bug that didn't allow AI who returned to their starting position, after exceeding the user set distance, to return correctly.
+• Fixed an issue that happened with the Playable Demo scene when updating from certain versions of Unity.
 
 ## 2.4.1
 
@@ -78,6 +129,16 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.0.
 * Added RotateAIAwayFromPosition(Vector3 TargetPosition, int Duration) to EmeraldAIEventsManager. An alternative to RotateAIAwayFromTarget if for some reason a Transform can't be used. If a Duration of -1 is used, the length will be indefinite and can be canceled with CancelRotateAIAwayFromPosition().
 * Added CancelRotateAIAwayFromTarget() to EmeraldAIEventsManager to cancel RotateAIAwayFromTarget as explained above.
 * Added CancelRotateAIAwayFromPosition() to EmeraldAIEventsManager to cancel RotateAIAwayFromPosition as explained above.
+
+
+## 2.4.0.1
+Additions
+• Added GetAIRelation(EmeraldAISystem EmeraldTarget) to the EmeraldAIEventsManager to get an AI's current relation to the EmeraldTarget relation.
+• Added GetPlayerRelation() to the EmeraldAIEventsManager to get an AI's current relation to the player.
+
+Fixes
+• Fixed an issue with the Run Attack Animation Event warning that would be displayed, even if the proper event was created.
+• Fixed an issue with the Faction Data not syncing or updating newly added factions properly.
 
 
 ## 2.4.0
