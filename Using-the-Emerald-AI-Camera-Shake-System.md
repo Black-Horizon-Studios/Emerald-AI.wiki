@@ -1,3 +1,4 @@
+# Using the Emerald AI Camera Shake System
 Emerald AI includes a camera shake system that will fade in and out a shaking effect. The intensity and duration of this can be adjusted. The camera shake system is a separate system from the Emerald AI system.
 
 ## Step 1
