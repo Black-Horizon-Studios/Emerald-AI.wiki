@@ -13,7 +13,7 @@ Next, apply your camera to the Camera Transform of the Camera Shake System.
 ## Step 3
 The camera shake system is now setup and ready to be used. In order for it to trigger a camera shake, you must use a certain line of code. This line of code does everything for you. All you have to do is specify the ShakeTime (the first parameter) and ShakeAmount (the second parameter).
 
-You can use a camera shake effect for wherever you want such as for an event, for critical hits, regular hits, quests, etc. To do this, you simple use the CameraShake function like below.
+You can use a camera shake effect for wherever you want such as for an event, for critical hits, regular hits, quests, etc. To do this, you simple use the CameraShake function like below. Note: The Camera Shake System must be in your scene, with a Camera Transform applied, in order to avoid any errors.
 
 ```c#
 EmeraldAI.CameraShake.Instance.ShakeCamera(0.32f, 0.35f);
