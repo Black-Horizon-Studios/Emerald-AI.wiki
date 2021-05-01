@@ -23,6 +23,7 @@
    * [Using the Emerald AI Needs System]
    * [Using Emerald AI with Crux Spawner]
    * [Using Location Based Damage]
+   * [Using the Emerald AI Camera Shake System]
 
 ### Emerald AI Editor
 * [Behaviors and Confidence Levels]
@@ -116,3 +117,4 @@
 [Opsive UCC Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Opsive-UCC-Integration#opsive-ucc-integration
 [Creating a Floating or Hovering AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-that-Hovers-or-Floats#creating-an-ai-that-hovers-or-floats
 [Using Location Based Damage]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Location-Based-Damage
+[Using the Emerald AI Camera Shake System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Emerald-AI-Camera-Shake-System#using-the-emerald-ai-camera-shake-system
