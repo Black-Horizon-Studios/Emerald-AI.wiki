@@ -1,6 +1,8 @@
 # Applying an AI's Head Transform
 Applying an AI's head transform is simple and is used for proper target detection. Each AI uses raycasts to detect if targets are objected, for the head look feature, or to detect if a target is within an AI's line of sight. The head transform is used so the raycast is properly calculated from the AI's head for accurate and realistic results.
 
+**Note:** This process can now be handled automatically by pressing the "Auto Find Head Transform" button. If a head transform cannot be found, you can follow the guide below to assign it manually.
+
 ## Step 1
 Find the AI that needs its head transform assigned. Your AI should indicate this within the Emerald AI editor at the top.
 
