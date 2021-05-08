@@ -8,6 +8,7 @@ Find the AI that needs its head transform assigned. Your AI should indicate this
 
 ## Step 2
 Within your AI's bone transforms, find the AI's head transform.
+
 ![](https://i.imgur.com/gLxgpgs.png)
 
 ## Step 3
