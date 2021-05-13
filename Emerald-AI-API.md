@@ -20,6 +20,7 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
    * [ChangeFaction](#ChangeFaction)
    * [GetAIRelation](#GetAIRelation)
    * [GetPlayerRelation](#GetPlayerRelation)
+   * [SetPlayerRelation](#SetPlayerRelation)
    * [SearchForClosestTarget](#SearchForClosestTarget)
    * [SearchForRandomTarget](#SearchForRandomTarget)
    * [FleeFromTarget](#FleeFromTarget)
@@ -284,6 +285,19 @@ Debug.Log(EventsManager.GetAIRelation(EmeraldComponent.TargetEmerald));
 ***
 
 ### GetPlayerRelation
+Returns the relation of this AI and the player.
+```c#
+EventsManager.SetPlayerRelation()
+```
+Example:
+```c#
+//Sets the relation of the player and this AI to Enemy.
+EventsManager.SetPlayerRelation(EmeraldAISystem.PlayerFactionClass.RelationType.Enemy);
+```
+
+***
+
+### SetPlayerRelation
 Returns the relation of the EmeraldTarget with this AI.
 ```c#
 EventsManager.GetPlayerRelation()
