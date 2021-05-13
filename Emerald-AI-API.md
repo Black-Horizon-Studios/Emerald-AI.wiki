@@ -284,7 +284,7 @@ Debug.Log(EventsManager.GetAIRelation(EmeraldComponent.TargetEmerald));
 
 ***
 
-### GetPlayerRelation
+### SetPlayerRelation
 Returns the relation of this AI and the player.
 ```c#
 EventsManager.SetPlayerRelation()
@@ -297,7 +297,7 @@ EventsManager.SetPlayerRelation(EmeraldAISystem.PlayerFactionClass.RelationType.
 
 ***
 
-### SetPlayerRelation
+### GetPlayerRelation
 Returns the relation of the EmeraldTarget with this AI.
 ```c#
 EventsManager.GetPlayerRelation()
