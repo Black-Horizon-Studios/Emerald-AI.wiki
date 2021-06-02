@@ -695,7 +695,7 @@ EventsManager.DisableAllItems()
 ### EnableWeapon
 Enables the AI's weapon object and plays the AI's equip sound effect, if one is applied.
 ```c#
-EventsManager.EnableWeapon()
+EventsManager.EnableWeapon(string WeaponTypeToEnable)
 ```
 
 ***
@@ -703,7 +703,7 @@ EventsManager.EnableWeapon()
 ### DisableWeapon
 Disables the AI's weapon object and plays the AI's unequip sound effect, if one is applied.
 ```c#
-EventsManager.DisableWeapon()
+EventsManager.DisableWeapon(string WeaponTypeToDisable)
 ```
 
 ***
