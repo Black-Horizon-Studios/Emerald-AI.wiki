@@ -1,7 +1,7 @@
 # The Emerald AI Needs System Explained
 ![](https://i.imgur.com/nmjQKWE.gif)
 
-Emerald AI included a needs system that allows AI to dynamically generate waypoints to resources such as food and water. The Needs System works by efficiently searching for nearby objects of the appropriate layer, when an AI's Current Resource amount reaches 0 (aka it's hungry, thirsty, etc). When this happens, an AI will generate waypoints to the detected resource objects, up to the Max Resource Waypoints amount. When an AI reaches a resource object, users can specify which idle animation will be played based off of the index of their Idle Animation List such as an eating animation. The AI will then refill their resources at a rate of 1 resource per second according to the AI's Wait Time seconds.
+Emerald AI includes a needs system that allows AI to dynamically generate waypoints to resources such as food and water. The Needs System works by efficiently searching for nearby objects of the appropriate layer, when an AI's Current Resource amount reaches 0 (aka it's hungry, thirsty, etc). When this happens, an AI will generate waypoints to the detected resource objects, up to the Max Resource Waypoints amount. When an AI reaches a resource object, users can specify which idle animation will be played based off of the index of their Idle Animation List such as an eating animation. The AI will then refill their resources at a rate of 1 resource per second according to the AI's Wait Time seconds.
 
 ![](https://i.imgur.com/sh2EMoa.gif)
 
