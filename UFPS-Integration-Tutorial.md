@@ -25,7 +25,7 @@ if (m_Hit.collider.gameObject.tag == "Emerald AI")
 ```
 
 ## vp_Explosion Code Snippet
-This should be placed within the TryDamage function at the very top. This is what allows explosive weapons to affect Emerald AI agents.
+This should be placed within the TryDamage function at the very top within the vp_Explosion script. This is what allows explosive weapons to affect Emerald AI agents.
 ```c#
 //Damage Emerald AI object
 if (m_TargetCollider.gameObject.tag == "Emerald AI")
