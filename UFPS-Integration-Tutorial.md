@@ -22,6 +22,20 @@ if (m_Hit.collider.gameObject.tag == "Emerald AI")
 }
 ```
 
+## vp_Explosion Code Snippet
+This should be placed within the TryDamage function at the very top. This is what allows explosive weapons to affect Emerald AI agents.
+```c#
+//Damage Emerald AI object
+if (m_TargetCollider.gameObject.tag == "Emerald AI")
+{
+   if (m_TargetCollider.gameObject.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
+   {
+      EmeraldAI.EmeraldAISystem EmeraldComponent = m_TargetCollider.gameObject.GetComponent<EmeraldAI.EmeraldAISystem>();
+      EmeraldComponent.Damage((int)Damage, EmeraldAI.EmeraldAISystem.TargetType.Player, m_Source.transform, 400);
+   }
+}
+```
+
 ## EmeraldAIPlayerDamage Code Snippet
 This code should be placed right under the last commented section within the EmeraldAIPlayerDamage script. Ensure that you have also added the line DamageUFPSPlayer(DamageAmount); within the SendPlayerDamage function. Save the script when you’re done.
 ```c#
