@@ -32,6 +32,9 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
    * [Using Location Based Damage]
    * [Using the Emerald AI Camera Shake System]
 
+### Troubleshooting
+   * [Identifying Detection Issues]
+
 ### Emerald AI Editor
 * [Behaviors and Confidence Levels]
 * [Wander Types and Movement]
