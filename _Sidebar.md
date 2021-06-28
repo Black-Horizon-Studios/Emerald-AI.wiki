@@ -25,6 +25,9 @@
    * [Using Location Based Damage]
    * [Using the Emerald AI Camera Shake System]
 
+### Troubleshooting
+   * [Identifying Detection Issues]
+
 ### Emerald AI Editor
 * [Behaviors and Confidence Levels]
 * [Wander Types and Movement]
@@ -118,3 +121,4 @@
 [Creating a Floating or Hovering AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-that-Hovers-or-Floats#creating-an-ai-that-hovers-or-floats
 [Using Location Based Damage]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Location-Based-Damage
 [Using the Emerald AI Camera Shake System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Emerald-AI-Camera-Shake-System#using-the-emerald-ai-camera-shake-system
+[Identifying Detection Issues]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Identifying-Detection-Issues
