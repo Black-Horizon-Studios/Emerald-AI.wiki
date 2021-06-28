@@ -17,4 +17,8 @@ To identify if there's a hidden collider within your player, first you will need
 ![](https://i.imgur.com/wuh8K1A.png)
 
 ## Step 2
-If there is a collider within your player target that's blocking the AI's line of sight, you should 
+If there is a collider within your player target that's blocking the AI's line of sight, or some other type of collider, you should see it displayed in the Unity Console. This should help you identify what is blocking your AI's line of sight to the player target. 
+
+Once you have identified the target, you can add its layer to the AI's Obstruction Ignore Layers. This will allow the obstructing object's layer to be ignored by the AI's line of sight so it will no longer block the AI's vision. This can also be useful for any other objects you want to be ignored by an AI's line of sight. 
+
+![](https://i.imgur.com/RhSTLXY.png) 
