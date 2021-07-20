@@ -1,11 +1,11 @@
 These are the most common kinds of target detection issues. Please refer to the list below to figure out which issue you are having.
 
-## My AI is not detecting targets even if I enter their detection radius.
+## AI is not detecting targets even if I enter their detection radius.
 If your AI are not detecting targets when they enter their detection radius, this most likely has to do with incorrect layers or tags setup. Layers and Tags are explained in-depth in [this section](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-an-AIs-Layers-and-Tags) of the Emerald AI Wiki. 
 
 **Note:** The Player Tag is set in a different tab than where an AI tags are setup. This is done through the AI's Player Relation which is located under Detection & Tags>Tag & Faction Options>Faction Options.
 
-## My AI is reacting to a player target when they enter their detection radius, but they don't attack
+## AI is reacting to a player target when they enter their detection radius, but they don't attack
 
 If your AI are not detecting player targets correctly, first check [this section](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-an-AIs-Layers-and-Tags) of the Emerald AI Wiki to ensure you have setup your player's tags and detectable layers correctly. If you have, you can continue with with troubleshooting guide.
 
