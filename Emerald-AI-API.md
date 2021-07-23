@@ -7,7 +7,7 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
 * [General API](#General-API)
    * [KillAI](#KillAI)
    * [ResetAI](#ResetAI)
-   * [InstantlyRefillAIHeath](#InstantlyRefillAIHeath)
+   * [InstantlyRefillAIHealth](#InstantlyRefillAIHealth)
    * [ChangeBehavior](#ChangeBehavior)
    * [ChangeConfidenceLevel](#ChangeConfidenceLevel)
    * [ChangeWanderType](#ChangeWanderType)
@@ -185,10 +185,10 @@ EventsManager.ResetAI();
 
 ***
 
-### InstantlyRefillAIHeath
+### InstantlyRefillAIHealth
 Refills the AI's health to full instantly
 ```c#
-EventsManager.InstantlyRefillAIHeath();
+EventsManager.InstantlyRefillAIHealth();
 ```
 
 ***
