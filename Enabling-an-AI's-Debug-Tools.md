@@ -8,18 +8,19 @@ To enable an AI's Debug Tools, go to an AI's Emerald AI editor and navigate to t
 ## Draw Raycasts
 This setting is mostly used by ranged AI and it allows raycasts to be draw and visible, while in the Unity Editor. This can be useful for ensuring raycast are being positioned correctly to targets. 
 
-A green line indicates that the AI's sight is not obstructed. 
-
-A red line indicates that an AI's line of sight is obstructed. 
-
-A orange line indicates an AI's view of each AI within its detection radius, even if the targets aren't yet visible by the AI (When using the Line of Sight Detection Type). 
-
-Lastly, a yellow line indicates an AI's line of sight towards its look at target.
+A yellow line indicates an AI's line of sight towards its look at target.
 ![](https://i.imgur.com/m9IFptI.png)
 
-Note: **Drawn raycasts are only visible when in the Unity Editor with Unity's Gizmos enabled**.
-
+A green line indicates that the AI's sight is not obstructed towards its current target.
 ![](https://i.imgur.com/865RLtX.png)
+
+A red line indicates that an AI's line of sight is obstructed towards its current target.
+![](https://i.imgur.com/glHMfcC.png)
+
+A orange line indicates an AI's view of each AI within its detection radius, even if the targets aren't yet visible by the AI (When using the Line of Sight Detection Type).
+![](https://i.imgur.com/zBCm9J1.png)
+
+Note: **Drawn raycasts are only visible when in the Unity Editor with Unity's Gizmos enabled**.
 
 ## Debug Log Targets
 Allows the target objects to be displayed in the Unity Console. This can be useful for ensuring the proper object is being hit when the AI is targeting an object and that it is assigned the correct Target Type. 
