@@ -6,7 +6,7 @@ To enable an AI's Debug Tools, go to an AI's Emerald AI editor and navigate to t
 ![](https://i.imgur.com/SFCG9cO.png)
 
 ## Draw Raycasts
-This setting is mostly used by ranged AI and it allows raycasts to be draw and visible, while in the Unity Editor. This can be useful for ensuring raycast are being positioned correctly to targets. 
+This setting is mostly used by ranged AI and it allows raycasts to be draw and visible, while in the Unity Editor. This can be useful for ensuring raycast are being positioned correctly to targets. For some non-AI targets, such as players, the position of the raycast may be at the base of the target which can result in the AI being unable to detect the target properly. In this case, a TargetPositionModifier will need to be used. (The TargetPositionModifier is an upcoming feature that will be added with the 2.5 update). 
 
 Note: **Drawn raycasts are only visible when in the Unity Editor with Unity's Gizmos enabled**.
 
