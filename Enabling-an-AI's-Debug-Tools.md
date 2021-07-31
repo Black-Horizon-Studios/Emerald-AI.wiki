@@ -13,10 +13,10 @@ Note: **Drawn raycasts are only visible when in the Unity Editor with Unity's Gi
 A yellow line indicates an AI's line of sight towards its look at target.
 ![](https://i.imgur.com/m9IFptI.png)
 
-A green line indicates that the AI's sight is not obstructed towards its current combat target.
+A green line indicates that the AI's sight is not obstructed towards its current combat target and that it can successfully attack.
 ![](https://i.imgur.com/865RLtX.png)
 
-A red line indicates that an AI's line of sight is obstructed towards its current combat target.
+A red line indicates that an AI's line of sight is obstructed towards its current combat target and that it cannot attack until its line of sight becomes unobstructed (a green line as explained above).
 ![](https://i.imgur.com/glHMfcC.png)
 
 A orange line indicates an AI's view of each AI within its detection radius, even if the targets aren't yet visible by the AI (When using the Line of Sight Detection Type).
