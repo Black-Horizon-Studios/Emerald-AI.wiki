@@ -12,20 +12,13 @@ This setting is mostly used by ranged AI and it allows raycasts to be draw and v
 ![](https://i.imgur.com/865RLtX.png)
 
 ## Debug Log Targets
-Allows the target objects to be displayed in the Unity Console. This can be useful for ensure the proper object is being hit when the AI is targeting an object and that it is assigned the correct Target Type. 
+Allows the target objects to be displayed in the Unity Console. This can be useful for ensuring the proper object is being hit when the AI is targeting an object and that it is assigned the correct Target Type. 
 ![](https://i.imgur.com/Glrv3I5.png)
 
 ## Debug Log Obstructions
-Allows the AI's obstructions to be displayed in the Unity Console. This can be useful for ensure the proper object is being hit when the AI is targeting an object.
+Allows the AI's obstructions to be displayed in the Unity Console. This can be useful for ensuring the proper object is being hit when the AI is targeting an object. This is also useful for identifying detection issues in cases where AI are not attacking correctly even though they have a clear line of sight. Sometimes there are hidden colliders in a scene or player controllers can have internal colliders. This debug setting should identify said colliders.
 ![](https://i.imgur.com/kx541Kc.png)
 
 ## Debug Log Projectile Collisions
-Allows the AI's projectiles to debug log what they collider with. This can be useful if your projectiles don't seem to be hitting the correct collision source
+Allows the AI's projectiles to debug log what they collider with. This can be useful if your projectiles don't seem to be hitting the correct collision source.
 ![](https://i.imgur.com/B8tQdwn.png)
-
-| Debug Tool  | Description |
-| ------------- | ------------- |
-| Draw Raycasts  | This setting is mostly used by ranged AI and it allows raycasts to be draw and visible, while in the Unity Editor. This can be useful for ensuring raycast are being positioned correctly to targets. A green line indicates that the AI's sight is not obstructed. A red line indicates that an AI's line of sight is obstructed. A orange line indicates an AI's view of each AI within its detection radius, even if the targets aren't yet visible by the AI (When using the Line of Sight Detection Type). Lastly, a yellow line indicates an AI's line of sight towards its look at target. ![](https://i.imgur.com/865RLtX.png) |
-| Debug Log Targets  | Allows the target objects to be displayed in the Unity Console. This can be useful for ensure the proper object is being hit when the AI is targeting an object and that it is assigned the correct Target Type. ![](https://i.imgur.com/Glrv3I5.png) |
-| Debug Log Obstructions  | Allows the AI's obstructions to be displayed in the Unity Console. This can be useful for ensure the proper object is being hit when the AI is targeting an object. |
-| Debug Log Projectile Collisions  | Allows the AI's projectiles to debug log what they collider with. This can be useful if your projectiles don't seem to be hitting the correct collision source. |
