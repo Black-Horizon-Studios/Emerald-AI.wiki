@@ -14,7 +14,7 @@ The most common cause of detection problems with player targets is when there's 
 
 To identify if there's a hidden collider within your player, first you will need to enable the Debugging Tools which are located under the Docs tab underneath the Report a Bug button within your AI's Emerald AI Editor. Next, you will also need to enable Debug Log Targets and Debug Log Obstructions. This will allow Emerald AI to debug log the detected target or obstruction to the Unity Console.
 
-The Debugging Tools are explained more in-depth in the [Debugging Tools](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Enabling-an-AI's-Debug-Tools) section. It is recommended that users also see this section to help properly identify the detection issues.
+The Debugging Tools are explained more in-depth in the [Debugging Tools](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Enabling-an-AI's-Debug-Tools) section. It is recommended that users familiarize themselves with the debugging tools as this can usually help identify the detection issues.
 
 ![](https://i.imgur.com/wuh8K1A.png)
 
