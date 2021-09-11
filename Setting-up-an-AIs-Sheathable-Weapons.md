@@ -14,9 +14,9 @@ Once you have enabled the Use Equip Animation, two additional animation slots wi
 ![](https://i.imgur.com/L9Rv6q6.png)
 
 ## Step 3
-Go to the AI's Settings>Combat>Combat Actions tab and enable Use Weapon Object:
+Go to the AI's Settings>Items to assign your Sheathed or Holstered Weapon and your Held Hand Weapon.
 
-![](https://i.imgur.com/2UMraBG.png)
+![](https://i.imgur.com/lcNPK6K.png)
 
 ## Step 4
 Once you have enabled Use Weapon Object, you will have an option to add a Weapon Object. This object should be a weapon gameobject attached to your AI's hand transform. Ensure that it is disabled after you have finished positioning it and applying it as the AI's Weapon Object.
