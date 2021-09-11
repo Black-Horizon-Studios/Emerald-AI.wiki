@@ -36,7 +36,7 @@ This process is the same as the equip animation, but with your AI's Unequip anim
 ![](https://i.imgur.com/4KC1Yhx.png)
 
 ## Step 4
-Next, you will need to assign an equip and unequip sound for your AI. These will both play automatically when the EquipWeapon and UnequipWeapon Animation Events are called.
+Next, you will need to assign an equip and unequip sound for your AI. These will both play automatically when the EquipWeapon and UnequipWeapon Animation Events are called. If you are not using Both Weapon Types, the equippable weapons setup is complete.
 
 ![](https://i.imgur.com/hnEbJ0y.png)
 
