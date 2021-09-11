@@ -10,7 +10,7 @@ Once you have enabled the Use Equip Animation, two additional animation slots wi
 
 ![](https://i.imgur.com/V0GdkHw.png)
 
-## Step 3
+## Step 2
 Go to the AI's Settings>Items to assign your Sheathed or Holstered Weapon and your Held Hand Weapon.
 
 ![](https://i.imgur.com/lcNPK6K.png)
@@ -23,7 +23,7 @@ The Held Weapon Object should be attached to your AI's hand bone transform so th
 
 ![](https://i.imgur.com/JsGUHJf.png) 
 
-## Step 5
+## Step 3
 
 Now, you need to create an animation event that will trigger the enabling or disabling of the specified weapon. 
 
@@ -35,10 +35,10 @@ This process is the same as the equip animation, but with your AI's Unequip anim
 
 ![](https://i.imgur.com/4KC1Yhx.png)
 
-## Step 6
+## Step 4
 Next, you will need to assign an equip and unequip sound for your AI. These will both play automatically when the EquipWeapon and UnequipWeapon Animation Events are called.
 
 ![](https://i.imgur.com/hnEbJ0y.png)
 
-## Step 7
+## Step 5
 If your AI uses both weapon types (both ranged and melee), the process is the same as the guide above, but you would just do these steps for both your ranged and melee attack animations.
