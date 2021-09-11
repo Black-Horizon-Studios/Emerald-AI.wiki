@@ -19,3 +19,9 @@ Several variables have also been renamed which means the settings' value have be
 ### EmeraldAISystem
 * UseBloodEffect within the EmeraldAISystem script has been changed to UseHitEffects.
 * UseRunAttack within the EmeraldAISystem script has been changed to UseRunAttacks.
+* AttackDistance within the EmeraldAISystem script has been changed to MeleeAttackDistance.
+* TooCloseDistance within the EmeraldAISystem script has been changed to MeleeTooCloseDistance.
+* MinAttackSpeed and MaxAttackSpeed with the EmeraldAISystem script have been made into two separate variables, one for each weapon type. These are MinMeleeAttackSpeed and MaxMeleeAttackSpeed and MinRangedAttackSpeed and MaxRangedAttackSpeed. 
+
+## Melee Attack Distance Changes with Root Motion
+The way attack distance with Root Motion is calculate has been improved to stop more reliably. This means previous attack distances will likely be too large as AI stop a lot quicker than they did with previous versions. Due to the MeleeAttackDistance variable name change, the new default is a distance of 2.5 which means users will have this value applied to all AI who use melee.
