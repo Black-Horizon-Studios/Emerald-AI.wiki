@@ -5,7 +5,7 @@ First, you will need to go to the Animation tab. At the bottom, underneath Anima
 
 ![](https://i.imgur.com/7qyM5XW.png)
 
-Several variables have also been renamed which means the settings' value has been reverted to the default.
+Several variables have also been renamed which means the settings' value have been reverted to the default. If you used these settings, you will need to reapply them.
 
 * UseCastSound within the EmeraldAIAbility script to UseCreateSound.
 * CastSound within the EmeraldAIAbility script to CreateSoundsList. 
