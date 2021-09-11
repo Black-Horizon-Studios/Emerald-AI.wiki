@@ -18,12 +18,30 @@ Go to the AI's Settings>Items to assign your Sheathed or Holstered Weapon and yo
 
 ![](https://i.imgur.com/lcNPK6K.png)
 
-Your Sheathed or Holstered Weapon should be enabled and parented somewhere on your AI's bone transforms such as their back or side. Ensure that you assign this to the Holstered or Sheathed Weapon Object slot.
+Your Sheathed or Holstered Weapon should be enabled and parented somewhere on your AI's bone transforms such as their back or side. Ensure that you assign this to the Holstered or Sheathed Weapon Object slot as shown above. This game object should be enabled.
 
 ![](https://i.imgur.com/gppmahM.png)
 
-The Held Weapon Object should be attached to your AI's hand bone transform so that the weapon object follows an AI's animation. This is the object that the AI will use its combat weapon. Note: Every model is different so it is important that the weapon object is placed on the hand bone transform or it will not properly follow an AI's animations. Ensure that you assign this to the Held Weapon Object slot.
+The Held Weapon Object should be attached to your AI's hand bone transform so that the weapon object follows an AI's animation. This is the object that the AI will use its combat weapon. Note: Every model is different so it is important that the weapon object is placed on the hand bone transform or it will not properly follow an AI's animations. Ensure that you assign this to the Held Weapon Object slot as shown above. This gameobject should also be disabled as Emerald AI will enable it when it's equipped.
 
 ![](https://i.imgur.com/JsGUHJf.png) 
 
 ## Step 5
+
+Now, you need to create an animation event that will trigger the enabling or disabling of the specified weapon. 
+
+To do this, go your AI's Equip Animation object. Find the frame that the AI should equip their weapon and press the Create Animation Event button. This will create the Animation Event, but you will still need to assign a function name and pass a parameter. For the Function, use EquipWeapon and for the String parameter, use Ranged or Melee (depending on what weapon your AI should be equipping).
+
+![](https://i.imgur.com/PgScyVX.png)
+
+This process is the same as the equip animation, but with your AI's Unequip animation. Go your AI's Unequip Animation object. Find the frame that the AI should unequip their weapon and press the Create Animation Event button. This will create the Animation Event, but you will still need to assign a function name and pass a parameter. For the Function, use UnequipWeapon and for the String parameter, use Ranged or Melee (depending on what weapon your AI should be equipping).
+
+![](https://i.imgur.com/4KC1Yhx.png)
+
+## Step 6
+Next, you will need to assign an equip and unequip sound for your AI. These will both play automatically when the EquipWeapon and UnequipWeapon Animation Events are called.
+
+![](https://i.imgur.com/hnEbJ0y.png)
+
+## Step 7
+If your AI uses both weapon types (both ranged and melee), the process is the same as the guide above, but you would just do these steps for both your ranged and melee attack animations.
