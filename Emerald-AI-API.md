@@ -5,6 +5,7 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
 * [Getting Started](#getting-started)
 * [Damaging an AI](#damaging-an-ai)
 * [General API](#General-API)
+   * [OverrideCombatTarget](#OverrideCombatTarget)
    * [CancelAttackAnimation](#CancelAttackAnimation)
    * [SetIgnoredTarget](#SetIgnoredTarget)
    * [ClearIgnoredTarget](#ClearIgnoredTarget)
@@ -180,6 +181,14 @@ if (YourTargetReference.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
 Here's all of the usable Emerald AI Events Manager API. Some of these can be used as Animation Events, such as playing an attack sound or playing footstep sounds.
 
 # General API
+### OverrideCombatTarget
+Assigns a specified combat target for your AI to attack ignoring any distance limitations. If the target is not within attacking range, the AI will move to the target's position and attack based on its attack distance.
+```c#
+EventsManager.OverrideCombatTarget((Transform Target));
+```
+
+***
+
 ### CancelAttackAnimation
 Cancels the AI's current attack animation from playing.
 ```c#
@@ -386,7 +395,7 @@ Debug.Log(EventsManager.GetPlayerRelation());
 ***
 
 ### SetCombatTarget
-Assigns a new combat target for your AI to attack. Using this setting will override your AI's chase limit.
+Assigns a specified combat target for your AI to attack within the AI's Detection Radius. Note: Targets outside of an AI's Detection Radius will be ignored. If you want no distance limitations, use OverrideCombatTarget(Transform Target).
 ```c#
 EventsManager.SetCombatTarget(Transform Target)
 ```
