@@ -5,6 +5,14 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
 * [Getting Started](#getting-started)
 * [Damaging an AI](#damaging-an-ai)
 * [General API](#General-API)
+   * [CancelAttackAnimation](#CancelAttackAnimation)
+   * [SetIgnoredTarget](#SetIgnoredTarget)
+   * [ClearIgnoredTarget](#ClearIgnoredTarget)
+   * [ClearAllIgnoredTargets](#ClearAllIgnoredTargets)
+   * [GetAttacker](#GetAttacker)
+   * [ChangeDetectionType ](#ChangeDetectionType)
+   * [GetCombatTarget](#GetCombatTarget)
+   * [GetFaction](#GetFaction)
    * [KillAI](#KillAI)
    * [ResetAI](#ResetAI)
    * [InstantlyRefillAIHealth](#InstantlyRefillAIHealth)
@@ -169,8 +177,72 @@ if (YourTargetReference.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
 Here's all of the usable Emerald AI Events Manager API. Some of these can be used as Animation Events, such as playing an attack sound or playing footstep sounds.
 
 # General API
+### CancelAttackAnimation
+Cancels the AI's current attack animation from playing.
+```c#
+EventsManager.CancelAttackAnimation();
+```
+
+***
+
+### SetIgnoredTarget
+Adds the specified ignored target to the static EmeraldAISystem IgnoredTargetsList.
+```c#
+EventsManager.SetIgnoredTarget(Transform TargetTransform)
+```
+
+***
+
+### ClearIgnoredTarget
+Removes the specified ignored target from the static EmeraldAISystem IgnoredTargetsList.
+```c#
+EventsManager.ClearIgnoredTarget(Transform TargetTransform)
+```
+
+***
+
+### ClearAllIgnoredTargets
+Clears all ignored targets from the static EmeraldAISystem IgnoredTargetsList.
+```c#
+EventsManager.ClearAllIgnoredTargets();
+```
+
+***
+
+### GetAttacker
+Returns the transform that last attacked the AI.
+```c#
+EventsManager.GetAttacker();
+```
+
+***
+
+### ChangeDetectionType 
+Changes the AI's Detection Type.
+```c#
+EventsManager.ChangeDetectionType (EmeraldAISystem.DetectionType DetectionType)
+```
+
+***
+
+### GetCombatTarget 
+Returns the AI's current target.
+```c#
+EventsManager.GetCombatTarget();
+```
+
+***
+
+### GetFaction
+Returns this AI's current Faction as a string. (This is the Faction that is set through the Emerald AI Editor under Faction Options)
+```c#
+EventsManager.GetFaction();
+```
+
+***
+
 ### KillAI
-Instantly kills this AI
+Instantly kills the AI.
 ```c#
 EventsManager.KillAI();
 ```
