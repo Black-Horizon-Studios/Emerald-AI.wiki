@@ -40,5 +40,5 @@ Next, you will need to assign an equip and unequip sound for your AI. These will
 
 ![](https://i.imgur.com/hnEbJ0y.png)
 
-## Step 5
+## Step 5 (Both Weapon Types Only)
 If your AI uses both weapon types (both ranged and melee), the process is the same as the guide above, but you would just do these steps for both your ranged and melee attack animations.
