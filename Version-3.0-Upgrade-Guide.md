@@ -1,5 +1,5 @@
 # Version 3.0 Upgrade Guide
-Before upgrading to version 3.0, it is recommended that users backup their projects. You can see all the changes made with version 3.0 here:
+Before upgrading to version 3.0, it is recommended that users backup their projects. You can see all the changes made here: [Version 3.0 Release Notes](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#30)
 
 First, you will need to go to the Animation tab. At the bottom, underneath Animation Profile, a new button has been added to assist in updating process. The Regenerate Animator Controller button allows user to update the selected AI's Animator Controller to the most current version. Pressing this button is all users have to do to update their Animator Controller to version 3.0.
 
