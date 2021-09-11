@@ -9,6 +9,7 @@ First, you will need to go to the Animation tab. At the bottom, underneath Anima
 ## Variable Name Changes
 Several variables have also been renamed which means the settings' value have been reverted to the default. If you used these settings, you will need to reapply them.
 
+* Arrow Projectile within the EmeraldAIAbility script has been changed to SticksIntoObject.
 * UseCastSound within the EmeraldAIAbility script has been changed to UseCreateSound.
 * CastSound within the EmeraldAIAbility script has been changed to CreateSoundsList. 
 * UseCastEffect within the EmeraldAIAbility script has been changed to UseCreateEffect.
