@@ -1,8 +1,6 @@
 # Setting up an AI's Sheath-able Weapons
 Emerald AI features a built-in system that allows an AI to have sheath-able weapons through Animation Events and the game objects attached to their bones. This makes it possible for an AI to have more believable non-combat animation and to show an AI pulling out and putting away their weapons.
 
-![](https://i.imgur.com/I9ZwevE.gif)
-
 ## Step 1
 First, you will need to go to the Animation>Combat tab and enable Use Equip Animations.
 
