@@ -6,7 +6,6 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
 * [Damaging an AI](#damaging-an-ai)
 * [General API](#General-API)
    * [OverrideCombatTarget](#OverrideCombatTarget)
-   * [CancelAttackAnimation](#CancelAttackAnimation)
    * [SetIgnoredTarget](#SetIgnoredTarget)
    * [ClearIgnoredTarget](#ClearIgnoredTarget)
    * [ClearAllIgnoredTargets](#ClearAllIgnoredTargets)
@@ -84,6 +83,7 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
    * [SpawnBloodSplatEffect](#SpawnBloodSplatEffect)
    * [CreateDroppableWeapon](#CreateDroppableWeapon)
 * [Animation API](#Animation-API)
+   * [CancelAttackAnimation](#CancelAttackAnimation)
    * [PlayEmoteAnimation](#PlayEmoteAnimation)
    * [LoopEmoteAnimation](#LoopEmoteAnimation)
    * [StopLoopEmoteAnimation](#StopLoopEmoteAnimation)
@@ -185,14 +185,6 @@ Here's all of the usable Emerald AI Events Manager API. Some of these can be use
 Assigns a specified combat target for your AI to attack ignoring any distance limitations. If the target is not within attacking range, the AI will move to the target's position and attack based on its attack distance.
 ```c#
 EventsManager.OverrideCombatTarget((Transform Target));
-```
-
-***
-
-### CancelAttackAnimation
-Cancels the AI's current attack animation from playing.
-```c#
-EventsManager.CancelAttackAnimation();
 ```
 
 ***
@@ -854,6 +846,14 @@ EventsManager.CreateDroppableWeapon()
 &emsp;
 
 # Animation API
+### CancelAttackAnimation
+Cancels the AI's current attack animation from playing.
+```c#
+EventsManager.CancelAttackAnimation();
+```
+
+***
+
 ### PlayEmoteAnimation
 Plays an emote animation according to the Animation Clip parameter. Up to 10 emote animations are supported.
 ```c#
