@@ -25,3 +25,6 @@ Several variables have also been renamed which means the settings' value have be
 
 ## Melee Attack Distance Changes with Root Motion
 The way attack distance with Root Motion is calculate has been improved to stop more reliably. This means previous attack distances will likely be too large as AI stop a lot quicker than they did with previous versions. Due to the MeleeAttackDistance variable name change, the new default is a distance of 2.5 which means users will have this value applied to all AI who use melee. This is mentioned so users don't spend the time reapplying Attack Distance values that may now be too large.
+
+## Ragdoll Force Changes
+Version 3.0 has changed the way force is applied to AI who use the Ragdoll Death Type. The force applied is now a lot more sensitive so the caps have been adjusted from 50 - 6000 to 5 - 1000. If your settings were higher than these caps, you will most likely need to adjust this value. If your AI's ragdoll movement seems excessive, this is another indicator that your Ragdoll Force may be too high.
