@@ -4,3 +4,10 @@ Before upgrading to version 3.0, it is recommended that users backup their proje
 First, you will need to go to the Animation tab. At the bottom, underneath Animation Profile, a new button has been added to assist in updating process. The Regenerate Animator Controller button allows user to update the selected AI's Animator Controller to the most current version. Pressing this button is all users have to do to update their Animator Controller to version 3.0.
 
 ![](https://i.imgur.com/7qyM5XW.png)
+
+Several variables have also been renamed which means the settings' value has been reverted to the default.
+
+* UseCastSound within the EmeraldAIAbility script to UseCreateSound.
+* CastSound within the EmeraldAIAbility script to CreateSoundsList. 
+* UseCastEffect within the EmeraldAIAbility script to UseCreateEffect.
+* CastEffect within the EmeraldAIAbility script to CreateEffect.
