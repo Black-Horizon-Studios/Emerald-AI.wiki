@@ -40,6 +40,9 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
    * [EnableObject](#EnableObject)
    * [DisableObject](#DisableObject)
 * [Movement  Destination API](#Movement--Destination-API)
+   * [AddWaypoint](#AddWaypoint)
+   * [RemoveWaypoint](#RemoveWaypoint)
+   * [ClearAllWaypoints](#ClearAllWaypoints)
    * [UpdateDynamicWanderPosition](#UpdateDynamicWanderPosition)
    * [SetDynamicWanderPosition](#SetDynamicWanderPosition)
    * [UpdateStartingPosition](#UpdateStartingPosition)
@@ -507,6 +510,31 @@ EventsManager.DisableObject(GameObject Object);
 
 
 # Movement & Destination API
+### AddWaypoint
+Adds a waypoint to an AI's Waypoint List.
+```c#
+EventsManager.AddWaypoint(Transform Waypoint)
+```
+
+***
+
+### RemoveWaypoint
+Removes a waypoint from the AI's Wapoint List according to the specified index.
+```c#
+EventsManager.RemoveWaypoint(int WaypointIndex)
+```
+
+***
+
+### ClearAllWaypoints
+Clears all of an AI's current waypoints. Note: When an AI's waypoints are cleared, it will be set to the Stationary wander type to avoid an error. 
+If you want the AI to follow newly created waypoints, you will need to set it's Wander Type back to Waypoint with the ChangeWanderType functio (located within the EmeraldAIEventsManager script).
+```c#
+EventsManager.ClearAllWaypoints();
+```
+
+***
+
 ### UpdateDynamicWanderPosition
 Update the AI's dynamic wandering position to the AI's current position.
 ```c#
