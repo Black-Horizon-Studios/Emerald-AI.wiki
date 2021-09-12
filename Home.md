@@ -13,6 +13,7 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
 * [Creating a New AI]
 
 ### Tutorials
+   * [Version 3.0 Upgrade Guide]
    * [Creating an AI through the Setup Manager]
    * [Setting up an AI's Animations]
    * [Creating Attack Animation Events]
@@ -126,3 +127,4 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
 [Using the Emerald AI Camera Shake System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Emerald-AI-Camera-Shake-System#using-the-emerald-ai-camera-shake-system
 [Identifying Detection Issues]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Identifying-Detection-Issues
 [Setting up an Equippable and Unequippable Weapon]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-an-Equippable-and-Unequippable-Weapon
+[Version 3.0 Upgrade Guide]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-3.0-Upgrade-Guide
