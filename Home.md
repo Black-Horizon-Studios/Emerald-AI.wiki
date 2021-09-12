@@ -31,6 +31,7 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
    * [Using Emerald AI with Crux Spawner]
    * [Using Location Based Damage]
    * [Using the Emerald AI Camera Shake System]
+   * [Setting up an Equippable and Unequippable Weapon]
 
 ### Troubleshooting
    * [Identifying Detection Issues]
@@ -124,3 +125,4 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
 [Using Location Based Damage]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Location-Based-Damage
 [Using the Emerald AI Camera Shake System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Emerald-AI-Camera-Shake-System#using-the-emerald-ai-camera-shake-system
 [Identifying Detection Issues]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Identifying-Detection-Issues
+[Setting up an Equippable and Unequippable Weapon]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-an-Equippable-and-Unequippable-Weapon
