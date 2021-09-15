@@ -57,3 +57,6 @@ The AI who just had its Hand IK Points modified will now look like the EmeraldAI
 This will finalize the changes made previously and you will receive confirmation that the changes are up to date.
 
 ![](https://i.imgur.com/54AU9v4.png)
+
+## Step 6 (Optional)
+Hand IK Profiles can be used across multiple AI, given that they share the same rigging/bones, so users don't have to repeat this process when it's unnecessary. To do this, select a pro
