@@ -37,7 +37,7 @@ This will make the Left Hand Point gameobject created by EmeraldAIHandIK the act
 ![](https://i.imgur.com/c5iu55j.png)
 
 ## Step 4
-Now, you can modify the AI's Left Hand Point as needed. As you move or rotate the Left Hand Point, the AI's left hand will follow.
+While in runtime, you can modify the AI's Left Hand Point as needed. As you move or rotate the Left Hand Point, the AI's left hand will follow.
 
 ![](https://i.imgur.com/x8mIb1P.gif)
 
