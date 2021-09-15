@@ -33,6 +33,7 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
    * [Using Location Based Damage]
    * [Using the Emerald AI Camera Shake System]
    * [Setting up an Equippable and Unequippable Weapon]
+   * [Setting up Ranged Weapon Hand IK]
 
 ### Troubleshooting
    * [Identifying Detection Issues]
@@ -128,3 +129,4 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
 [Identifying Detection Issues]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Identifying-Detection-Issues
 [Setting up an Equippable and Unequippable Weapon]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-an-Equippable-and-Unequippable-Weapon
 [Version 3.0 Upgrade Guide]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-3.0-Upgrade-Guide
+[Setting up Ranged Weapon Hand IK]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-Ranged-Weapon-Hand-IK
