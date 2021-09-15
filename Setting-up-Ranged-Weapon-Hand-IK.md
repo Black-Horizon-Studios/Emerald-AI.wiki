@@ -32,7 +32,7 @@ You can be taken to the Left Hand Point by pressing the Select Left Hand Point b
 
 ![](https://i.imgur.com/LB56KUB.png)
 
-This will make the Left Hand Point gameobject created by EmeraldAIHandIK the active gameobject which will allow it to be adjusted using Unity's position and rotation gizmos. If you notice, the Ai's hand is not correctly placed. This is because these are the default values and will require modifications based on the AI and its weapon.
+This will make the Left Hand Point gameobject created by EmeraldAIHandIK the active gameobject which will allow it to be adjusted using Unity's position and rotation gizmos. If you notice, the AI's hand is not correctly placed. This is because these are the default values and will require modifications based on the AI and its weapon.
 
 ![](https://i.imgur.com/c5iu55j.png)
 
