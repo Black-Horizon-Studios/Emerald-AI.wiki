@@ -15,7 +15,7 @@ You should now see the Emerald AI Hand IK component.
 ## Step 2
 Next, a Hand IK Profile needs to be created. This profile is what will store the hands' position and rotation values. To do this, press the 'Create Hand IK Profile' button. This will open up a saving panel so users can name and specify the saving location of the create file.
 
-![](https://i.imgur.com/OJREs06.png)
+![](https://i.imgur.com/BdYOzji.png)
 
 After you have chosen a name, saving location, and pressed the Save button, the EmeraldAIHandIK editor will be updated to look like the following.
 
@@ -61,6 +61,10 @@ This will finalize the changes made previously and you will receive confirmation
 ## Step 6 (Optional)
 Hand IK Profiles can be used across multiple AI, given that they share the same rigging/bones, so users don't have to repeat this process when it's unnecessary. 
 
-To do this, assign the desired Hand IK Profile to the 
+To do this, assign the desired Hand IK Profile to the Hand IK Profile slot and press the Import Hand IK Profile button.
 
-![](https://i.imgur.com/PUvAfce.png)
+![](https://i.imgur.com/KaheJtC.png)
+
+If your AI already has a Hand IK Profile, you press the Release Hand IK Profile to remove it.
+
+![](https://i.imgur.com/KaheJtC.png)
