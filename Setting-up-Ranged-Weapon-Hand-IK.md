@@ -45,7 +45,7 @@ When you are happy with the changes **(and are still in runtime)** select the AI
 
 ![](https://i.imgur.com/ofsAjSd.png)
 
-This will indicate that changes will still need to be saved which is covered in the last step.
+This will indicate that changes have been made, but will still need to be saved which is covered in the last step.
 
 ![](https://i.imgur.com/mjmoCK9.png)
 
