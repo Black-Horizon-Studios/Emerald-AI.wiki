@@ -17,6 +17,13 @@ Next, a Hand IK Profile needs to be created. This profile is what will store the
 
 ![](https://i.imgur.com/OJREs06.png)
 
-After you have chosen a name, saving location, and pressed the Save button, the editor will be updated to look like the following.
+After you have chosen a name, saving location, and pressed the Save button, the EmeraldAIHandIK editor will be updated to look like the following.
 
 ![](https://i.imgur.com/54AU9v4.png)
+
+## Step 3
+In order to edited the Hand IK Points, you must be in runtime as the changes need to be seen in real-time while IK is active. Starting the scene will update the EmeraldAIHandIK editor.
+
+![](https://i.imgur.com/dwd8M6h.png)
+
+Pressing either the 
