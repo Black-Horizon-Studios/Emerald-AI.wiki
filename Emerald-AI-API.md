@@ -184,7 +184,7 @@ Here's all of the usable Emerald AI Events Manager API. Some of these can be use
 ### OverrideCombatTarget
 Assigns a specified combat target for your AI to attack ignoring any distance limitations. If the target is not within attacking range, the AI will move to the target's position and attack based on its attack distance.
 ```c#
-EventsManager.OverrideCombatTarget((Transform Target));
+EventsManager.OverrideCombatTarget(Transform Target);
 ```
 
 ***
