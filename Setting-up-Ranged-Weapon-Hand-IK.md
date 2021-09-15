@@ -41,7 +41,7 @@ While in runtime, you can modify the AI's Left Hand Point as needed. As you move
 
 ![](https://i.imgur.com/x8mIb1P.gif)
 
-When you are happy with the changes, select the AI who's points were just modified and press the Update Hand IK Profile button. 
+When you are happy with the changes, **and are still in runtime**, select the AI who's points were just modified and press the Update Hand IK Profile button. 
 
 ![](https://i.imgur.com/ofsAjSd.png)
 
