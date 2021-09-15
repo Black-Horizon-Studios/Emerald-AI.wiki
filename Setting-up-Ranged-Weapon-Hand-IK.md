@@ -26,4 +26,30 @@ In order to edited the Hand IK Points, you must be in runtime as the changes nee
 
 ![](https://i.imgur.com/dwd8M6h.png)
 
-Pressing either the 
+It is highly recommended that users do not modify the Right Hand Point as its movement and rotation will also affect the Left Hand Point. It's there in case if minor modifications need to be made. 
+
+You can be taken to the Left Hand Point by pressing the Select Left Hand Point button.
+
+![](https://i.imgur.com/LB56KUB.png)
+
+This will make the Left Hand Point gameobject created by EmeraldAIHandIK the active gameobject which will allow it to be adjusted using Unity's position and rotation gizmos. If you notice, the Ai's hand is not correctly placed. This is because these are the default values and will require modifications based on the AI and its weapon.
+
+![](https://i.imgur.com/c5iu55j.png)
+
+## Step 4
+Now, you can modify the AI's Left Hand Point as needed. As you move or rotate the Left Hand Point, the AI's left hand will follow.
+
+![](https://i.imgur.com/x8mIb1P.gif)
+
+When you are happy with the changes, select the AI who's points were just modified and press the Update Hand IK Profile button. 
+
+![](https://i.imgur.com/ofsAjSd.png)
+
+This will indicate that changes will still need to be saved which is covered in the last step.
+
+![](https://i.imgur.com/mjmoCK9.png)
+
+## Step 5
+The AI who just had its Hand IK Points modified will now look like the EmeraldAIHandIK editor below. This means that the changes have been saved temporarily, but still need to be saved within the project. To save the changes, press the Save Hand IK Profile Changes button. This will finalize the changes made previously.
+
+![](https://i.imgur.com/AZPsFUY.png)
