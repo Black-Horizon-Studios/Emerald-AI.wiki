@@ -67,4 +67,4 @@ To do this, assign the desired Hand IK Profile to the Hand IK Profile slot and p
 
 If your AI already has a Hand IK Profile, you press the Release Hand IK Profile to remove it.
 
-![](https://i.imgur.com/KaheJtC.png)
+![](https://i.imgur.com/ngic1vJ.png)
