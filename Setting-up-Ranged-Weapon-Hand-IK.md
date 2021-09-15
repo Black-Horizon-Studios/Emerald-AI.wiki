@@ -28,7 +28,7 @@ In order to edited the Hand IK Points, you must be in runtime as the changes nee
 
 It is highly recommended that users do not modify the Right Hand Point as its movement and rotation will also affect the Left Hand Point. It's there in case if minor modifications need to be made. 
 
-You can be taken to the Left Hand Point by pressing the Select Left Hand Point button.
+You can be taken to the Left Hand Point by pressing the 'Select Left Hand Point' button.
 
 ![](https://i.imgur.com/LB56KUB.png)
 
@@ -41,16 +41,16 @@ While in runtime, you can modify the AI's Left Hand Point as needed. As you move
 
 ![](https://i.imgur.com/x8mIb1P.gif)
 
-When you are happy with the changes **(and are still in runtime)** select the AI who's points were just modified and press the Update Hand IK Profile button. 
+When you are happy with the changes **(and are still in runtime)** select the AI who's points were just modified and press the 'Update Hand IK Profile' button. 
 
 ![](https://i.imgur.com/ofsAjSd.png)
 
-This will indicate that changes have been made, but will still need to be saved which is covered in the last step.
+This will indicate that changes have been made, but will still need to be saved which is covered in the last step. **You can now exit runtime.**
 
 ![](https://i.imgur.com/mjmoCK9.png)
 
 ## Step 5
-The AI who just had its Hand IK Points modified will now look like the EmeraldAIHandIK editor below. This means that the changes have been saved temporarily, but still need to be saved within the project. To save the changes, press the Save Hand IK Profile Changes button.
+The AI who just had its Hand IK Points modified will now look like the EmeraldAIHandIK editor below. This means that the changes have been saved temporarily, but still need to be saved within the project. To save the changes, press the 'Save Hand IK Profile Changes' button.
 
 ![](https://i.imgur.com/AZPsFUY.png)
 
@@ -61,7 +61,7 @@ This will finalize the changes made previously and you will receive confirmation
 ## Step 6 (Optional)
 Hand IK Profiles can be used across multiple AI, given that they share the same rigging/bones, so users don't have to repeat this process when it's unnecessary. 
 
-To do this, assign the desired Hand IK Profile to the Hand IK Profile slot and press the Import Hand IK Profile button.
+To do this, assign the desired Hand IK Profile to the Hand IK Profile slot and press the 'Import Hand IK Profile' button.
 
 ![](https://i.imgur.com/KaheJtC.png)
 
