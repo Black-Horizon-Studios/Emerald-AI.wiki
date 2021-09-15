@@ -50,6 +50,6 @@ This will indicate that changes have been made, but will still need to be saved 
 ![](https://i.imgur.com/mjmoCK9.png)
 
 ## Step 5
-With the AI who just had its Hand IK Points modified will now look like the EmeraldAIHandIK editor below. This means that the changes have been saved temporarily, but still need to be saved within the project. To save the changes, press the Save Hand IK Profile Changes button. This will finalize the changes made previously.
+The AI who just had its Hand IK Points modified will now look like the EmeraldAIHandIK editor below. This means that the changes have been saved temporarily, but still need to be saved within the project. To save the changes, press the Save Hand IK Profile Changes button. This will finalize the changes made previously.
 
 ![](https://i.imgur.com/AZPsFUY.png)
