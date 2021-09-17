@@ -31,7 +31,7 @@ To do this, go your AI's Equip Animation object. Find the frame that the AI shou
 
 ![](https://i.imgur.com/PgScyVX.png)
 
-This process is similar to the equip animation, but with your AI's Unequip animation and a different function name. Go your AI's Unequip Animation object. Find the frame that the AI should unequip their weapon and press the Create Animation Event button. This will create the Animation Event, but you will still need to assign a function name and pass a parameter. For the Function, use UnequipWeapon and for the String parameter, use Ranged or Melee (depending on what weapon your AI should be equipping).
+This process is similar to the equip animation, but with your AI's Unequip animation and a different function name. Go your AI's Unequip Animation object. Find the frame that the AI should unequip their weapon and press the Create Animation Event button. This will create the Animation Event, but you will still need to assign a function name and pass a parameter. For the Function, use **UnequipWeapon** and for the String parameter, use Ranged or Melee (depending on what weapon your AI should be equipping).
 
 ![](https://i.imgur.com/4KC1Yhx.png)
 
