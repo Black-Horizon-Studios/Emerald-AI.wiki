@@ -1,4 +1,4 @@
-These tutorials cover everything, from setting up, to utilizing some of the advanced features. For creating your own custom scripts using Emerald AI's API, see the API section here: [Emerald AI API](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#emerald-ai-api)
+These tutorials cover everything, from setting up, to utilizing some of the advanced built-in features such as the IK, Location Based Damage, Equippable Weapons. For creating your own custom scripts using Emerald AI's API, see the API section here: [Emerald AI API](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#emerald-ai-api)
 
 ### Tutorials
    * [Version 3.0 Upgrade Guide]
