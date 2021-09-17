@@ -16,6 +16,8 @@ Then paste them when not in runtime (ensure that you save the scene):
 
 ![](https://i.imgur.com/255dmNR.png)
 
+## Step 2
+
 Add the Hand IK component to your already setup AI agent. If you have not already setup your AI please see the [Creating a New AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-New-AI) section. To add a Hand IK component, select the desired AI, press the Add Component button, and type in EmeraldAIHandIK.
 
 ![](https://i.imgur.com/jvVc5ub.png)
@@ -24,7 +26,7 @@ You should now see the Emerald AI Hand IK component.
 
 ![](https://i.imgur.com/1SND7Bd.png)
 
-## Step 2
+## Step 3
 Next, a Hand IK Profile needs to be created. This profile is what will store the hands' position and rotation values. To do this, press the 'Create Hand IK Profile' button. This will open up a saving panel so users can name and specify the saving location of the create file.
 
 ![](https://i.imgur.com/BdYOzji.png)
@@ -33,7 +35,7 @@ After you have chosen a name, saving location, and pressed the Save button, the 
 
 ![](https://i.imgur.com/54AU9v4.png)
 
-## Step 3
+## Step 4
 In order to edited the Hand IK Points, you must be in runtime as the changes need to be seen in real-time while IK is active. Starting the scene will update the EmeraldAIHandIK editor.
 
 ![](https://i.imgur.com/dwd8M6h.png)
@@ -48,7 +50,7 @@ This will make the Left Hand Point gameobject created by EmeraldAIHandIK the act
 
 ![](https://i.imgur.com/c5iu55j.png)
 
-## Step 4
+## Step 5
 While in runtime, you can modify the AI's Left Hand Point as needed. As you move or rotate the Left Hand Point, the AI's left hand will follow.
 
 ![](https://i.imgur.com/x8mIb1P.gif)
@@ -61,7 +63,7 @@ This will indicate that changes have been made, but will still need to be saved 
 
 ![](https://i.imgur.com/mjmoCK9.png)
 
-## Step 5
+## Step 6
 The AI who just had its Hand IK Points modified will now look like the EmeraldAIHandIK editor below. This means that the changes have been saved temporarily, but still need to be saved within the project. To save the changes, press the 'Save Hand IK Profile Changes' button.
 
 ![](https://i.imgur.com/AZPsFUY.png)
@@ -72,7 +74,7 @@ This will finalize the changes made previously and you will receive confirmation
 
 The changes you made previously are now saved and will always be applied to the AI during runtime, unless you make further changes and save them. If you are not interested in the optional step below, the setup process is complete.
 
-## Step 6 (Optional)
+## Step 7 (Optional)
 Hand IK Profiles can be used across multiple AI, given that they share the same rigging/bones, so users don't have to repeat this process when it's unnecessary. 
 
 To do this, assign the desired Hand IK Profile to the Hand IK Profile slot and press the 'Import Hand IK Profile' button.
