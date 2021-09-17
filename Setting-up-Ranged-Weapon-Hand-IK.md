@@ -6,7 +6,15 @@ Emerald AI 3.0 features a built-in hand IK system that allows AI who use the Ran
 ![](https://i.imgur.com/DcdsJgv.png)
 
 ## Step 1
-First, you will need to add the Hand IK component to your already setup AI agent. If you have not already setup your AI please see the [Creating a New AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-New-AI) section. To add a Hand IK component, select the desired AI, press the Add Component button, and type in EmeraldAIHandIK.
+First, you will need to ensure that your AI's Ranged Weapon is attached to the AI's Right Hand transform. This allows the animation from the right hand to be applied to the weapon model and left hand. Without this, the IK process would look stiff and unrealistic. It is recommended that users position the ranged weapon as accurately as possible before continuing. This is easiest to do during runtime while the AI's Combat Idle animation is active. 
+
+You can then copy the changes during runtime:
+![](https://i.imgur.com/1ULmX5A.png)
+
+Then paste them when not in runtime (ensure that you save the scene):
+![](https://i.imgur.com/255dmNR.png)
+
+Add the Hand IK component to your already setup AI agent. If you have not already setup your AI please see the [Creating a New AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-New-AI) section. To add a Hand IK component, select the desired AI, press the Add Component button, and type in EmeraldAIHandIK.
 
 ![](https://i.imgur.com/jvVc5ub.png)
 
