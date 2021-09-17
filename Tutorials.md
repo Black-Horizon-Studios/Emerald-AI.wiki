@@ -1,3 +1,5 @@
+These tutorials cover everything, from setting up, to utilizing some of the advanced features. For creating your own custom scripts using Emerald AI's API, see the API section here: [Emerald AI API](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#emerald-ai-api)
+
 ### Tutorials
    * [Version 3.0 Upgrade Guide]
    * [Creating an AI through the Setup Manager]
