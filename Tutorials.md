@@ -1,4 +1,4 @@
-These tutorials cover everything, from setting up, to utilizing some of the advanced built-in features such as body and hand IK, Location Based Damage, Equippable Weapons, using the Combat Text System, and more. Tutorials are provided in text with images so they can be updated whenever needed. This also makes it easy for them to be translated to most languages using a browsers translate feature.
+These tutorials cover everything, from setting up, to utilizing some of the advanced built-in features such as body and hand IK, Location Based Damage, Equippable Weapons, using the Combat Text System, and more. Tutorials are provided in text with images so they can be updated whenever needed. This also makes it easy for them to be translated into most languages using a browsers translate feature.
  
 For creating your own custom scripts using Emerald AI's API, see the API section here: [Emerald AI API](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#emerald-ai-api)
 
