@@ -111,7 +111,7 @@ using EmeraldAI;
 Next, you will want a reference to an AI’s events manager script. There is one that is located on each AI. This can be done using the following and should be called on Start:
 
 ```c#
-EmeraldAIEventsManager EventsManager = GetComponent<EmeraldAIEventsManager>();
+EventsManager = GetComponent<EmeraldAIEventsManager>();
 ```
 
 Now, when using the EventsManager variable, you can access all of an AI’s internal functions that allow you to control a wide variety of functionality. The following API is assumed you used the EventsManager variable name as your reference to the EmeraldAIEventsManager component.
@@ -119,7 +119,7 @@ Now, when using the EventsManager variable, you can access all of an AI’s inte
 Users can also use the EmeraldAISystem for altering an AI's variables directly.
 
 ```c#
-EmeraldAISystem EmeraldComponent = GetComponent<EmeraldAISystem>();
+EmeraldComponent = GetComponent<EmeraldAISystem>();
 ```
 
 For users who need a working example, please use the following script to get you started. (This script needs to be attached to your AI in order to work correctly)
