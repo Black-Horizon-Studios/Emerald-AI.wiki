@@ -1,4 +1,4 @@
-# Setting up an Equippable and Unequippable Weapon (Version 3.0 Required)
+# Setting up an Equippable and Unequippable Weapon
 Emerald AI features a built-in system that allows an AI to have sheath-able weapons through Animation Events and the game objects attached to their bones. This makes it possible for an AI to have more believable non-combat animation and to show an AI pulling out and putting away their weapons.
 
 ![](https://i.imgur.com/tCYVFTR.gif)
