@@ -1,7 +1,7 @@
 # Using the Target Position Modifier
 The Target Position Modifier component modifies the height of non-AI targets and player targets allowing AI agents to target a modified position instead of using the model's center position. This is helpful if you find an AI targeting their target incorrectly. This is especially useful for targets who have a center position near the base of the model.
 
-Note: 
+**Note: Version 3.0 of Emerald AI is required to use this feature.**
 
 ![](https://i.imgur.com/ZvESqS1.png)
 
