@@ -33,6 +33,18 @@ To add a Bone Object, press the + sign within the Bone Object List then choose t
 ## Step 4 (Emerald IK Type Only)
 Lastly, when using the Emerald IK Type, it is important that you setup your AI's Ranged Attack Transform correctly. For best results, it's recommended that users use an Empty GameObject or a Primitive GameObject **(Ensure you remove all colliders from your created Ranged Attack Transform)** that is parented to the ranged weapon near its muzzle or where you would like the projectiles to shoot from.
 
+**Note: It is very important that the Ranged Attack Transform's local forward position (Blue Arrow) is facing as shown or else the AI may have incorrect aiming. However, most weapons should be correctly modeled to automatically have this and simply setting all rotations to 0,0,0 should suffice.**
+
+![](https://i.imgur.com/zeG6R46.png)
+
+![](https://i.imgur.com/KwYzSuV.png)
+
+## Step 5 (Emerald IK Type Only)
+
 ![](https://i.imgur.com/sgEP62V.png)
 
 ![](https://i.imgur.com/KtHzWl4.png)
+
+This is then assigned as the AI's Ranged Attack Transform. 
+
+![](https://i.imgur.com/bnsENxs.png)
