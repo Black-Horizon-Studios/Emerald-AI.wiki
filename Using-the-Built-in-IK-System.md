@@ -17,6 +17,7 @@ To enable the IK feature, go to Detection & Tags>Look At Options within the Emer
 
 This will enable the feature and open up more options.
 
-![](https://i.imgur.com/FlKwAMM.png)
+![](https://i.imgur.com/zYYojLI.png)
 
 ## Step 3
+Most of the options are straightforward and have descriptions of their usage right within the Emerald AI Editor. The Head Look Weights control the strength of how much the AI's head is affected by the look at feature. There are options for both non-combat and combat. The same goes for the Body Weights, but control the strength of how much the AI's body is affected by look at feaure.
