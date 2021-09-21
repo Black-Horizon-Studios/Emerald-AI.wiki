@@ -41,8 +41,6 @@ Lastly, when using the Emerald IK Type, it is important that you setup your AI's
 
 ## Step 5 (Emerald IK Type Only)
 
-![](https://i.imgur.com/sgEP62V.png)
-
 ![](https://i.imgur.com/KtHzWl4.png)
 
 This is then assigned as the AI's Ranged Attack Transform. 
