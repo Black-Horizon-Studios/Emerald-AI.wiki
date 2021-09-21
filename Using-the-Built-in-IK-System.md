@@ -5,6 +5,9 @@ Emerald AI features a built-in IK system that's accessible right from within the
 
 **Note: The Emerald IK Type is only available with Emerald AI 3.0.**
 
+# Unity IK
+All AI that are not in combat will use the Unity IK type, which uses Unity's built-in IK system. AI who use the Melee Weapon Type will also use the Unity IK Type.
+
 ## Step 1
 First, you will need to ensure your AI's Animation Type for their model is set to Humanoid as this feature is only available for the Humanoid Animation Type. So, this feature will not work for quadrupeds.
 
@@ -19,9 +22,10 @@ Most of the options are straightforward and have descriptions of their usage rig
 
 ![](https://i.imgur.com/zYYojLI.png)
 
-## Step 1 (Emerald IK Type Only)
+# Emerald IK
 The Emerald IK Type is only used for AI who use a Ranged Weapon, such as a gun or bow. The Emerald IK Type is also only active when a ranged AI is in active combat. When an ranged AI is not in combat, or an AI is melee combat, they will automatically use the Unity IK Type.
 
+## Step 1 (Emerald IK Type Only)
 AI who use the Emerald IK Type have most settings automated internally. The only thing the user has to worry about is supplying a Bone Object that the Emerald IK Type will control for the IK process.
 
 ![](https://i.imgur.com/atol4zg.png)
