@@ -13,7 +13,7 @@ First, you will need to ensure your AI's Animation Type for their model is set t
 
 ![](https://i.imgur.com/TklRYlQ.png)
 
-## Step 2
+### Step 2
 To enable the IK feature, go to Detection & Tags>Look At Options within the Emerald AI Editor and set Use Look At to Yes. This will enable the feature and open up more options.
 
 ![](https://i.imgur.com/hMweVRn.png)
@@ -25,7 +25,7 @@ Most of the options are straightforward and have descriptions of their usage rig
 # Emerald IK
 The Emerald IK Type is only used for AI who use a Ranged Weapon, such as a gun or bow. The Emerald IK Type is also only active when a ranged AI is in active combat. When an ranged AI is not in combat, or an AI is melee combat, they will automatically use the Unity IK Type.
 
-## Step 1 (Emerald IK Type Only)
+### Step 1 (Emerald IK Type Only)
 AI who use the Emerald IK Type have most settings automated internally. The only thing the user has to worry about is supplying a Bone Object that the Emerald IK Type will control for the IK process.
 
 ![](https://i.imgur.com/atol4zg.png)
@@ -34,7 +34,7 @@ To add a Bone Object, press the + sign within the Bone Object List then choose t
 
 ![](https://i.imgur.com/XNiQkId.png)
 
-## Step 2 (Emerald IK Type Only)
+### Step 2 (Emerald IK Type Only)
 When using the Emerald IK Type, it is important that you setup your AI's Ranged Attack Transform correctly. For best results, it's recommended that users use an Empty GameObject or a Primitive GameObject **(Ensure you remove all colliders from your created Ranged Attack Transform)** that is parented to the ranged weapon near its muzzle or where you would like the projectiles to shoot from.
 
 ![](https://i.imgur.com/KtHzWl4.png)
@@ -45,7 +45,7 @@ When using the Emerald IK Type, it is important that you setup your AI's Ranged 
 
 ![](https://i.imgur.com/KwYzSuV.png)
 
-## Step 3 (Emerald IK Type Only)
+### Step 3 (Emerald IK Type Only)
 Lastly, assign the Ranged Attack Transform GameObject as the Emerald AI Ranged Attack Transform located under AI's Settings>Combat>Damage Settings.
 
 ![](https://i.imgur.com/bnsENxs.png)
