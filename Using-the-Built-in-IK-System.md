@@ -3,7 +3,7 @@ Emerald AI features a built-in IK system that's accessible right from within the
 
 ![](https://i.imgur.com/tcAGXXy.png)
 
-Note: The Emerald IK Type is only available with Emerald AI 3.0.
+**Note: The Emerald IK Type is only available with Emerald AI 3.0.**
 
 ## Step 1
 First, you will need to ensure your AI's Animation Type for their model is set to Humanoid as this feature is only available for the Humanoid Animation Type. So, this feature will not work for quadrupeds.
