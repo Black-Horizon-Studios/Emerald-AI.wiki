@@ -6,6 +6,11 @@ Emerald AI features a built-in IK system that's accessible right from within the
 Note: The Emerald IK Type is only available with Emerald AI 3.0.
 
 ## Step 1
+First, you will need to ensure your AI's Animation Type for their model is set to Humanoid as this feature is only available for the Humanoid Animation Type. So, this feature will not work for quadrupeds.
+
+![](https://i.imgur.com/TklRYlQ.png)
+
+## Step 2
 To enable the IK feature, go to Detection & Tags>Look At Options within the Emerald AI Editor and set Use Look At to Yes.
 
 ![](https://i.imgur.com/hMweVRn.png)
@@ -13,3 +18,5 @@ To enable the IK feature, go to Detection & Tags>Look At Options within the Emer
 This will enable the feature and open up more options.
 
 ![](https://i.imgur.com/FlKwAMM.png)
+
+## Step 3
