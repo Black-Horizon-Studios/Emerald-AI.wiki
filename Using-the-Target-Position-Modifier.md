@@ -3,6 +3,8 @@ The Target Position Modifier component modifies the height of non-AI targets and
 
 Note: 
 
+![](https://i.imgur.com/ZvESqS1.png)
+
 ## Step 1
 First, you will need to add the TargetPositionModifier component to the desired object or player. You can do this by selecting the object, pressing the Add Component button, and typing in TargetPositionModifier. 
 
