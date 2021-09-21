@@ -26,7 +26,7 @@ Most of the options are straightforward and have descriptions of their usage rig
 The Emerald IK Type is only used for AI who use a Ranged Weapon, such as a gun or bow. The Emerald IK Type is also only active when a ranged AI is in active combat. When an ranged AI is not in combat, or an AI is melee combat, they will automatically use the Unity IK Type.
 
 ### Step 1 (Emerald IK Type Only)
-AI who use the Emerald IK Type have most settings automated internally. The only thing the user has to worry about is supplying a Bone Object that the Emerald IK Type will control for the IK process.
+AI who use the Emerald IK Type have most settings automated internally. The only setting the user has to worry about within the Look At Options tab is supplying a Bone Object that the Emerald IK Type will control for the IK process.
 
 ![](https://i.imgur.com/atol4zg.png)
 
