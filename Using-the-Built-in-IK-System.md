@@ -19,7 +19,7 @@ Most of the options are straightforward and have descriptions of their usage rig
 
 ![](https://i.imgur.com/zYYojLI.png)
 
-## Step 3 (Optional and Emerald IK Only)
+## Step 3 (Emerald IK Type Only)
 The Emerald IK Type is only used for AI who use a Ranged Weapon, such as a gun or bow. The Emerald IK Type is also only active when a ranged AI is in active combat. When an ranged AI is not in combat, or an AI is melee combat, they will automatically use the Unity IK Type.
 
 AI who use the Emerald IK Type have most settings automated internally. The only thing the user has to worry about is supplying a Bone Object that the Emerald IK Type will control for the IK process.
@@ -30,3 +30,9 @@ To add a Bone Object, press the + sign within the Bone Object List then choose t
 
 ![](https://i.imgur.com/XNiQkId.png)
 
+## Step 4 (Emerald IK Type Only)
+Lastly, when using the Emerald IK Type, it is important that you setup your AI's Ranged Attack Transform correctly. For best results, it's recommended that users use an Empty GameObject or a Primitive GameObject **(Ensure you remove all colliders from your created Ranged Attack Transform)** that is parented to the ranged weapon near its muzzle or where you would like the projectiles to shoot from.
+
+![](https://i.imgur.com/sgEP62V.png)
+
+![](https://i.imgur.com/KtHzWl4.png)
