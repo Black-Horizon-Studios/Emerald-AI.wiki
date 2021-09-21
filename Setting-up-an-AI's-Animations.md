@@ -1,5 +1,5 @@
 # Setting up an AI's Animations
-Emerald AI features nearly 100 usable animations. However, not all of these have to be used. It is important that all needed animations are setup before testing to avoid errors.
+Emerald AI features nearly 100 usable animations. However, not all of these have to be used. It is important that all needed animations are setup before testing to avoid errors. If you are using Emerald AI 3.0, you can choose to set an AI as Non-Combat AI which will only require non=combat animations.
 
 **Note:** If you have already generated an AI's Animator Controller, Emerald AI will automatically update an AI's Animator Controller each time a new animation is added so there's no need to manually recreate the Animator Controller.
 
