@@ -19,5 +19,4 @@ Most of the options are straightforward and have descriptions of their usage rig
 
 ![](https://i.imgur.com/zYYojLI.png)
 
-## Step 3
-Most of the options are straightforward and have descriptions of their usage right within the Emerald AI Editor. The Head Look Weights control the strength of how much the AI's head is affected by the look at feature. There are options for both non-combat and combat. The same goes for the Body Weights, but control the strength of how much the AI's body is affected by look at feature.
+Note: The Emerald IK Type is only used for AI who use Ranged Weapons.
