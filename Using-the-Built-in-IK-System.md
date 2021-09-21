@@ -19,10 +19,14 @@ Most of the options are straightforward and have descriptions of their usage rig
 
 ![](https://i.imgur.com/zYYojLI.png)
 
-## Step 3 (Optional)
+## Step 3 (Optional and Emerald IK Only)
 The Emerald IK Type is only used for AI who use a Ranged Weapon, such as a gun or bow. The Emerald IK Type is also only active when a ranged AI is in active combat. When an ranged AI is not in combat, or an AI is melee combat, they will automatically use the Unity IK Type.
 
 AI who use the Emerald IK Type have most settings automated internally. The only thing the user has to worry about is supplying a Bone Object that the Emerald IK Type will control for the IK process.
 
-![](https://i.imgur.com/7wjiga5.png)
+![](https://i.imgur.com/atol4zg.png)
+
+To add a Bone Object, press the + sign within the Bone Object List then choose the appropriate bone object. A minimum of 1 Bone Object is required (with a maximum of 3) **which must by either a Spine or Chest bone**.
+
+![](https://i.imgur.com/XNiQkId.png)
 
