@@ -1,5 +1,5 @@
 # Using the Built-in IK System
-Emerald AI features a built-in IK system that's accessible right from within the Emerald AI Editor. This system allows AI to use IK to look at targets with their heads and bodies while in and out of combat.
+Emerald AI features a built-in IK system that's accessible right from within the Emerald AI Editor. This system allows AI to use IK to look at targets with their heads and bodies while in and out of combat. Emerald AI Agents that use the Emerald IK Type will only use it during combat and if they are using the Ranged Weapon Type.
 
 ![](https://i.imgur.com/tcAGXXy.png)
 
@@ -19,7 +19,7 @@ Most of the options are straightforward and have descriptions of their usage rig
 
 ![](https://i.imgur.com/zYYojLI.png)
 
-## Step 3 (Emerald IK Type Only)
+## Step 1 (Emerald IK Type Only)
 The Emerald IK Type is only used for AI who use a Ranged Weapon, such as a gun or bow. The Emerald IK Type is also only active when a ranged AI is in active combat. When an ranged AI is not in combat, or an AI is melee combat, they will automatically use the Unity IK Type.
 
 AI who use the Emerald IK Type have most settings automated internally. The only thing the user has to worry about is supplying a Bone Object that the Emerald IK Type will control for the IK process.
@@ -30,7 +30,7 @@ To add a Bone Object, press the + sign within the Bone Object List then choose t
 
 ![](https://i.imgur.com/XNiQkId.png)
 
-## Step 4 (Emerald IK Type Only)
+## Step 2 (Emerald IK Type Only)
 When using the Emerald IK Type, it is important that you setup your AI's Ranged Attack Transform correctly. For best results, it's recommended that users use an Empty GameObject or a Primitive GameObject **(Ensure you remove all colliders from your created Ranged Attack Transform)** that is parented to the ranged weapon near its muzzle or where you would like the projectiles to shoot from.
 
 ![](https://i.imgur.com/KtHzWl4.png)
@@ -41,7 +41,7 @@ When using the Emerald IK Type, it is important that you setup your AI's Ranged 
 
 ![](https://i.imgur.com/KwYzSuV.png)
 
-## Step 5 (Emerald IK Type Only)
+## Step 3 (Emerald IK Type Only)
 Lastly, assign the Ranged Attack Transform GameObject as the Emerald AI Ranged Attack Transform located under AI's Settings>Combat>Damage Settings.
 
 ![](https://i.imgur.com/bnsENxs.png)
