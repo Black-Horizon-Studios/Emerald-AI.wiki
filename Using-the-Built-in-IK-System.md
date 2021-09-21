@@ -8,7 +8,7 @@ Emerald AI features a built-in IK system that's accessible right from within the
 # Unity IK
 All AI that are not in combat will use the Unity IK type, which uses Unity's built-in IK system. AI who use the Melee Weapon Type will also use the Unity IK Type.
 
-## Step 1
+### Step 1
 First, you will need to ensure your AI's Animation Type for their model is set to Humanoid as this feature is only available for the Humanoid Animation Type. So, this feature will not work for quadrupeds.
 
 ![](https://i.imgur.com/TklRYlQ.png)
