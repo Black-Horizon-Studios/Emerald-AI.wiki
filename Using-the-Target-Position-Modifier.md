@@ -21,4 +21,4 @@ You can now freely modify the position's height and scale of the visual indicato
 
 **Note: Enusre that the gizmo does not go into the ground or this could make a target undetectable to AI.**
 
-![](https://i.imgur.com/NSGb8Lf.gif)
+![](https://i.imgur.com/a9SCGjJ.gif)
