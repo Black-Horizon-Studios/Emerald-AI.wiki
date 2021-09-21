@@ -11,11 +11,9 @@ First, you will need to ensure your AI's Animation Type for their model is set t
 ![](https://i.imgur.com/TklRYlQ.png)
 
 ## Step 2
-To enable the IK feature, go to Detection & Tags>Look At Options within the Emerald AI Editor and set Use Look At to Yes.
+To enable the IK feature, go to Detection & Tags>Look At Options within the Emerald AI Editor and set Use Look At to Yes. This will enable the feature and open up more options.
 
 ![](https://i.imgur.com/hMweVRn.png)
-
-This will enable the feature and open up more options.
 
 Most of the options are straightforward and have descriptions of their usage right within the Emerald AI Editor. The Head Look Weights control the strength of how much the AI's head is affected by the look at feature. There are options for both non-combat and combat. The same goes for the Body Weights, but control the strength of how much the AI's body is affected by look at feature.
 
