@@ -1,7 +1,7 @@
 # Setting up Ranged Weapon Hand IK
 Emerald AI 3.0 features a built-in hand IK system that allows AI who use the Ranged Weapon Type to accurately place their hands at specified points. 
 
-**Note: Version 3.0 of Emerald AI, a Humanoid Rig Animation Type, and the Emerald IK Type are required to use this feature.**
+**Note: Version 3.0 of Emerald AI, a Humanoid Rig Animation Type, and the [Emerald IK Type](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Built-in-IK-System#emerald-ik) are required to use this feature.**
 
 ![](https://i.imgur.com/DcdsJgv.png)
 
