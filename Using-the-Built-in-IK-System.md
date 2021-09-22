@@ -1,6 +1,9 @@
 # Using the Built-in IK System
 Emerald AI features a built-in IK system that's accessible right from within the Emerald AI Editor. This system allows AI to use IK to look at targets with their heads and bodies while in and out of combat. Emerald AI Agents that use the Emerald IK Type will only use it during combat and if they are using the Ranged Weapon Type.
 
+   * [Unity IK]
+   * [Emerald IK]
+
 ![](https://i.imgur.com/tcAGXXy.png)
 
 **Note: The Emerald IK Type is only available with Emerald AI 3.0.**
@@ -50,4 +53,5 @@ Lastly, assign the Ranged Attack Transform GameObject as the Emerald AI Ranged A
 
 ![](https://i.imgur.com/bnsENxs.png)
 
-[Using the Built-in IK System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Built-in-IK-System#using-the-built-in-ik-system
+[Unity IK]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Built-in-IK-System#unity-ik
+[Emerald IK]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Built-in-IK-System#emerald-ik
