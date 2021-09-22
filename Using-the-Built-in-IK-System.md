@@ -49,3 +49,5 @@ When using the Emerald IK Type, it is important that you setup your AI's Ranged 
 Lastly, assign the Ranged Attack Transform GameObject as the Emerald AI Ranged Attack Transform located under AI's Settings>Combat>Damage Settings.
 
 ![](https://i.imgur.com/bnsENxs.png)
+
+[Using the Built-in IK System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Built-in-IK-System#using-the-built-in-ik-system
