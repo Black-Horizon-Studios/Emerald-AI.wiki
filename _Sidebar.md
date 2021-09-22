@@ -28,6 +28,7 @@
    * [Setting up an Equippable and Unequippable Weapon]
    * [Setting up Ranged Weapon Hand IK]
    * [Using the Target Position Modifier]
+   * [Using the Built-in IK System]
 
 ### Troubleshooting
    * [Identifying Detection Issues]
@@ -130,3 +131,4 @@
 [Version 3.0 Upgrade Guide]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-3.0-Upgrade-Guide
 [Setting up Ranged Weapon Hand IK]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-Ranged-Weapon-Hand-IK
 [Using the Target Position Modifier]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Target-Position-Modifier
+[Using the Built-in IK System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Built-in-IK-System#using-the-built-in-ik-system
