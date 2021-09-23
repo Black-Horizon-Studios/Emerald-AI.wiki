@@ -27,6 +27,9 @@ Several variables have also been renamed which means the settings' value has bee
 * TooCloseDistance within the EmeraldAISystem script has been changed to MeleeTooCloseDistance.
 * MinAttackSpeed and MaxAttackSpeed with the EmeraldAISystem script have been made into two separate variables, one for each weapon type. These are MinMeleeAttackSpeed and MaxMeleeAttackSpeed and MinRangedAttackSpeed and MaxRangedAttackSpeed. 
 
+## Integration Changes
+All Emerald AI integrations should work the same as they did with version 2.0. However, if you are upgrading to Emerald AI 3.0, you will need to remodify the changes you made to the EmeraldAIPlayerDamage script as these will have been overwritten when importing Emerald AI 3.0. You can also choose to skip, or uncheck, the EmeraldAIPlayerDamage script when importing so your changes are not overwritten. 
+
 ## Melee Attack Distance Changes with Root Motion
 The way attack distance with Root Motion is calculate has been improved to stop more reliably. This means previous melee attack distances will likely be too large as AI stop a lot quicker than they did with previous versions. Due to the MeleeAttackDistance variable name change, the new default is a distance of 2.5 which means users will have this value applied to all AI who use melee. This is mentioned so users don't spend the time reapplying Attack Distance values that may now be too large.
 
