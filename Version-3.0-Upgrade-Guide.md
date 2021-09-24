@@ -1,5 +1,5 @@
 # Version 3.0 Upgrade Guide
-**(Emerald AI 3.0 should be live within the next few days)** Before upgrading to version 3.0, it is recommended that users backup their projects. You can see all the changes made here: [Version 3.0 Release Notes](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#30)
+**(Emerald AI 3.0 should be live within the next few days)** Before upgrading to version 3.0, it is recommended that users backup their projects. You can see all the changes made here: [Version 3.0 Release Notes](https://forum.unity.com/threads/released-emerald-ai-3-0-the-ultimate-universal-aaa-quality-ai-solution.336521/page-115#post-7376048)
 
 The main thing you will need to do before trying out version 3.0 is upgrading pre-existing AI's Animator Controllers. If you are not coming from version 2.0, you can ignore this guide.
 
