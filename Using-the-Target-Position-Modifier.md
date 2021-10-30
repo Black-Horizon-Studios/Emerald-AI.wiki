@@ -19,8 +19,8 @@ When assigning the TargetPositionModifier component to your object for the first
 
 ![](https://i.imgur.com/wFw5rmI.png)
 
-You can now freely modify the position's height and scale of the visual indicator. All Emerald AI agents will automatically aim at this point instead of the AI's center position. 
+You can now freely modify the position's height and scale of the visual indicator. All Emerald AI agents will automatically aim at this point instead of the object's center position. 
 
-**Note: Enusre that the gizmo does not go into the ground or this could make a target undetectable to AI.**
+**Note: Ensure that the gizmo does not go into the ground or this could make a target undetectable to AI.**
 
 ![](https://i.imgur.com/a9SCGjJ.gif)
