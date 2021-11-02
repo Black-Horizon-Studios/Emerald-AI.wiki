@@ -1,7 +1,7 @@
 # Setting up an AI's Layers and Tags
 An AI needs to have its gameobject assigned Unity Tags and Layers. It will also need users to specify which Unity Tags and Layers will be used in the detection process through the Emerald AI editor. 
 
-**Note:** The Unity Tag and Layers are different than Emerald AI's Factions System. The player's layer will also need to be defined within the AI's Detection Layers. The player's tag is defined within the [https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Factions-and-Faction-Manager#setting-up-faction-relations](Faction Options) tab.
+**Note:** The Unity Tag and Layers are different than Emerald AI's Factions System. The player's layer will also need to be defined within the AI's Detection Layers. The player's tag is defined within the [Faction Options](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Factions-and-Faction-Manager#setting-up-faction-relations) tab.
 
 ## Step 1
 You can assign the Unity Tags and Layers the AI uses at the top of the game object within the Inspector for each AI.
