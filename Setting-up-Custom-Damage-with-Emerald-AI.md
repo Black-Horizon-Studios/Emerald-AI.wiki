@@ -8,18 +8,17 @@ In order for a custom character controller to damage Emerald AI agents, you will
 
 Where the character controller’s weapon script gets a reference to the AI hit, you need to call the Emerald AI Damage function:
 
-### Damage
-Damages an AI with a customizable damage amount, Target Type, Transform to assign as target, and the amount of ragdoll force applied on death.
+The Damage function damages an AI with a customizable damage amount, Target Type, Transform to assign as target, and the amount of ragdoll force applied on death. You would pass your own variables within these paramters, such as the DamageAmount for your player's current weapon and the AttackerTransform for the player's current transform.
 ```c#
 Damage (int DamageAmount, TargetType AttackersTargetType, Transform YourTargetsTransform, int RagdollForce)
 ```
 
-Example:
+An example of this could look something like the following. It is important that you use EmeraldAI.EmeraldAISystem.TargetType.Player so the AI know that the target they are attacking is a player. Not doing so can cause detection issues.
 ```c#
 //Damages an AI to the YourTargetReference object
 if (YourTargetReference.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
 {
-   YourTargetReference.GetComponent<EmeraldAI.EmeraldAISystem>().Damage(YourDamageAmount, EmeraldAI.EmeraldAISystem.TargetType.Player, YourPlayerTransform, 400);
+   YourTargetReference.GetComponent<EmeraldAI.EmeraldAISystem>().Damage(YourPlayerDamageAmount, EmeraldAI.EmeraldAISystem.TargetType.Player, YourPlayerTransform, 400);
 }
 ```
 
