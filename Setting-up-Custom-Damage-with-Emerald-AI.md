@@ -9,7 +9,7 @@ using EmeraldAI;
 ``` 
 
 ## Damaging an AI
-In order for a custom character controller to damage Emerald AI agents, you will need to add some custom code as Emerald AI cannot just magically detect custom code and damage it.
+In order for a custom character controller to damage Emerald AI agents, you will need to add some custom code as Emerald AI cannot just automatically detect custom code and damage it.
 
 Where the character controller’s weapon script gets a reference to the AI hit, you need to call the Emerald AI Damage function:
 
