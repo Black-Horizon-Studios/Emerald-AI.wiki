@@ -36,7 +36,7 @@ By default, the EmeraldAIPlayerDamage script calls the DamagePlayerStandard func
 
 ![](https://i.imgur.com/pug7PHX.png)
 
-Users with custom character controllers will need to create their own function that is called within the SendPlayerDamage function of the EmeraldAIPlayerDamage script that damages their custom character controller. 
+Users with custom character controllers will need to create their own function that is called within the SendPlayerDamage function of the EmeraldAIPlayerDamage script that damages their custom character controller. This needs to damage your character controller (in whatever method is proper for your character controller) and monitor the health so you know when the player is dead.
 
 This could look something like this:
 
