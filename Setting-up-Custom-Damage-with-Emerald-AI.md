@@ -30,7 +30,7 @@ if (YourTargetReference.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
 ## Damaging the Player
 All player damage goes through a helper script called EmeraldAIPlayerDamage. Within the script, there is a function called SendPlayerDamage that receives incoming damage from Emerald AI agents (this script is automatically added to your player). You just need to create your own function within this script that damages the character controller player's health (similarly like what is done with the commented out code that damages other character controllers within this script) then call it within the SendPlayerDamage function.
 
-By default, the EmeraldAIPlayerDamage script calls the DamagePlayerStandard function within the SendPlayerDamage. 
+By default, the EmeraldAIPlayerDamage script calls the DamagePlayerStandard function within the SendPlayerDamage. There's also several examples of other character controller integrations so the process can be further shown. These can either be removed or ignored.
 
 ![](https://i.imgur.com/pug7PHX.png)
 
