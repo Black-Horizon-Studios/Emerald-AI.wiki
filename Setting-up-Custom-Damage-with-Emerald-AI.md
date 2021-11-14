@@ -42,27 +42,27 @@ This could look something like this:
 
 ```c#
 void DamagePlayerCustom(int DamageAmount)
-        {
-            if (GetComponent<YourPlayerHealth>() != null)
-            {
-                YourPlayerHealth PlayerHealth = GetComponent<YourPlayerHealth>();
-                PlayerHealth.DamagePlayer(DamageAmount);
+{
+   if (GetComponent<YourPlayerHealth>() != null)
+   {
+      YourPlayerHealth PlayerHealth = GetComponent<YourPlayerHealth>();
+      PlayerHealth.DamagePlayer(DamageAmount);
 
-                if (PlayerHealth.CurrentHealth <= 0)
-                {
-                    //Player is dead
-                    IsDead = true;
-                }
-            }
-        }
+      if (PlayerHealth.CurrentHealth <= 0)
+      {
+         //Player is dead
+         IsDead = true;
+      }
+   }
+}
 ```
 
 You could then need to ensure you call DamagePlayerCustom within the SendPlayerDamage function.
 
 ```c#
 public void SendPlayerDamage(int DamageAmount, Transform Target, EmeraldAISystem EmeraldComponent, bool CriticalHit = false)
-        {
-            //Example code for damaging the DamagePlayerCustom function created above.
-            DamagePlayerCustom(DamageAmount);
-        }
+{
+   //Example code for damaging the DamagePlayerCustom function created above.
+   DamagePlayerCustom(DamageAmount);
+}
 ```
