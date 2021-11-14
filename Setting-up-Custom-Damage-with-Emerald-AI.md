@@ -1,7 +1,7 @@
 # Setting up Custom Damage with Emerald AI
 Adding support for damaging custom character controllers or health systems it entirely possible with Emerald AI. However, this requires some basic programming knowledge as users need to know where and how to add custom damage calls through custom functions.
 
-Note: If you cannot see the Emerald AI scripts, you will need to add the EmeraldAI namespace at the top of your scripts.
+**Note:** If you cannot see the Emerald AI scripts, you will need to add the EmeraldAI namespace at the top of your scripts.
 ```c#
 using EmeraldAI;
 ``` 
