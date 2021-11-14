@@ -57,7 +57,7 @@ void DamagePlayerCustom(int DamageAmount)
 }
 ```
 
-You could then need to ensure you call DamagePlayerCustom within the SendPlayerDamage function.
+You would then need to ensure you call DamagePlayerCustom within the SendPlayerDamage function.
 
 ```c#
 public void SendPlayerDamage(int DamageAmount, Transform Target, EmeraldAISystem EmeraldComponent, bool CriticalHit = false)
