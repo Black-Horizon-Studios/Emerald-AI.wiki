@@ -29,6 +29,7 @@
    * [Setting up Ranged Weapon Hand IK]
    * [Using the Target Position Modifier]
    * [Using the Built-in IK System]
+   * [Setting up Custom Damage with Emerald AI]
 
 ### Troubleshooting
    * [Identifying Detection Issues]
@@ -132,3 +133,4 @@
 [Setting up Ranged Weapon Hand IK]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-Ranged-Weapon-Hand-IK
 [Using the Target Position Modifier]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Target-Position-Modifier
 [Using the Built-in IK System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Built-in-IK-System#using-the-built-in-ik-system
+[Setting up Custom Damage with Emerald AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-Custom-Damage-with-Emerald-AI#setting-up-custom-damage-with-emerald-ai
