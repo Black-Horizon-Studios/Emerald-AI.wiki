@@ -32,6 +32,8 @@ All player damage goes through a helper script called EmeraldAIPlayerDamage. Wit
 
 By default, the EmeraldAIPlayerDamage script calls the DamagePlayerStandard function within the SendPlayerDamage. There's also several examples of other character controller integrations so the process can be further shown. These can either be removed or ignored.
 
+**Note:** Ensure that the CombatTextSystem.Instance.CreateCombatText line is kept as this is what allows the Combat Text System to automatically work with custom character controllers.
+
 ![](https://i.imgur.com/pug7PHX.png)
 
 Users with custom character controllers would need to create their own function that is called within the SendPlayerDamage function of the EmeraldAIPlayerDamage script that damages their custom character controller. 
