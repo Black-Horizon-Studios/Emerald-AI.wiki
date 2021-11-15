@@ -64,5 +64,8 @@ public void SendPlayerDamage(int DamageAmount, Transform Target, EmeraldAISystem
 {
    //Example code for damaging the DamagePlayerCustom function created above.
    DamagePlayerCustom(DamageAmount);
+
+   //Creates damage text on the player's position, if enabled.
+   CombatTextSystem.Instance.CreateCombatText(DamageAmount, transform.position, CriticalHit, false, true);
 }
 ```
