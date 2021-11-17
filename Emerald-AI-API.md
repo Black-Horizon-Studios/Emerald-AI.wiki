@@ -158,6 +158,8 @@ public class AccessEmeraldAIExample : MonoBehaviour
 # Damaging an AI
 If you’d like to apply damage to an AI directly, for something like a custom character controller, you can do so with the code below. It is assumed you have a reference to the hit target when doing so.
 
+For a detailed guide on setting up custom damage, please see the [Setting up Custom Damage with Emerald AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-Custom-Damage-with-Emerald-AI#setting-up-custom-damage-with-emerald-ai) section.
+
 ### Damage
 Damages an AI with a customizable damage amount, Target Type, Transform to assign as target, and the amount of ragdoll force applied on death.
 ```c#
