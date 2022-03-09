@@ -9,6 +9,7 @@ alt="IMAGE ALT TEXT HERE" width="440" height="280" border="10" /></a>
 
 ## Setting up the AI Layer and Tags
 Select any AI that you would like to be compatible with Invector. Set its Unity Tag and Unity Layer to Enemy.
+
 ![](https://i.imgur.com/efba5sz.png)
 
 Next, within the Emerald AI Editor, go to Detection & Tags>Tag & Factions>Tag Options and set your settings to the Emerald Unity Tag to Enemy.
@@ -21,6 +22,7 @@ Set the Detection Layers to Enemy and Player.
 The Invector Shooter Manager needs to have the proper layer set in order for it to properly damage Emerald AI agents. With this tutorial, we are using the Enemy layer. This can be found on your Invector player. The options can become visible by pressing the Open Properties button.
 
 Press the Damage Layers button and add the Enemy layer to the Layer Mask.
+
 ![](https://i.imgur.com/t5pMdJr.png)
 
 
