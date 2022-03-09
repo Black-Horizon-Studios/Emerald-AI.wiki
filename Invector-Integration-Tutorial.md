@@ -11,9 +11,8 @@ alt="IMAGE ALT TEXT HERE" width="440" height="280" border="10" /></a>
 Select any AI that you would like to be compatible with Invector. Set its Unity Tag and Unity Layer to Enemy.
 ![](https://i.imgur.com/efba5sz.png)
 
-Next, within the Emerald AI Editor, go to Detection & Tags>Tag & Factions>Tag Options and set your settings to the following: 
-* Emerald Unity Tag to Enemy
-* Detection Layers to Enemy and Player
+Next, within the Emerald AI Editor, go to Detection & Tags>Tag & Factions>Tag Options and set your settings to the Emerald Unity Tag to Enemy.
+Set the Detection Layers to Enemy and Player.
 
 ![](https://i.imgur.com/SBxHAuZ.png)
 
