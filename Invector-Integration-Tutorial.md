@@ -15,7 +15,7 @@ Press the Damage Layers button and add the Enemy layer to the Layer Mask.
 
 
 ## vMeleeManager Code Snippet
-This code should be added right below the line onDamageHit.Invoke(hitInfo); 
+Find the vMeleeManager script within your projects and open it. This code should be added right below the line onDamageHit.Invoke(hitInfo); 
 ```c#
 //Emerald AI Damage
 if (hitInfo.targetCollider.gameObject.GetComponent<EmeraldAI.EmeraldAISystem>())
@@ -25,7 +25,7 @@ if (hitInfo.targetCollider.gameObject.GetComponent<EmeraldAI.EmeraldAISystem>())
 ```
 
 ## vProjectileControl Code Snippet
-This code should be added right below the first instance of onCastCollider.Invoke(hitInfo); and damage.damageValue = maxDamage;
+Find the vProjectileControl script within your projects and open it. This code should be added right below the first instance of onCastCollider.Invoke(hitInfo); and damage.damageValue = maxDamage;
 ```c#
 //Emerald AI Damage
 if (hitInfo.collider.gameObject.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
@@ -35,7 +35,7 @@ if (hitInfo.collider.gameObject.GetComponent<EmeraldAI.EmeraldAISystem>() != nul
 ```
 
 ## vExplosive Code Snippet
-This code should be added right below the line colliders[i].gameObject.ApplyDamage(_damage, null);
+Find the vExplosive script within your projects and open it. This code should be added right below the line colliders[i].gameObject.ApplyDamage(_damage, null);
 ```c#
 //Emerald AI Damage
 if (colliders[i].gameObject.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
@@ -45,7 +45,7 @@ if (colliders[i].gameObject.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
 ```
 
 ## EmeraldAIPlayerDamage Code Snippet
-This code should replace the current DamageInvectorPlayer function code as it has been updated to allow blocking.
+Find the EmeraldAIPlayerDamage script within your projects and open it. This code should replace the current DamageInvectorPlayer function code as it has been updated to allow blocking.
 ```c#
 void DamageInvectorPlayer (int DamageAmount, Transform Target)
         {
