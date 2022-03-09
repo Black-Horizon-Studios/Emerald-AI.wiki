@@ -7,7 +7,7 @@ In order for Emerald AI to work correctly, your scenes must be baked with Unityâ
 " target="_blank"><img src="http://img.youtube.com/vi/he-oUJVES0k/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="440" height="280" border="10" /></a>
 
-## Setting up the Shooter Manager
+## Setting up the Shooter Manager (Important)
 The Invector Shooter Manager needs to have the proper layer set in order for it to properly damage Emerald AI agents. With this tutorial, we are using the Enemy layer. This can be found on your Invector player. The options can become visible by pressing the Open Properties button.
 
 Press the Damage Layers button and add the Enemy layer to the Layer Mask.
