@@ -10,6 +10,7 @@ You can assign the Unity Tags and Layers the AI uses at the top of the game obje
 
 ## Step 2
 You can setup your AI's detection Unity Tags and Layers through the Detection & Tags>Tag & Faction Options>Tag Options. Emerald AI needs these Unity Tags and Layers for its detection system so only valid objects are searched for. Ensure these are setup correctly according to your project. Note: The Emerald AI tag and AI Layer are not required.
+
 ![](https://i.imgur.com/W3cEGXn.png)
 
 | Setting  | Description |
