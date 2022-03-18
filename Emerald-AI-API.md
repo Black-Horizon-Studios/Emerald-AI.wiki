@@ -365,7 +365,7 @@ Debug.Log(EventsManager.GetAIRelation(EmeraldComponent.TargetEmerald));
 ### SetPlayerRelation
 Sets the relation of the player and this AI to Enemy.
 ```c#
-EventsManager.SetPlayerRelation(EmeraldAISystem.PlayerFactionClass.RelationType Relation)
+EventsManager.SetPlayerRelation()
 ```
 Example:
 ```c#
