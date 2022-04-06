@@ -102,5 +102,7 @@ void DamageInvectorPlayer (int DamageAmount, Transform Target)
         }
 ```
 
+![](https://i.imgur.com/8DexMou.png)
+
 This concludes the Invector TPC integration tutorial, if something isn’t working correctly, re-watch the tutorial video to ensure nothing was missed. If you’re having issues with implementing Invector TPC, and you’ve gone through the tutorial video, support can be provided at: Support@BlackHorizonStudios.com
 
