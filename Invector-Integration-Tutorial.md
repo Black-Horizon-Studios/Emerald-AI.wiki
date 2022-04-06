@@ -102,7 +102,9 @@ void DamageInvectorPlayer (int DamageAmount, Transform Target)
         }
 ```
 
-![](https://i.imgur.com/8DexMou.png)
+Lastly, ensure that the DamageInvectorPlayer(int DamageAmount, Transform Target) function we just created is being called within the SendPlayerDamage function of EmeraldAIPlayerDamage script. Without this, the player cannot be damaged as the DamageInvectorPlayer function is never called.
+
+![](https://i.imgur.com/16kUIhj.png)
 
 This concludes the Invector TPC integration tutorial, if something isn’t working correctly, re-watch the tutorial video to ensure nothing was missed. If you’re having issues with implementing Invector TPC, and you’ve gone through the tutorial video, support can be provided at: Support@BlackHorizonStudios.com
 
