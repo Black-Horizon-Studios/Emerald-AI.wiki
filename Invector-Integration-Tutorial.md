@@ -106,5 +106,5 @@ Lastly, ensure that the DamageInvectorPlayer(int DamageAmount, Transform Target)
 
 ![](https://i.imgur.com/16kUIhj.png)
 
-This concludes the Invector TPC integration tutorial, if something isn’t working correctly, re-watch the tutorial video to ensure nothing was missed. If you’re having issues with implementing Invector TPC, and you’ve gone through the tutorial video, support can be provided at: Support@BlackHorizonStudios.com
+This concludes the Invector TPC integration tutorial, if something isn’t working correctly, go through the tutorial again to ensure nothing was missed. If you’re having issues with implementing Invector TPC, and you’ve gone through the tutorial video, support can be provided at: Support@BlackHorizonStudios.com
 
