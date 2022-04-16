@@ -3,10 +3,6 @@ This tutorial will get Emerald AI working with Invector Third Person Controller.
 
 In order for Emerald AI to work correctly, your scenes must be baked with Unity’s NavMesh. For a quick guide on how to do so, see Unity’s guide here: [Baking your Scene with Unity's NavMesh](https://docs.unity3d.com/Manual/nav-BuildingNavMesh.html). Your AI’s attack animations will also need to have Attack Animation Events for ranged/melee attacks. See the tutorial on doing this here: [Attack Animation Event Tutorial](https://www.youtube.com/watch?v=s_lLt0xUrF8)
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=he-oUJVES0k
-" target="_blank"><img src="http://img.youtube.com/vi/he-oUJVES0k/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="440" height="280" border="10" /></a>
-
 ## Setting up the AI Layer and Tags
 Select any AI that you would like to be compatible with Invector. Set its Unity Tag and Unity Layer to Enemy.
 
