@@ -67,6 +67,7 @@
 
 
 ### Asset Integration Tutorials
+* [(STP) Survival Template PRO Integration]
 * [Invector Integration]
 * [Game Kit Controller Integration]
 * [UFPS Integration Tutorial]
@@ -95,6 +96,7 @@
 [UFPS Integration Tutorial]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/UFPS-Integration-Tutorial
 [Game Kit Controller Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Game-Kit-Controller-Integration
 [Horror FPS Kit Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Horror-FPS-Kit-Integration
+[(STP) Survival Template PRO Integration]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/(STP)-Survival-Template-PRO-Integration#stp-survival-template-pro-integration
 [Offensive Abilities]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-Ability-Object#offensive-abilities
 [Support Abilities]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-Ability-Object#support-abilities
 [Summoning Abilities]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-an-AI-Ability-Object#summoning-abilities
