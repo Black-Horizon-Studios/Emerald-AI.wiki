@@ -3,7 +3,7 @@ The Target Position Modifier component modifies the height of non-AI targets and
 
 **Note: Version 3.0 of Emerald AI is required to use this feature.**
 
-![](![](https://i.imgur.com/251xlRE.png))
+![](https://i.imgur.com/251xlRE.png)
 
 ## Step 1
 First, you will need to add the TargetPositionModifier component to the desired object or player. You can do this by selecting the object, pressing the Add Component button, and typing in TargetPositionModifier. 
@@ -12,7 +12,7 @@ First, you will need to add the TargetPositionModifier component to the desired 
 
 Selecting the script will add it to your object.
 
-![](![](https://i.imgur.com/KodS03a.png))
+![](https://i.imgur.com/KodS03a.png)
 
 ## Step 2
 When assigning the TargetPositionModifier component to your object for the first time, the default position will be placed at the object's center position, which will likely be too low as shown below.
