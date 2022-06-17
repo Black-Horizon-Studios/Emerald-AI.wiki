@@ -38,4 +38,4 @@ Ensure everything is working correctly by watching the Target Position Modifier 
 
 ![](https://i.imgur.com/e0HI232.png)
 
-**Note: Ensure that the gizmo does not go into the ground or this could make a target undetectable to AI.**
+**Note: Ensure that the gizmo does not go into the ground or go above the collider as this could make a target undetectable to AI.**
