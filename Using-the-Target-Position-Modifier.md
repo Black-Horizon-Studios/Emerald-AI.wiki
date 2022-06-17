@@ -17,7 +17,7 @@ Selecting the script will add it to your object.
 ## Step 2
 When assigning the TargetPositionModifier component to your object for the first time, the default position will be placed at the object's center position, which will likely be too low as shown below.
 
-![](https://i.imgur.com/wFw5rmI.png)
+![](https://i.imgur.com/v8JT9Ae.png)
 
 You can now freely modify the position's height and scale of the visual indicator. All Emerald AI agents will automatically aim at this point instead of the object's center position. 
 
