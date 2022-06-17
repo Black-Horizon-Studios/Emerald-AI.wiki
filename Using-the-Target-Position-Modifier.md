@@ -31,4 +31,11 @@ Further adjust the Height Modifier so that it's near the player's head or chest 
 
 ![](https://i.imgur.com/xlxeUoA.png)
 
+# Step 3
+Ensure everything is working correctly by watching the Target Position Modifier point during runtime. If you character controller supports crouching, ensure the position of the point properly adjusts to the height changes as it should stay at the same height within the collider.
+
+![](https://i.imgur.com/GXSfIXP.png)
+
+![](https://i.imgur.com/e0HI232.png)
+
 **Note: Ensure that the gizmo does not go into the ground or this could make a target undetectable to AI.**
