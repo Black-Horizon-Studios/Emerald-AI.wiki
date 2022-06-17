@@ -19,7 +19,11 @@ When assigning the TargetPositionModifier component to your object for the first
 
 ![](https://i.imgur.com/J2Hmsds.png)
 
-If you are using a Target Position Modifier on your player, you will need to set the Position Source to Collider. This will allow the Target Position Modifier to use your player's collider's bounds for calculating the height. This will allow for improved positioning and allow the position to dynamically adjust if your player's collider changes height for something like crouching. However, this will still require some modification.
+If you are using a Target Position Modifier on your player, you will need to set the Position Source to Collider. This will allow the Target Position Modifier to use your player's collider's bounds for calculating the height. 
+
+![](https://i.imgur.com/wbYwTSy.png)
+
+This will allow for improved positioning and allow the position to dynamically adjust if your player's collider changes height for something like crouching. However, this will still require some modification.
 
 ![](https://i.imgur.com/t15PX6D.png)
 
