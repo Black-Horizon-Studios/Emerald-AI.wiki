@@ -15,9 +15,17 @@ Selecting the script will add it to your object.
 ![](https://i.imgur.com/KodS03a.png)
 
 ## Step 2
-When assigning the TargetPositionModifier component to your object for the first time, the default position will be placed at the object's center position, which will likely be too low as shown below.
+When assigning the TargetPositionModifier component to your object for the first time, the default position will be placed at the object's center position, which will likely be near the base as shown below. (Invector character controller is being used in this example)
+
+![](https://i.imgur.com/J2Hmsds.png)
+
+If you are using a Target Position Modifier on your player, you will need to set the Position Source to Collider. This will allow the Target Position Modifier to use your player's collider's bounds for calculating the height. This will allow for improved positioning and allow the position to dynamically adjust if your player's collider changes height for something like crouching. However, this will still require some modification.
 
 ![](https://i.imgur.com/t15PX6D.png)
+
+Further adjust the Height Modifier so that it's near the player's head. Ensure that this is still well within the collider's area or else it can cause detection issues.
+
+![](https://i.imgur.com/xlxeUoA.png)
 
 You can now freely modify the position's height and scale of the visual indicator. All Emerald AI agents will automatically aim at this point instead of the object's center position. 
 
