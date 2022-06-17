@@ -27,12 +27,8 @@ This will allow for improved positioning and allow the position to dynamically a
 
 ![](https://i.imgur.com/t15PX6D.png)
 
-Further adjust the Height Modifier so that it's near the player's head. Ensure that this is still well within the collider's area or else it can cause detection issues.
+Further adjust the Height Modifier so that it's near the player's head or chest area. Ensure that this is still well within the collider's area or else it can cause detection issues. All Emerald AI agents will automatically aim or look at this point instead of the object's center position. 
 
 ![](https://i.imgur.com/xlxeUoA.png)
 
-You can now freely modify the position's height and scale of the visual indicator. All Emerald AI agents will automatically aim at this point instead of the object's center position. 
-
 **Note: Ensure that the gizmo does not go into the ground or this could make a target undetectable to AI.**
-
-![](https://i.imgur.com/a9SCGjJ.gif)
