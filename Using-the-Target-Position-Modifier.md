@@ -12,7 +12,7 @@ First, you will need to add the TargetPositionModifier component to the desired 
 
 Selecting the script will add it to your object.
 
-![](https://i.imgur.com/KodS03a.png)
+![](https://i.imgur.com/chm1hq8.png)
 
 ## Step 2
 When assigning the TargetPositionModifier component to your object for the first time, the default position will be placed at the object's center position, which will likely be near the base as shown below. (Invector character controller is being used in this example)
