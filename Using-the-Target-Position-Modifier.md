@@ -27,7 +27,9 @@ This will allow for improved positioning and allow the position to dynamically a
 
 ![](https://i.imgur.com/t15PX6D.png)
 
-Further adjust the Height Modifier so that it's near the player's head or chest area. Ensure that this is still well within the collider's area or else it can cause detection issues. All Emerald AI agents will automatically aim or look at this point instead of the object's center position. 
+Further adjust the Height Modifier so that it's near the player's head or chest area. Ensure that this is still well within the collider's area or else it can cause detection issues. All Emerald AI agents will automatically aim or look at this point instead of the object's center position.
+
+![](https://i.imgur.com/Ck5hioG.png)
 
 ![](https://i.imgur.com/xlxeUoA.png)
 
