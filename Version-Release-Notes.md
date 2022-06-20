@@ -76,8 +76,7 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.0.
 
 
 ## 3.0.1
-Updated Emerald AI's offline documentaion to say Emerald AI 3.0 to avoid confusion as previously it said Emerald AI 2.0. Both of these docs link to the [Emerald AI Wiki](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki#emerald-ai-wiki) site which is still highly recommended for the most up to date documentation.
-Fixed a bug that didn't allow the ResetAI API to work correctly.
+* Fixed a bug that didn't allow the ResetAI API to work correctly.
 
 
 ## 3.0
