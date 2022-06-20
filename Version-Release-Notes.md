@@ -2,12 +2,82 @@
 Here you can see all of Emerald AI's Release Notes starting from version 2.4.0.
 
 ## Table of Contents
+* [3.1.5.2](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#3152)
+* [3.1.5.1](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#3151)
+* [3.1.5](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#315)
+* [3.1.2](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#312)
+* [3.1.1](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#311)
+* [3.1.0](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#310)
+* [3.0.1](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#301)
 * [3.0](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#30)
 * [2.4.2.1](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#2421)
 * [2.4.2](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#242)
 * [2.4.1.1](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#2411)
 * [2.4.1](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#241)
 * [2.4.0](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Version-Release-Notes#240)
+
+## 3.1.5.2
+* Fixed a bug that could stop an AI from dealing damage to a player if the player attacks an AI before it was detected.
+* Added a button to the Location Based Damage editor that takes the user to the Location Based Damage tutorial.
+
+## 3.1.5.1
+* Fixed a miscalculation in the runtime Target Position Modifier code.
+
+## 3.1.5
+* Improved the Target Position Modifier script to allow a character controller's collider to be used for positioning (with still allowing for a height offset). This allows for the hit point to reposition during runtime if a player crouches and the collider changes size.
+* Improved the way line of sight detects targets (both detected and undetected) by using the collider's bounds.
+* Improved some code in the SearchForTarget function.
+* Improved the way the movement blend trees use their movement turning animations so they're more likely to play during movement turns. This is especially noticeable for quadruped models with turning animations.
+* An option called Movement Turning Sensitivity has been added to AI's Settings>Movement>Turning Settings to adjust the above option. A value of 1 was the original amount and the new default is a value of 2.
+* Fixed a bug that could cause some character controllers to not reliably be detected.
+* Fixed a bug that wouldn't properly apply some ranged animations to an AI that was using the Both Weapon Types option.
+* Fixed a bug that could allow an AI to rotate towards non-combat position while playing an Emote Animation.
+* Fixed a bug that caused an error when killing an AI that hadn't yet detected a target.
+* Fixed a bug that allowed a hit effect to spawn on both the default hit position and the impact effect position when using Location Based Damage (This should only be played once from the impact effect position).
+
+
+## 3.1.2
+* Added the ability to import and export waypoint data so they can be shared between multiple AI. This can be found within the Waypoint Editor.
+* Added an external script (that's attached to an AI) to it the ability to cancel their current target if it becomes obstructed for a customizable amount of seconds (AI using this script must be using the Line of Sight Detection Type). This script is called AdvancedLineOfSight.
+* Fixed a bug that could cause the Obstruction Layers to not work correctly with the melee Weapon Type.
+* Fixed a few bugs that could cause a target to be incorrectly obstructed or detected. This is especially important for character controllers as the parent transform with a rigidbody could be grabbed as the target instead of the intended target with the collider.
+
+
+## 3.1.1
+* Fixed a bug that didn't allow AI using Root Motion to correctly run.
+* Reduced the transition speed between idle and run so it happens more gradually rather than near instantly (Root Motion Only)
+* Fixed a bug that sometimes didn't allow ragdolls to be properly initialized on death.
+* Fixed 2 of the demo scenes that didn't correctly have a material applied.
+* Added a Companion Example scene.
+* Added an example script called SetCompanionFollower so users have an example for assigning a companion's follower through code.
+
+## 3.1.0
+* Removed all previous demo scenes and files and replaced them with new Emerald AI demos and new models with root motion animations to better showcase Emerald AI's features and capabilities.
+* Completely restructured all demo files so they no longer have to be imported and so the folder structure is cleaner. While it's highly recommended users include the demo files and scenes, the Demo folder can now be excluding when initially importing Emerald AI.
+* Some previous unused scripts were removed.
+* Added new AI prefabs to help get users get started quicker.
+* Current Improvements
+* New Demos and demo models to better show Emerald AI's features and capabilities.
+* Big improvements to how Emerald AI's Root Motion is calculated which allows for much smoother transitions, more fluid movement, and stopping quicker. This is showcased in the new Emerald AI demos.
+* Allowed the WalkFootstepSound and RunFootstepSound to play when called from stationary turn animations so footstep sounds could be played while turning.
+* Added new AI prefabs to help get users get started quicker.
+* Added Force Walk Distance to the Emerald AI Editor (located under AI's Settings>Combat>Damage Settings) that allows users control the distance in which an AI will start walking instead of running as it approaches its target. This setting can also be set to 0 if users would like this feature disabled.
+* Current Fixes
+* Fixed a bug that allowed AI using Line of Sight to sometimes detect targets through the floors and walls both on the first time detecting a target and after kill one.
+* Fixed various bugs related to companion AI.
+* Fixed a bug that caused some EmeraldAIProjectiles script to not properly set the added sphere collider to (0,0,0) which resulted in incorrect projectile collisions.
+* Fixed a bug that caused foot sliding when using run animations.
+* Fixed a bug that could allow some AI to get stuck in a loop of their turning left and turning right animations.
+* Fixed a bug that sometimes allowed an AI to skip its second waypoint when using the Loop or Reverse Waypoint Types.
+* Fixed a bug that didn't allow an AI's Stopping Distance to be set to its Attack Distance when getting a target while in the process of reversing its waypoints.
+* Fixed a few warning messages from some of Emerald AI's scripts.
+* Stopped allowing warning messages to be displayed for setting up a faction and melee attacks/ranged abilities when using a non-combat Passive AI.
+* Added a check to ensure the file path of an Animator Controller exists before regenerating an Animator Controller (When pressing the Regenerate Animator Controller button). This previously lead to a lost reference to the AI's Animator Controller. Instead, this notifies users to just clear the Animator Controller and create a new one which will fix the missing reference and update the Animator Controller.
+
+
+## 3.0.1
+Updated Emerald AI's offline documentaion to say Emerald AI 3.0 to avoid confusion as previously it said Emerald AI 2.0. Both of these docs link to the [Emerald AI Wiki](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki#emerald-ai-wiki) site which is still highly recommended for the most up to date documentation.
+Fixed a bug that didn't allow the ResetAI API to work correctly.
 
 
 ## 3.0
