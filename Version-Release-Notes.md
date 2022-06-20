@@ -80,8 +80,6 @@ Here you can see all of Emerald AI's Release Notes starting from version 2.4.0.
 
 
 ## 3.0
-Emerald AI 3.0 Release Notes
-
 **Improvements/Features**
 * Added the ability for projectile abilities to to stay stuck into targets based on the colliders hit allowing them to move with their current target, when Sticks Into Objects is enabled.
 * Added the ability for projectiles to be used with Location Based Damage AI so projectiles, such as arrows, stay stuck into the colliders of an AI's body that were hit.
