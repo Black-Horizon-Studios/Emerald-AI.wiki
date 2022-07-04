@@ -3,7 +3,7 @@ Emerald AI features a built-in IK system that's accessible right from within the
 
 ![](https://i.imgur.com/tcAGXXy.png)
 
-**Note: The Emerald IK Type is only available with Emerald AI 3.0+.**
+**Note: The Emerald IK Type is only available with Emerald AI 3.0.**
 
 ## Table of Contents 
    * [Unity IK]
