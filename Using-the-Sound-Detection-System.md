@@ -32,3 +32,12 @@ Unaware - This will only be triggered after an AI has become suspicious or aware
 Suspicious - This will only be triggered once and after an AI has reached a Suspicious Level. It will not trigger again until after the AI has engaged with a target or if it has reached the Suspicious Level.
 
 Aware - This will only be triggered once and after an AI has reached a Threat Level of Aware. It will not trigger again until after the AI has engaged with a target or if it has reached the Aware Level.
+
+## Step 3
+Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This data can be shared between multiple AI and each AI with this data will follow the actions.
+
+With this example, when an AI reaches a Suspicious Level, it will play the specified emote animation, play the specified dialogue, wait 1 second, and then generate a random waypoint within 8 units of the loudest target. 
+
+![](https://i.imgur.com/G4wY51F.png)
+
+![](https://i.imgur.com/OU7YfYi.png)
