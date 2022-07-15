@@ -39,5 +39,3 @@ Each Threat Level has its own Action Data that holds a list of actions that the 
 With this example, when an AI reaches a Suspicious Level, it will play the specified emote animation, play the specified dialogue, wait 1 second, and then generate a random waypoint within 8 units of the loudest target. 
 
 ![](https://i.imgur.com/G4wY51F.png)
-
-![](https://i.imgur.com/OU7YfYi.png)
