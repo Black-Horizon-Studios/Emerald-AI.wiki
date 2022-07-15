@@ -36,6 +36,10 @@ Aware - This will only be triggered once and after an AI has reached a Threat Le
 ## Step 3
 Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This allows users to set different kinds of actions that the AI can do all within one data object. Delays in between each action can further help create unique and believable functionality. This data can be shared between multiple AI.
 
-With this example, when an AI reaches a Suspicious Level, it will play the specified emote animation, play the specified dialogue, wait 1 second, and then generate a random waypoint within 8 units of the loudest target. 
+With this example, when an AI reaches a Suspicious Level, it will play the specified emote animation, play the specified sound clip, wait 1 second, and then generate a random waypoint within 8 units of the loudest target. 
 
 ![](https://i.imgur.com/G4wY51F.png)
+
+Upon selecting the Action Dropdown, you will see a list of possible actions an AI can take. You can use 1 or a combination of different actions (More actions will be added with future updates and based on user feedback).
+
+![](https://i.imgur.com/Yjk5F5l.png)
