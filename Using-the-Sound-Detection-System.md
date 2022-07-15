@@ -25,7 +25,7 @@ Now that the Sound Detection System has been added, it should look like the foll
 
 ![](https://i.imgur.com/LQE1uOM.png)
 
-The Sound Detection Component is broken down into 3 threat levels with each being triggered when the Threat Level value threshold is met:
+The Sound Detection Component is broken down into 3 threat levels with each being triggered when the Current Noise Level value threshold is met:
 
 Unaware - Controls the actions that happen when the AI becomes unaware. This will only be triggered after an AI has become suspicious or aware or if its target has been lost or too quite to be detected.
 
