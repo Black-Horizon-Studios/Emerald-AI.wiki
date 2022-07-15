@@ -1,8 +1,6 @@
 # Using the Sound Detection System
 
-<span style="color:red"> *(Emerald AI's Sound Detection system is an upcoming feature that will be available with the v3.2 update)*</span>
-
-<span style="color:blue">some *blue* text</span>
+**(Emerald AI's Sound Detection system is an upcoming feature that will be available with the v3.2 update)**
 
 Emerald AI's Sound Detection system is an external component that gives AI the ability to hear unseen targets by tracking their noise levels. When targets are heard, their movement and velocity is tracked to simulate noise levels for nearby AI to detect. As a target is moving, their sound level is stored and incrementally raises any nearby AI's Threat Level. Depending on the Threat Level an AI reaches, it will trigger a list of modular user set actions (such as move to the loudest target's position or generate a new waypoint to get a better look at what might be making noises).
 
