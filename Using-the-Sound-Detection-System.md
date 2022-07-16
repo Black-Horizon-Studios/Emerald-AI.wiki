@@ -33,15 +33,15 @@ The Sound Detection Settings gives users control over how often sound detection 
 
 ![](https://i.imgur.com/BTeiRGc.png)
 
-There are 3 threat levels with each being triggered when the Current Noise Level value threshold is met.
-
-![](https://i.imgur.com/OTgg6Jr.png)
+There are 3 threat levels with each being triggered when the Current Noise Level value threshold is met:
 
 Unaware - This will only be triggered after an AI has become suspicious or aware or if its target has been lost or too quite to be detected.
 
 Suspicious - This will only be triggered once and after an AI has reached a Suspicious Level. It will not trigger again until after the AI has engaged with a target or if it has reached the Suspicious Level.
 
 Aware - This will only be triggered once and after an AI has reached a Threat Level of Aware. It will not trigger again until after the AI has engaged with a target or if it has reached the Aware Level.
+
+![](https://i.imgur.com/OTgg6Jr.png)
 
 ## Step 3
 Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This allows users to set different kinds of actions that the AI can do all within one data object. Delays in between each action can further help create unique and believable functionality. This data can be shared between multiple AI.
