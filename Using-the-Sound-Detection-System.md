@@ -36,7 +36,7 @@ The Sound Detection Settings gives users control over how often sound detection 
 ![](https://i.imgur.com/BTeiRGc.png)
 
 ### Threat Levels
-There are 3 threat levels with each being triggered when the Current Noise Level value threshold is met. Each threat level can hold one Action Data object and each Action Data can hold one or many actions that will each be executed in order (this is explained more in-depth in the next section).
+There are 3 threat levels with each being triggered when the Current Noise Level value threshold is met.
 
 Unaware - This will only be triggered after an AI has become suspicious or aware or if its target has been lost or too quite to be detected.
 
@@ -47,7 +47,7 @@ Aware - This will only be triggered once and after an AI has reached a Threat Le
 ![](https://i.imgur.com/OTgg6Jr.png)
 
 ## Step 3
-Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This allows users to set different kinds of actions that the AI can do all within one data object. Delays in between each action can further help create unique and believable functionality. This data can be shared between multiple AI.
+Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This allows users to set different kinds of actions that the AI can do all within one Action Data object. Delays in between each action can further help create unique and believable functionality. This data can be shared between multiple AI.
 
 With this example, when an AI reaches a Suspicious Level, it will play the specified emote animation, play the specified sound clip, wait 1 second, and then generate a random waypoint within 8 units of the loudest target. 
 
