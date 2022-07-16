@@ -25,7 +25,7 @@ To make things easier to edit, you can drag the newly added component as the top
 ## Step 2
 Now that the Sound Detection System has been added, it should look like the following:
 
-![](https://i.imgur.com/RmxXOLe.png)
+
 
 The Sound Detection Component is broken down into 3 threat levels with each being triggered when the Current Noise Level value threshold is met:
 
