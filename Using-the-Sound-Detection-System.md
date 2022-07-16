@@ -42,6 +42,6 @@ With this example, when an AI reaches a Suspicious Level, it will play the speci
 
 ![](https://i.imgur.com/TvWXBQH.png)
 
-Upon selecting the Action Dropdown, you will see a list of possible actions an AI can take. You can use 1 or a combination of different actions (More actions will be added with future updates and based on user feedback).
+Upon selecting the Action Type dropdown, you will see a list of possible actions an AI can take. You can use 1 or a combination of different actions (More actions will be added with future updates and based on user feedback/suggestions).
 
 ![](https://i.imgur.com/lUIJYGR.png)
