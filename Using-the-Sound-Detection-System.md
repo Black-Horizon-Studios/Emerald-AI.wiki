@@ -23,16 +23,19 @@ To make things easier to edit, you can drag the newly added component as the top
 ![](https://i.imgur.com/zrTsRcV.png)
 
 ## Step 2
-The Sound Detection Component has 3 sections:
+After you have added the Sound Detection System to your AI, you will see the script as a whole. This guide will break the script down in 3 sections:
 
+### Sound Detection Info
 The Sound Detection Info gives real-time information on the AI's current threat level and its currently detected noise levels.
 
 ![](https://i.imgur.com/IKn1Sxg.png)
 
+### Sound Detection Settings
 The Sound Detection Settings gives users control over how often sound detection calculations are made, the minimum needed velocity, the how quickly noise level will raise, and how quickly the noise level will fall.
 
 ![](https://i.imgur.com/BTeiRGc.png)
 
+### Threat Levels
 There are 3 threat levels with each being triggered when the Current Noise Level value threshold is met:
 
 Unaware - This will only be triggered after an AI has become suspicious or aware or if its target has been lost or too quite to be detected.
