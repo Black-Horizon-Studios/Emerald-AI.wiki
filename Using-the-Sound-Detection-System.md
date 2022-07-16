@@ -23,11 +23,19 @@ To make things easier to edit, you can drag the newly added component as the top
 ![](https://i.imgur.com/zrTsRcV.png)
 
 ## Step 2
-Now that the Sound Detection System has been added, it should look like the following:
+The Sound Detection Component has 3 sections:
 
+The Sound Detection Info gives real-time information on the AI's current threat level and its currently detected noise levels.
 
+![](https://i.imgur.com/IKn1Sxg.png)
 
-The Sound Detection Component is broken down into 3 threat levels with each being triggered when the Current Noise Level value threshold is met:
+The Sound Detection Settings gives users control over how often sound detection calculations are made, the minimum needed velocity, the how quickly noise level will raise, and how quickly the noise level will fall.
+
+![](https://i.imgur.com/BTeiRGc.png)
+
+There are 3 threat levels with each being triggered when the Current Noise Level value threshold is met.
+
+![](https://i.imgur.com/OTgg6Jr.png)
 
 Unaware - This will only be triggered after an AI has become suspicious or aware or if its target has been lost or too quite to be detected.
 
