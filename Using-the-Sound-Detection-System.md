@@ -57,7 +57,7 @@ Display a debug message that reads "What was that?!" to the Unity Console.
 ![](https://i.imgur.com/30OFyxd.png)
 
 ### Simple
-Display a debug message that reads "What was that?!" to the Unity Console, move to the loudest detected target, and then wait3 seconds.
+Display a debug message that reads "What was that?!" to the Unity Console, move to the loudest detected target, and then wait 3 seconds.
 
 ![](https://i.imgur.com/qLiDPvC.png)
 
