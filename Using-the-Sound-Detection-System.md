@@ -47,7 +47,25 @@ Aware - This will only be triggered once and after an AI has reached a Threat Le
 ![](https://i.imgur.com/OTgg6Jr.png)
 
 ## Step 3
-Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This allows users to set different kinds of actions that the AI can do all within one Action Data object. Delays in between each action can further help create unique and believable functionality. This data can be shared between multiple AI.
+Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This allows users to set different kinds of actions that the AI can do all within one Action Data object. Delays and conditions in between each action can further help create unique and believable functionality. This data can be shared between multiple AI.
+
+Since this is a pretty in-depth and complex system, it will be explained in segments from very simple actions to more complex ones. Assume the following action object is called when an AI reaches the Suspicious Threat Level.
+
+### Very Simple
+Display a debug message that reads "What was that?!" to the Unity Console.
+![](https://i.imgur.com/30OFyxd.png)
+
+### Simple
+Display a debug message that reads "What was that?!" to the Unity Console, move to the loudest detected target, and then wait3 seconds.
+![](https://i.imgur.com/qLiDPvC.png)
+
+### Intermediate
+Display a debug message that reads "What was that?!" to the Unity Console, play an emote animation with an ID of 1, delay the next action by 1 second, move to the loudest detected target, and then wait 3 seconds.
+![](https://i.imgur.com/BToMUgb.png)
+
+### Advanced
+Display a debug message that reads "What was that?!" to the Unity Console, play an emote animation with an ID of 1, delay the next action by 1 second, generate 2 waypoints within a radius of 5 units of loudest detected target waiting 2 seconds in between each waypoint, wait with a condition for the AI to finish reaching all waypoints, and then display a debug message that reads "Hmm...guess I'm hearing things..." to the Unity Console.
+![](https://i.imgur.com/BToMUgb.png)
 
 With this example, when an AI reaches a Suspicious Level, it will play the specified emote animation, play the specified sound clip, wait 1 second, and then generate a random waypoint within 8 units of the loudest target. 
 
