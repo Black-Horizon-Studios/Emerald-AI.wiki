@@ -71,14 +71,5 @@ Display a debug message that reads "What was that?!" to the Unity Console, play 
 
 ![](https://i.imgur.com/ZGcO99n.png)
 
-//Remove below
-With this example, when an AI reaches a Suspicious Level, it will play the specified emote animation, play the specified sound clip, wait 1 second, and then generate a random waypoint within 8 units of the loudest target. 
-
-![](https://i.imgur.com/TvWXBQH.png)
-
-Upon selecting the Action Type dropdown, you will see a list of possible actions an AI can take. You can use 1 or a combination of different actions (More actions will be added with future updates and based on user feedback/suggestions).
-
-![](https://i.imgur.com/lUIJYGR.png)
-
 ## Step 4
 When a target is within an AI's Detection Radius, it will automatically be added to the AI's Sound Detection System so its noise level can be tracked. Multiple targets can be tracked at once and each target's noise data is stored. All targets will contribute to the AI's Noise Detection Level. When one of an of AI's Threat Level thresholds is met, it will invoke the action for that Threat Level.
