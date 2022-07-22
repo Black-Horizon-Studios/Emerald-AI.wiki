@@ -69,7 +69,7 @@ Display a debug message that reads "What was that?!" to the Unity Console, play 
 ### Advanced
 Display a debug message that reads "What was that?!" to the Unity Console, play an emote animation with an ID of 1, delay the next action by 1 second, generate 2 waypoints within a radius of 5 units of loudest detected target waiting 2 seconds in between each waypoint, wait with a condition for the AI to finish reaching all waypoints, and then display a debug message that reads "Hmm...guess I'm hearing things..." to the Unity Console.
 
-![](https://i.imgur.com/BToMUgb.png)
+![](https://i.imgur.com/ZGcO99n.png)
 
 //Remove below
 With this example, when an AI reaches a Suspicious Level, it will play the specified emote animation, play the specified sound clip, wait 1 second, and then generate a random waypoint within 8 units of the loudest target. 
