@@ -71,5 +71,10 @@ Display a debug message that reads "What was that?!" to the Unity Console, play 
 
 ![](https://i.imgur.com/ZGcO99n.png)
 
+### Complex
+Display a debug message that reads "What was that?!" to the Unity Console, have the AI enter its combat state (allowing it to equip its weapon and use its combat animations), delay the next action by 1 second, set it to use its run animations, generate 2 waypoints within a radius of 5 units of loudest detected target waiting 2 seconds in between each waypoint, wait with a condition for the AI to finish reaching all waypoints, exit its combat state (allowing it to unequip its weapon and use its non-combat animations), reset all other settings back to their defaults, and then display a debug message that reads "Hmm...guess I'm hearing things..." to the Unity Console.
+
+![](https://i.imgur.com/sJZK8tk.png)
+
 ## Step 4
 When a target is within an AI's Detection Radius, it will automatically be added to the AI's Sound Detection System so its noise level can be tracked. Multiple targets can be tracked at once and each target's noise data is stored. All targets will contribute to the AI's Noise Detection Level. When one of an of AI's Threat Level thresholds is met, it will invoke the action for that Threat Level.
