@@ -33,7 +33,7 @@ Aware - This will only be triggered once and after an AI has reached a Threat Le
 ![](https://i.imgur.com/OTgg6Jr.png)
 
 # Actions
-Since this is a pretty in-depth and complex system, it will be explained in segments from very simple actions to more complex ones. Assume the following action object is called when an AI reaches the Suspicious Threat Level.
+Action Objects are a list of modular actions an AI will make when certain sound related mechanics happen, such as hearing a collision noise or reaching the Suspicious Threat Level. These actions are always followed from top to bottom with various settings for controlling delays and conditions allowing for further unique and believable functionality. Since this is a pretty in-depth and complex system, it will be explained in segments from very simple actions to more complex ones. Assume the following action object is called when an AI reaches the Suspicious Threat Level.
 
 ### Very Simple
 Display a debug message that reads "What was that?!" to the Unity Console.
