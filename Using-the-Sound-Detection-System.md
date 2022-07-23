@@ -11,7 +11,7 @@ The Sound Detection System has two components; the main Sound Detection script t
 # Sound Detection System
 The Sound Detection System is what allows AI the ability to hear sounds and detect noises made by Attract Modifiers. AI need to have a Emerald AI Sound Detection component applied to it in order to use the sound detection features. This section explains the editors and functionalities of this component. For a detailed guide on adding a Emerald AI Sound Detection component to your AI, please see the section *(Link Needed)*.
 
-The sound detection system and its settings are split into 2 sections of settings with each of the 3 Threat Levels having their own settings.
+The sound detection system and its settings are split into 2 sections (Sound Detection Info and Sound Detection Settings) with each of the 3 Threat Levels (Unaware, Suspicious, and Aware) having their own settings.
 
 ### Sound Detection Info
 The Sound Detection Info gives real-time information on the AI's current threat level and its currently detected noise levels.
