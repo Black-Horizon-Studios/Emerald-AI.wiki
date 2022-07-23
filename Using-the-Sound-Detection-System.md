@@ -11,20 +11,6 @@ The Sound Detection System has two components; the main Sound Detection script t
 # Sound Detection System
 To use the Sound Detection System, ensure your AI is fully setup through the Emerald AI Setup Manager and that it is fully working with all needed animations and settings.
 
-## Step 1
-Attach an EmeraldAISoundDetection script to your AI by going to the bottom of your AI and pressing the Add Component button.
-
-![](https://i.imgur.com/CxP9pBU.png)
-
-To make things easier to edit, you can drag the newly added component as the top component on your AI.
-
-![](https://i.imgur.com/yFOTSF3.png)
-
-![](https://i.imgur.com/zrTsRcV.png)
-
-## Step 2
-After you have added the Sound Detection System to your AI, you will see the script as a whole. This guide will break the script down in 3 sections:
-
 ### Sound Detection Info
 The Sound Detection Info gives real-time information on the AI's current threat level and its currently detected noise levels.
 
@@ -45,12 +31,6 @@ Suspicious - This will only be triggered once and after an AI has reached a Susp
 Aware - This will only be triggered once and after an AI has reached a Threat Level of Aware. It will not trigger again until after the AI has engaged with a target or if it has reached the Aware Level.
 
 ![](https://i.imgur.com/OTgg6Jr.png)
-
-## Step 3
-Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This allows users to set different kinds of actions that the AI can do all within one Action Data object. Delays and conditions in between each action can further help create unique and believable functionality. This data can be shared between multiple AI. Various example Action Data objects are included to help users get started. 
-
-## Step 4
-When a target is within an AI's Detection Radius, it will automatically be added to the AI's Sound Detection System so its noise level can be tracked. Multiple targets can be tracked at once and each target's noise data is stored. All targets will contribute to the AI's Noise Detection Level. When one of an of AI's Threat Level thresholds is met, it will invoke the action for that Threat Level.
 
 # Actions
 Since this is a pretty in-depth and complex system, it will be explained in segments from very simple actions to more complex ones. Assume the following action object is called when an AI reaches the Suspicious Threat Level.
@@ -79,3 +59,25 @@ Display a debug message that reads "What was that?!" to the Unity Console, play 
 Display a debug message that reads "What was that?!" to the Unity Console, have the AI enter its combat state (allowing it to equip its weapon and use its combat animations), delay the next action by 1 second, set it to use its run animations, generate 2 waypoints within a radius of 5 units of loudest detected target waiting 2 seconds in between each waypoint, wait with a condition for the AI to finish reaching all waypoints, exit its combat state (allowing it to unequip its weapon and use its non-combat animations), reset all other settings back to their defaults, and then display a debug message that reads "Hmm...guess I'm hearing things..." to the Unity Console.
 
 ![](https://i.imgur.com/sJZK8tk.png)
+
+# Adding the Sound Detection System to an AI
+
+## Step 1
+Attach an EmeraldAISoundDetection script to your AI by going to the bottom of your AI and pressing the Add Component button.
+
+![](https://i.imgur.com/CxP9pBU.png)
+
+To make things easier to edit, you can drag the newly added component as the top component on your AI.
+
+![](https://i.imgur.com/yFOTSF3.png)
+
+![](https://i.imgur.com/zrTsRcV.png)
+
+## Step 2
+After you have added the Sound Detection System to your AI, you will see the script as a whole. This guide will break the script down in 3 sections:
+
+## Step 3
+Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This allows users to set different kinds of actions that the AI can do all within one Action Data object. Delays and conditions in between each action can further help create unique and believable functionality. This data can be shared between multiple AI. Various example Action Data objects are included to help users get started. 
+
+## Step 4
+When a target is within an AI's Detection Radius, it will automatically be added to the AI's Sound Detection System so its noise level can be tracked. Multiple targets can be tracked at once and each target's noise data is stored. All targets will contribute to the AI's Noise Detection Level. When one of an of AI's Threat Level thresholds is met, it will invoke the action for that Threat Level.
