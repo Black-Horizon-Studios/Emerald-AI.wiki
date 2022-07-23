@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/7pkgbov.gif)
 
-Emerald AI's Sound Detection system is an external component that gives AI the ability to hear unseen targets by tracking their noise levels. When targets are heard, their movement and velocity is tracked to simulate noise levels for nearby AI to detect. As a target is moving, their sound level is stored and incrementally raises any nearby AI's Threat Level. Depending on the Threat Level an AI reaches, it will trigger a list of modular user set actions (such as move to the loudest target's position or generate a new waypoint to get a better look at what might be making noises).
+Emerald AI's Sound Detection system is an external component that gives AI the ability to hear unseen targets by tracking their noise levels. When targets are enter an AI's Detection Radius, their movement and velocity are tracked to simulate noise levels. As a target is moving, their sound level is stored and incrementally raises any nearby AI's Threat Level. Depending on the Threat Level an AI reaches, it will trigger a list of modular user set actions (such as move to the loudest target's position or generate a few new waypoints to get a better look at what might be making noises).
 
 The Sound Detection System has two components; the main Sound Detection script that is responsible for calculating noises and detecting noisy targets and a modifier script called Attract Modifier that extends the sound detection system for even more functionality. This section will be broken down into two sections, one for each script. It's best to start with the Sound Detection System section first as this is required to use an Attract Modifier.
 
