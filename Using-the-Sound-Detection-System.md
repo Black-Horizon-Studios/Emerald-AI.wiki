@@ -26,6 +26,12 @@ The Sound Detection Settings gives users control over how often sound detection 
 ### Threat Levels
 There are 3 threat levels with each being triggered when the Current Noise Level value threshold is met.
 
+| Threat Level  | Description |
+| ------------- | ------------- |
+| Unaware  | This will only be triggered after an AI has become suspicious or aware or if its target has been lost or too quite to be detected.  |
+| Suspicious  | This will only be triggered once and after an AI has reached a Suspicious Level. It will not trigger again until after the AI has engaged with a target or if it has reached the Suspicious Level.  |
+| Aware  | This will only be triggered once and after an AI has reached a Threat Level of Aware. It will not trigger again until after the AI has engaged with a target or if it has reached the Aware Level.  |
+
 Unaware - This will only be triggered after an AI has become suspicious or aware or if its target has been lost or too quite to be detected.
 
 Suspicious - This will only be triggered once and after an AI has reached a Suspicious Level. It will not trigger again until after the AI has engaged with a target or if it has reached the Suspicious Level.
