@@ -24,7 +24,7 @@ The Sound Detection Settings gives users control over how often sound detection 
 ![](https://i.imgur.com/BTeiRGc.png)
 
 ### Threat Levels
-There are 3 threat levels with each being triggered when the Current Noise Level value threshold is met.
+There are 3 threat levels with each being triggered when the Current Noise Level value threshold is met. When a target is within an AI's Detection Radius, it will automatically be added to the AI's Sound Detection System so its noise level can be tracked. Multiple targets can be tracked at once and each target's noise data is stored. All targets will contribute to the AI's Noise Detection Level. When an AI's Threat Level thresholds is met, it will invoke the action for that Threat Level.
 
 | Threat Level  | Description |
 | ------------- | ------------- |
