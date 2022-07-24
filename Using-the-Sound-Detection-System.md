@@ -99,7 +99,7 @@ Display a debug message that reads "What was that?!" to the Unity Console, have 
 # Adding the Sound Detection System to an AI
 Ensure your AI is fully setup through the Emerald AI Setup Manager and that it is fully working with all needed animations and settings. If you have not done this yet, please see the [Setting up an AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-New-AI) section.
 
-## Step 1
+## Adding the Sound Detection System - Step 1
 Attach an EmeraldAISoundDetection script to your AI by going to the bottom of your AI and pressing the Add Component button.
 
 ![](https://i.imgur.com/CxP9pBU.png)
@@ -114,7 +114,7 @@ Select the Emerald AI Sound Detection component so that it is visible like below
 
 ![](https://i.imgur.com/dmwbhsh.png)
 
-## Step 2
+## Adding the Sound Detection System - Step 2
 After adding a new Emerald AI Sound Detection component, each of the action slots will be blank. These action slots control what actions the AI takes when each Threat Level is met. An Action Object holds a list of actions that the AI will follow in order.
 
 ![](https://i.imgur.com/71mFLpS.png)
@@ -123,7 +123,7 @@ Assign an Action Object to each slot. While starting off and familiarizing yours
 
 ![](https://i.imgur.com/ao8yzFl.png)
 
-## Step 3
+## Adding the Sound Detection System - Step 3
 After the AI has an Emerald AI Sound Detection component and Action Objects assigned for each Threat Level, it has sound detection capabilities. Users can fine tune the Sound Detection Settings to suit their needs. 
 
 Note: The higher the Check Increment, the more accurate the sound detection process will be. The Min Velocity Threshold controls the minimum velocity will be needed to increase an AI's Threat Level and Current Detected Noise Level (CDNL). When this happens, the AI's CDNL will be increased by the Attention Rate. If all detect targets' velocity is below the Min Velocity Threshold, it will decrease the CDNL by the Attention Falloff.
