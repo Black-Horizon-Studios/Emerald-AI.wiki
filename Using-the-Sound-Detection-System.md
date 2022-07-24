@@ -132,3 +132,5 @@ Note: The higher the Check Increment, the more accurate the sound detection proc
 An AI's levels update in real-time which can be seen in the Sound Detection Info within the editor. This can further help users finetune their Sound Detection Settings.
 
 ![](https://i.imgur.com/IKn1Sxg.png)
+
+# Using an Attract Modifier
