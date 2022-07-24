@@ -94,7 +94,7 @@ Display a debug message that reads "What was that?!" to the Unity Console, have 
 ![](https://i.imgur.com/sJZK8tk.png)
 
 # Adding the Sound Detection System to an AI
-To use the Sound Detection System, ensure your AI is fully setup through the Emerald AI Setup Manager and that it is fully working with all needed animations and settings.
+Ensure your AI is fully setup through the Emerald AI Setup Manager and that it is fully working with all needed animations and settings. If you have not done this yet, please see the [Setting up an AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-New-AI) section.
 
 ## Step 1
 Attach an EmeraldAISoundDetection script to your AI by going to the bottom of your AI and pressing the Add Component button.
@@ -108,7 +108,9 @@ To make things easier to edit, you can drag the newly added component as the top
 ![](https://i.imgur.com/zrTsRcV.png)
 
 ## Step 2
-After you have added the Sound Detection System to your AI, you will see the script as a whole. This guide will break the script down in 3 sections:
+After you have added the Sound Detection System to your AI, you will see Emerald AI Sound Detection editor as shown below. However, each of the action slots will be blank. These action slots control what actions the AI takes when each Threat Level is met.
+
+![](https://i.imgur.com/dmwbhsh.png)
 
 ## Step 3
 Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This allows users to set different kinds of actions that the AI can do all within one Action Data object. Delays and conditions in between each action can further help create unique and believable functionality. This data can be shared between multiple AI. Various example Action Data objects are included to help users get started. 
