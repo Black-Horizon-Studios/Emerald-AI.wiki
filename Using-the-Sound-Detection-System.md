@@ -6,6 +6,12 @@ Emerald AI's Sound Detection system is an external component that gives AI the a
 
 ![](https://i.imgur.com/7pkgbov.gif)
 
+# Table of Contents
+* [Sound Detection System]
+[Sound Detection System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Example-Scenes
+   * [Sound Detection Info]
+[Sound Detection Info]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Example-Scenes
+
 # Sound Detection System
 The Sound Detection System is what allows AI the ability to hear sounds and detect noises made by Attract Modifiers. AI need to have a Emerald AI Sound Detection component applied to it in order to use the sound detection features. This section explains the editors and functionalities of this component. For a detailed guide on adding a Emerald AI Sound Detection component to your AI, please see the section *(Link Needed)*.
 
