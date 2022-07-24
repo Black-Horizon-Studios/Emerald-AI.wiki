@@ -127,5 +127,9 @@ Note: The higher the Check Increment, the more accurate the sound detection proc
 
 ![](https://i.imgur.com/wOMMLTW.png)
 
+An AI's levels update in real-time which can be seen in the Sound Detection Info within the editor. This can further help users finetune their sound detection settings.
+
+![](https://i.imgur.com/IKn1Sxg.png)
+
 ## Step 4
-When a target is within an AI's Detection Radius, it will automatically be added to the AI's Sound Detection System so its noise level can be tracked. Multiple targets can be tracked at once and each target's noise data is stored. All targets will contribute to the AI's Noise Detection Level. When one of an of AI's Threat Level thresholds is met, it will invoke the action for that Threat Level.
+
