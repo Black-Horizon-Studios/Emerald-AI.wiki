@@ -21,7 +21,10 @@ Emerald AI's Sound Detection system is an external component that gives AI the a
    * [Step 1]
    * [Step 2]
    * [Step 3]
-   * [Step 4]
+* [Using an Attract Modifier]
+   * [Step 1]
+   * [Step 2]
+   * [Step 3]
 
 [Sound Detection System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detection-System#sound-detection-system
 [Sound Detection Info]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detection-System#sound-detection-info
@@ -130,6 +133,3 @@ Note: The higher the Check Increment, the more accurate the sound detection proc
 An AI's levels update in real-time which can be seen in the Sound Detection Info within the editor. This can further help users finetune their sound detection settings.
 
 ![](https://i.imgur.com/IKn1Sxg.png)
-
-## Step 4
-
