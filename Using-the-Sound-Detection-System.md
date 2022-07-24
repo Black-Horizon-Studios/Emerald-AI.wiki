@@ -112,16 +112,20 @@ Select the Emerald AI Sound Detection component so that it is visible like below
 ![](https://i.imgur.com/dmwbhsh.png)
 
 ## Step 2
-After adding a new Emerald AI Sound Detection component, each of the action slots will be blank. These action slots control what actions the AI takes when each Threat Level is met.
+After adding a new Emerald AI Sound Detection component, each of the action slots will be blank. These action slots control what actions the AI takes when each Threat Level is met. An Action Object holds a list of actions that the AI will follow in order.
 
 ![](https://i.imgur.com/71mFLpS.png)
 
-Assign an Action Object to each slot. While starting off and familiarizing yourself with the Sound Detection System, it is recommend to use the included example Action Objects. Assign the Unaware action object, to the Unaware action slot, the Suspicious action object, to the Suspicious action slot, and the Aware action object, to the Aware action slot
+Assign an Action Object to each slot. While starting off and familiarizing yourself with the Sound Detection System, it is recommend to use the included example Action Objects. Assign the Unaware action object, to the Unaware action slot, the Suspicious action object, to the Suspicious action slot, and the Aware action object, to the Aware action slot.
 
 ![](https://i.imgur.com/ao8yzFl.png)
 
 ## Step 3
-Each Threat Level has its own Action Data that holds a list of actions that the AI will follow in order. This allows users to set different kinds of actions that the AI can do all within one Action Data object. Delays and conditions in between each action can further help create unique and believable functionality. This data can be shared between multiple AI. Various example Action Data objects are included to help users get started. 
+After the AI has an Emerald AI Sound Detection component and Action Objects assigned for each Threat Level, it has sound detection capabilities. Users can fine tune the Sound Detection Settings to suit their needs. 
+
+Note: The higher the Check Increment, the more accurate the sound detection process will be. The Min Velocity Threshold controls the minimum velocity will be needed to increase an AI's Threat Level and Current Detected Noise Level.
+
+![](https://i.imgur.com/wOMMLTW.png)
 
 ## Step 4
 When a target is within an AI's Detection Radius, it will automatically be added to the AI's Sound Detection System so its noise level can be tracked. Multiple targets can be tracked at once and each target's noise data is stored. All targets will contribute to the AI's Noise Detection Level. When one of an of AI's Threat Level thresholds is met, it will invoke the action for that Threat Level.
