@@ -8,8 +8,9 @@ Emerald AI's Sound Detection system is an external component that gives AI the a
 
 # Table of Contents
 * [Sound Detection System]
-[Sound Detection System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Example-Scenes
    * [Sound Detection Info]
+
+[Sound Detection System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Example-Scenes
 [Sound Detection Info]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Example-Scenes
 
 # Sound Detection System
