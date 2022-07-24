@@ -123,7 +123,7 @@ Assign an Action Object to each slot. While starting off and familiarizing yours
 ## Step 3
 After the AI has an Emerald AI Sound Detection component and Action Objects assigned for each Threat Level, it has sound detection capabilities. Users can fine tune the Sound Detection Settings to suit their needs. 
 
-Note: The higher the Check Increment, the more accurate the sound detection process will be. The Min Velocity Threshold controls the minimum velocity will be needed to increase an AI's Threat Level and Current Detected Noise Level.
+Note: The higher the Check Increment, the more accurate the sound detection process will be. The Min Velocity Threshold controls the minimum velocity will be needed to increase an AI's Threat Level and Current Detected Noise Level (CDNL). When this happens, the AI's CDNL will be increased by the Attention Rate. If all detect targets' velocity is below the Min Velocity Threshold, it will decrease the CDNL by the Attention Falloff.
 
 ![](https://i.imgur.com/wOMMLTW.png)
 
