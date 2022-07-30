@@ -137,4 +137,4 @@ An AI's levels update in real-time which can be seen in the Sound Detection Info
 # Using an Attract Modifier
 The Attract Modifier will attract all AI that are within range and invoke the 'Attraction Actions'. The object the Attract Modifier is attached to will be the source of attraction. This system is intended to extend the functionality of the Sound Detection component by allowing certain objects, collisions, and custom calls to attract nearby AI.
 
-![](https://i.imgur.com/30z67ch.png)
+![](https://i.imgur.com/ZZviuU1.png)
