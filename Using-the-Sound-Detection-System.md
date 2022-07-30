@@ -53,7 +53,7 @@ The Sound Detection Info gives real-time information on the AI's current threat 
 ![](https://i.imgur.com/IKn1Sxg.png)
 
 ### Sound Detection Settings
-The Sound Detection Settings gives users control over how often sound detection calculations are made, the minimum needed velocity, the how quickly noise level will raise, and how quickly the noise level will fall.
+The Sound Detection Settings gives users control over how often sound detection calculations are made, the minimum needed velocity, the how quickly noise level will raise, and how quickly the noise level will fall. There's also an option to control how often an AI can detect Attract Modifiers.
 
 ![](https://i.imgur.com/iPCEZio.png)
 
