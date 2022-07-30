@@ -74,27 +74,27 @@ Action Objects are a list of modular actions an AI will make when certain sound 
 ### Very Simple
 Display a debug message that reads "What was that?!" to the Unity Console.
 
-![](https://i.imgur.com/30OFyxd.png)
+![](https://i.imgur.com/UJnICeD.png)
 
 ### Simple
 Display a debug message that reads "What was that?!" to the Unity Console, move to the loudest detected target, and then wait 3 seconds.
 
-![](https://i.imgur.com/qLiDPvC.png)
+![](https://i.imgur.com/o0dD99j.png)
 
 ### Intermediate
 Display a debug message that reads "What was that?!" to the Unity Console, play an emote animation with an ID of 1, delay the next action by 1 second, move to the loudest detected target, and then wait 3 seconds.
 
-![](https://i.imgur.com/BToMUgb.png)
+![](https://i.imgur.com/5v5Oq2A.png)
 
 ### Advanced
-Display a debug message that reads "What was that?!" to the Unity Console, play an emote animation with an ID of 1, delay the next action by 1 second, generate 2 waypoints within a radius of 5 units of loudest detected target waiting 2 seconds in between each waypoint, wait with a condition for the AI to finish reaching all waypoints, and then display a debug message that reads "Hmm...guess I'm hearing things..." to the Unity Console.
+Display a debug message that reads "What was that?!" to the Unity Console, play an emote animation with an ID of 1, delay the next action by 1 second, generate 2 waypoints within a radius of 5 units of loudest detected target waiting 2 seconds in between each waypoint, wait for the AI to finish reaching all waypoints, and then display a debug message that reads "Hmm...guess I'm hearing things..." to the Unity Console.
 
-![](https://i.imgur.com/ZGcO99n.png)
+![](https://i.imgur.com/HHZkltq.png)
 
 ### Complex
-Display a debug message that reads "What was that?!" to the Unity Console, have the AI enter its combat state (allowing it to equip its weapon and use its combat animations), delay the next action by 1 second, set it to use its run animations, generate 2 waypoints within a radius of 5 units of loudest detected target waiting 2 seconds in between each waypoint, wait with a condition for the AI to finish reaching all waypoints, exit its combat state (allowing it to unequip its weapon and use its non-combat animations), reset all other settings back to their defaults, and then display a debug message that reads "Hmm...guess I'm hearing things..." to the Unity Console.
+Display a debug message that reads "What was that?!" to the Unity Console, have the AI enter its combat state (allowing it to equip its weapon and use its combat animations), delay the next action by 1 second, set it to use its run animations, generate 2 waypoints within a radius of 5 units of loudest detected target waiting 2 seconds in between each waypoint, wait for the AI to finish reaching all waypoints, exit its combat state (allowing it to unequip its weapon and use its non-combat animations), reset all other settings back to their defaults, and then display a debug message that reads "Hmm...guess I'm hearing things..." to the Unity Console.
 
-![](https://i.imgur.com/sJZK8tk.png)
+![](https://i.imgur.com/0T7wzTn.png)
 
 # Adding the Sound Detection System to an AI
 Ensure your AI is fully setup through the Emerald AI Setup Manager and that it is fully working with all needed animations and settings. If you have not done this yet, please see the [Setting up an AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-New-AI) section.
