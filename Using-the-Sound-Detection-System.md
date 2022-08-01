@@ -22,7 +22,7 @@ Emerald AI's Sound Detection system is an external component that gives AI the a
    * [Step 2 - Assigning Action Objects]
    * [Step 3 - Adjusting the Sound Detection Settings]
 * [Using an Attract Modifier]
-   * [Step 1]
+   * [Step 1 - Adding an Attract Modifier to a Gameobject]
    * [Step 2]
    * [Step 3]
 
@@ -138,3 +138,18 @@ An AI's levels update in real-time which can be seen in the Sound Detection Info
 The Attract Modifier will attract AI that are within range and invoke the 'Attraction Actions'. The object the Attract Modifier is attached to will be the source of attraction. This system is intended to extend the functionality of the Sound Detection component by allowing certain objects, collisions, and custom calls to attract nearby AI.
 
 ![](https://i.imgur.com/PwqO0ZJ.png)
+
+## Step 1 - Adding an Attract Modifier to a Gameobject
+Attach an AttractModifier script to your AI by going to the bottom of your AI, pressing the Add Component button, searching for the AttractModifier script, and selecting it.
+
+![](https://i.imgur.com/7M8zXd3.png)
+
+## Step 2 - Specifying the Emerald AI Layers
+After you have added an AttractModifier to your object, you will need to specify your Emerald AI Layer. When the AttractModifier is triggered, it will send information to all detected AI with this layer that are in range.
+
+![](https://i.imgur.com/BDqYaz0.png)
+
+## Step 3 - Assigning an Action Object
+Next, you will need to assign an Action Object 
+
+## Step 4 - Adjusting the Attract Modifier Settings
