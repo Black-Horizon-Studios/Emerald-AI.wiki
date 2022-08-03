@@ -105,7 +105,7 @@ Display a debug message that reads "What was that?!" to the Unity Console, have 
 Ensure your AI is fully setup through the Emerald AI Setup Manager and that it is fully working with all needed animations and settings. If you have not done this yet, please see the [Setting up an AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-New-AI) section.
 
 ## Step 1 - Adding the Emerald AI Sound Detector component
-Find the SoundDetector script by searching for Sound Detector within the Project tab. Drag and drop it at the top of your AI.
+Find the SoundDetector script by searching for SoundDetector within the Project tab. Drag and drop it at the top of your AI.
 
 ![](https://i.imgur.com/wG5Q6Fv.gif)
 
@@ -130,12 +130,12 @@ An AI's levels update in real-time which can be seen in the Info within the edit
 # Using an Attract Modifier
 The Attract Modifier will attract AI that are within range and invoke the 'Attract Reaction'. The object the Attract Modifier is attached to will be the source of attraction. This system is intended to extend the functionality of the Sound Detector component by allowing certain objects, collisions, and custom calls to attract nearby AI.
 
-![](https://i.imgur.com/PwqO0ZJ.png)
+![](https://i.imgur.com/OOAm2wt.png)
 
 ## Step 1 - Adding an Attract Modifier to a Gameobject
-Attach an AttractModifier script to your AI by going to the bottom of your AI, pressing the Add Component button, searching for the AttractModifier script, and selecting it.
+Find the AttractModifier script by searching for AttractModifier within the Project tab. Drag and drop it at the top of your AI.
 
-![](https://i.imgur.com/7M8zXd3.png)
+![](https://i.imgur.com/DeTT4yB.gif)
 
 ## Step 2 - Specifying the Emerald AI Layers
 After you have added an AttractModifier to your object, you will need to specify your Emerald AI Layer. When the AttractModifier is triggered, it will send information to all detected AI with this layer that are in range.
@@ -143,6 +143,9 @@ After you have added an AttractModifier to your object, you will need to specify
 ![](https://i.imgur.com/BDqYaz0.png)
 
 ## Step 3 - Assigning a Reaction Object
-Next, you will need to assign a Reaction Object 
+Next, you will need to assign a Reaction Object. For this tutorial, just using one of the included Move To Attract Source (Attract Modifier) example.
+
+![](https://i.imgur.com/gEI93YJ.png)
 
 ## Step 4 - Adjusting the Attract Modifier Settings
+Adjust the Attract Modifier settings as needed. There are options to have the Attract Modifier triggered OnStart, OnTrigger, OnCollision, and with a custom call. Ensure you have a rigidbody component on your game object if your Attract Modifier will be using OnTrigger or OnCollision.
