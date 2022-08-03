@@ -1,6 +1,6 @@
 # Using the Sound Detection System
 
-**(Emerald AI's Sound Detection system is an upcoming feature that will be available with the v3.2 update. Some names or information may change slightly prior to this update being live)**
+**(Emerald AI's Sound Detector System is an upcoming feature that will be available with the v3.2 update. Some names or information may change slightly prior to this update being live)**
 
 Emerald AI's Sound Detector is an external component that gives AI the ability to hear unseen targets by tracking their noise levels. When targets enter an AI's Detection Radius, their movement and velocity are tracked to simulate noise levels. As a target is moving, their sound level is stored and incrementally raises any nearby AI's Threat Amount and when all targets are slow enough, it will lower any nearby AI's Threat Amount. Depending on the Threat Amount an AI reaches, it will trigger a list of modular user set reactions.
 
@@ -8,8 +8,8 @@ Emerald AI's Sound Detector is an external component that gives AI the ability t
 
 # Table of Contents
 * [Sound Detector System]
-   * [Sound Detector Info]
-   * [Sound Detector Settings]
+   * [Sound Detection Info]
+   * [Sound Detection Settings]
    * [Threat Levels]
 * [Reaction Objects]
    * [Very Simple Example]
@@ -28,8 +28,8 @@ Emerald AI's Sound Detector is an external component that gives AI the ability t
    * [Step 4 - Adjusting the Attract Modifier Settings]
 
 [Sound Detector System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#sound-detector-system
-[Sound Detector Info]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#sound-detector-info
-[Sound Detector Settings]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#sound-detector-settings
+[Sound Detection Info]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detection-System#sound-Detection-info
+[Sound Detection Settings]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#sound-Detection-settings
 [Threat Levels]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#threat-levels
 [Reaction Objects]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#reaction-objects
 [Very Simple Example]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#very-simple
@@ -48,7 +48,7 @@ Emerald AI's Sound Detector is an external component that gives AI the ability t
 [Step 4 - Adjusting the Attract Modifier Settings]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#step-4---adjusting-the-attract-modifier-settings
 
 # Sound Detector System
-The Sound Detector System is what allows AI the ability to hear sounds and detect noises made by Attract Modifiers. AI need to have a Emerald AI Sound Detector component applied to it in order to use the sound detector features. This section explains the editors and functionalities of this component. For a detailed guide on adding a Emerald AI Sound Detector component to your AI, please see the section *(Link Needed)*.
+The Sound Detector System is what allows AI the ability to hear sounds and detect noises made by Attract Modifiers. AI need to have a Emerald AI Sound Detector component applied to it in order to use the sound detector features. This section explains the editors and functionalities of this component. For a detailed guide on adding a Emerald AI Sound Detector component to your AI, please see the section [Adding the Sound Detector System to an AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#adding-the-sound-detector-system-to-an-ai).
 
 The sound detector system and its settings are split into 2 sections (Sound Detection Info and Sound Detection Settings) with each of the 3 Threat Levels (Unaware, Suspicious, and Aware) having their own settings.
 
