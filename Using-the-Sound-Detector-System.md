@@ -109,29 +109,23 @@ Find the SoundDetector script by searching for Sound Detector within the Project
 
 ![](https://i.imgur.com/wG5Q6Fv.gif)
 
-Select the Sound Detector component so that it is visible like below.
-
-![](https://i.imgur.com/dmwbhsh.png)
-
 ## Step 2 - Assigning Reaction Objects
 After adding a new Sound Detector component, each of the reaction slots will be blank. These reaction slots control what reactions the AI takes when each Threat Level is met. A Reaction Object holds a list of reactions that the AI will follow in order.
 
-![](https://i.imgur.com/71mFLpS.png)
-
 Assign a Reaction Object to each slot. While starting off and familiarizing yourself with the Sound Detector System, it is recommend to use the included example Reaction Objects. Assign the Unaware reaction object, to the Unaware reaction slot, the Suspicious reaction object, to the Suspicious reaction slot, and the Aware reaction object, to the Aware reaction slot.
 
-![](https://i.imgur.com/ao8yzFl.png)
+![](https://i.imgur.com/txtbRxw.png)
 
 ## Step 3 - Adjusting the Sound Detector Settings
-After the AI has an Emerald AI Sound Detector component and Reaction Objects assigned for each Threat Level, it has sound detector capabilities. Users can fine tune the Sound Detector Settings to suit their needs. 
+After the AI has a Sound Detector component and Reaction Objects assigned for each Threat Level, it has sound detector capabilities. Users can fine tune the Sound Detector Settings to suit their needs. 
 
 Note: The higher the Check Increment, the more accurate the sound detector process will be. The Min Velocity Threshold controls the minimum velocity will be needed to increase an AI's Threat Level and Current Detected Noise Level (CDNL). When this happens, the AI's CDNL will be increased by the Attention Rate. If all detect targets' velocity is below the Min Velocity Threshold, it will decrease the CDNL by the Attention Falloff.
 
-![](https://i.imgur.com/iPCEZio.png)
+![](https://i.imgur.com/knJrkIZ.png)
 
 An AI's levels update in real-time which can be seen in the Info within the editor. This can further help users finetune their Sound Detector Settings.
 
-![](https://i.imgur.com/IKn1Sxg.png)
+![](https://i.imgur.com/m1FmTcz.png)
 
 # Using an Attract Modifier
 The Attract Modifier will attract AI that are within range and invoke the 'Attract Reaction'. The object the Attract Modifier is attached to will be the source of attraction. This system is intended to extend the functionality of the Sound Detector component by allowing certain objects, collisions, and custom calls to attract nearby AI.
