@@ -71,7 +71,7 @@ There are 3 threat levels with each being triggered when the Current Threat Amou
 | Suspicious  | Suspicious will only be triggered once and after an AI has reached a Suspicious Threat Level. It will not trigger again until after the AI has engaged with a target or if it has reached the Unaware Threat Level.  |
 | Aware  | Aware will only be triggered once and after an AI has reached an Aware Threat Level. It will not trigger again until after the AI has engaged with a target or if it has reached the Unaware Threat Level.  |
 
-![](https://i.imgur.com/OTgg6Jr.png)
+![](https://i.imgur.com/k37x6BE.png)
 
 # Reaction Objects
 Reaction Objects are a list of modular reaction an AI will make when certain sound related mechanics happen, such as hearing a collision noise or reaching different Threat Levels. These reaction are always followed from top to bottom with various settings for controlling delays and conditions allowing for further unique and believable functionality. Since this is a pretty in-depth and complex system, it will be explained in segments from very simple reaction to more complex ones. Assume the following Reaction Object is called when an AI reaches the Suspicious Threat Level.
