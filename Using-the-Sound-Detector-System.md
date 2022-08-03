@@ -2,7 +2,7 @@
 
 **(Emerald AI's Sound Detector System is an upcoming feature that will be available with the v3.2 update. Some names or information may change slightly prior to this update being live)**
 
-Emerald AI's Sound Detector is an external component that gives AI the ability to hear unseen targets by tracking their noise levels. When targets enter an AI's Detection Radius, their movement and velocity are tracked to simulate noise levels. As a target is moving, their sound level is stored and incrementally raises any nearby AI's Threat Amount and when all targets are slow enough, it will lower any nearby AI's Threat Amount. Depending on the Threat Amount an AI reaches, it will trigger a list of modular user set reactions.
+Emerald AI's Sound Detector is an external component that gives AI the ability to hear unseen targets by tracking their noise levels. When player targets enter an AI's Detection Radius, their movement and velocity are tracked to simulate noise levels. As a target is moving, their sound level is stored and incrementally raises any nearby AI's Threat Amount and when all targets are slow enough, it will lower any nearby AI's Threat Amount. Depending on the Threat Amount an AI reaches, it will trigger a list of modular user set reactions.
 
 ![](https://i.imgur.com/7pkgbov.gif)
 
@@ -24,7 +24,7 @@ Emerald AI's Sound Detector is an external component that gives AI the ability t
 * [Using an Attract Modifier]
    * [Step 1 - Adding an Attract Modifier to a Gameobject]
    * [Step 2 - Specifying the Emerald AI Layers]
-   * [Step 3 - Assigning an Reaction Object]
+   * [Step 3 - Assigning a Reaction Object]
    * [Step 4 - Adjusting the Attract Modifier Settings]
 
 [Sound Detector System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#sound-detector-system
@@ -44,16 +44,16 @@ Emerald AI's Sound Detector is an external component that gives AI the ability t
 [Using an Attract Modifier]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#using-an-attract-modifier
 [Step 1 - Adding an Attract Modifier to a Gameobject]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#step-1---adding-an-attract-modifier-to-a-gameobject
 [Step 2 - Specifying the Emerald AI Layers]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#step-2---specifying-the-emerald-ai-layers
-[Step 3 - Assigning an Reaction Object]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#step-3---assigning-an-reaction-object
+[Step 3 - Assigning a Reaction Object]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#step-3---assigning-a-reaction-object
 [Step 4 - Adjusting the Attract Modifier Settings]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#step-4---adjusting-the-attract-modifier-settings
 
 # Sound Detector System
-The Sound Detector System is what allows AI the ability to hear sounds and detect noises made by Attract Modifiers. AI need to have a Emerald AI Sound Detector component applied to it in order to use the sound detector features. This section explains the editors and functionalities of this component. For a detailed guide on adding a Emerald AI Sound Detector component to your AI, please see the section [Adding the Sound Detector System to an AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#adding-the-sound-detector-system-to-an-ai).
+The Sound Detector System is what allows AI the ability to hear sounds and detect noises made by Attract Modifiers. AI need to have a Sound Detector component applied to it in order to use the sound detector features. This section explains the editors and functionalities of this component. For a detailed guide on adding a Sound Detector component to your AI, please see the section [Adding the Sound Detector System to an AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#adding-the-sound-detector-system-to-an-ai).
 
 The sound detector system and its settings are split into 2 sections (Sound Detection Info and Sound Detection Settings) with each of the 3 Threat Levels (Unaware, Suspicious, and Aware) having their own settings.
 
 ### Info
-The Sound Detector Info gives real-time information on the AI's current threat level and its currently detected noise levels.
+The Sound Detector Info gives real-time information on the AI's Current Threat Level and its Currently Threat Amount.
 
 ![](https://i.imgur.com/m1FmTcz.png)
 
@@ -67,14 +67,14 @@ There are 3 threat levels with each being triggered when the Current Threat Amou
 
 | Threat Level  | Description |
 | ------------- | ------------- |
-| Unaware  | This will only be triggered after an AI has become suspicious or aware or if its target has been lost or too quite to be detected.  |
-| Suspicious  | This will only be triggered once and after an AI has reached a Suspicious Level. It will not trigger again until after the AI has engaged with a target or if it has reached the Suspicious Level.  |
-| Aware  | This will only be triggered once and after an AI has reached a Threat Level of Aware. It will not trigger again until after the AI has engaged with a target or if it has reached the Aware Level.  |
+| Unaware  | Unaware will only be triggered after an AI has become Suspicious or Aware. This can happen after a target has been lost or is too quite to be detected. This should be used for resetting an AI back to its original settings, given they've been modified with a Reaction Object.  |
+| Suspicious  | Suspicious will only be triggered once and after an AI has reached a Suspicious Threat Level. It will not trigger again until after the AI has engaged with a target or if it has reached the Unaware Threat Level.  |
+| Aware  | Aware will only be triggered once and after an AI has reached an Aware Threat Level. It will not trigger again until after the AI has engaged with a target or if it has reached the Unaware Threat Level.  |
 
 ![](https://i.imgur.com/OTgg6Jr.png)
 
 # Reaction Objects
-Reaction Objects are a list of modular reaction an AI will make when certain sound related mechanics happen, such as hearing a collision noise or reaching the Suspicious Threat Level. These reaction are always followed from top to bottom with various settings for controlling delays and conditions allowing for further unique and believable functionality. Since this is a pretty in-depth and complex system, it will be explained in segments from very simple reaction to more complex ones. Assume the following Reaction Object is called when an AI reaches the Suspicious Threat Level.
+Reaction Objects are a list of modular reaction an AI will make when certain sound related mechanics happen, such as hearing a collision noise or reaching different Threat Levels. These reaction are always followed from top to bottom with various settings for controlling delays and conditions allowing for further unique and believable functionality. Since this is a pretty in-depth and complex system, it will be explained in segments from very simple reaction to more complex ones. Assume the following Reaction Object is called when an AI reaches the Suspicious Threat Level.
 
 ### Very Simple
 Display a debug message that reads "What was that?!" to the Unity Console.
@@ -101,11 +101,11 @@ Display a debug message that reads "What was that?!" to the Unity Console, have 
 
 ![](https://i.imgur.com/lfYFfV6.png)
 
-# Adding the Sound Detection System to an AI
+# Adding the Sound Detector System to an AI
 Ensure your AI is fully setup through the Emerald AI Setup Manager and that it is fully working with all needed animations and settings. If you have not done this yet, please see the [Setting up an AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-New-AI) section.
 
-## Step 1 - Adding the Emerald AI Sound Detection component
-Attach an EmeraldAISoundDetection script to your AI by going to the bottom of your AI and pressing the Add Component button.
+## Step 1 - Adding the Emerald AI Sound Detector component
+Attach an SoundDetector script to your AI by going to the bottom of your AI and pressing the Add Component button.
 
 ![](https://i.imgur.com/CxP9pBU.png)
 
@@ -115,32 +115,32 @@ To make things easier to edit, you can minimize the component by clicking it and
 
 ![](https://i.imgur.com/zrTsRcV.png)
 
-Select the Emerald AI Sound Detection component so that it is visible like below.
+Select the Sound Detector component so that it is visible like below.
 
 ![](https://i.imgur.com/dmwbhsh.png)
 
 ## Step 2 - Assigning Reaction Objects
-After adding a new Emerald AI Sound Detection component, each of the reaction slots will be blank. These reaction slots control what reactions the AI takes when each Threat Level is met. An Reaction Object holds a list of reactions that the AI will follow in order.
+After adding a new Sound Detector component, each of the reaction slots will be blank. These reaction slots control what reactions the AI takes when each Threat Level is met. A Reaction Object holds a list of reactions that the AI will follow in order.
 
 ![](https://i.imgur.com/71mFLpS.png)
 
-Assign an Reaction Object to each slot. While starting off and familiarizing yourself with the Sound Detection System, it is recommend to use the included example Reaction Objects. Assign the Unaware reaction object, to the Unaware reaction slot, the Suspicious reaction object, to the Suspicious reaction slot, and the Aware reaction object, to the Aware reaction slot.
+Assign a Reaction Object to each slot. While starting off and familiarizing yourself with the Sound Detector System, it is recommend to use the included example Reaction Objects. Assign the Unaware reaction object, to the Unaware reaction slot, the Suspicious reaction object, to the Suspicious reaction slot, and the Aware reaction object, to the Aware reaction slot.
 
 ![](https://i.imgur.com/ao8yzFl.png)
 
-## Step 3 - Adjusting the Sound Detection Settings
-After the AI has an Emerald AI Sound Detection component and Reaction Objects assigned for each Threat Level, it has sound detection capabilities. Users can fine tune the Sound Detection Settings to suit their needs. 
+## Step 3 - Adjusting the Sound Detector Settings
+After the AI has an Emerald AI Sound Detector component and Reaction Objects assigned for each Threat Level, it has sound detector capabilities. Users can fine tune the Sound Detector Settings to suit their needs. 
 
-Note: The higher the Check Increment, the more accurate the sound detection process will be. The Min Velocity Threshold controls the minimum velocity will be needed to increase an AI's Threat Level and Current Detected Noise Level (CDNL). When this happens, the AI's CDNL will be increased by the Attention Rate. If all detect targets' velocity is below the Min Velocity Threshold, it will decrease the CDNL by the Attention Falloff.
+Note: The higher the Check Increment, the more accurate the sound detector process will be. The Min Velocity Threshold controls the minimum velocity will be needed to increase an AI's Threat Level and Current Detected Noise Level (CDNL). When this happens, the AI's CDNL will be increased by the Attention Rate. If all detect targets' velocity is below the Min Velocity Threshold, it will decrease the CDNL by the Attention Falloff.
 
 ![](https://i.imgur.com/iPCEZio.png)
 
-An AI's levels update in real-time which can be seen in the Sound Detection Info within the editor. This can further help users finetune their Sound Detection Settings.
+An AI's levels update in real-time which can be seen in the Info within the editor. This can further help users finetune their Sound Detector Settings.
 
 ![](https://i.imgur.com/IKn1Sxg.png)
 
 # Using an Attract Modifier
-The Attract Modifier will attract AI that are within range and invoke the 'Attract Reaction'. The object the Attract Modifier is attached to will be the source of attraction. This system is intended to extend the functionality of the Sound Detection component by allowing certain objects, collisions, and custom calls to attract nearby AI.
+The Attract Modifier will attract AI that are within range and invoke the 'Attract Reaction'. The object the Attract Modifier is attached to will be the source of attraction. This system is intended to extend the functionality of the Sound Detector component by allowing certain objects, collisions, and custom calls to attract nearby AI.
 
 ![](https://i.imgur.com/PwqO0ZJ.png)
 
@@ -154,7 +154,7 @@ After you have added an AttractModifier to your object, you will need to specify
 
 ![](https://i.imgur.com/BDqYaz0.png)
 
-## Step 3 - Assigning an Reaction Object
-Next, you will need to assign an Reaction Object 
+## Step 3 - Assigning a Reaction Object
+Next, you will need to assign a Reaction Object 
 
 ## Step 4 - Adjusting the Attract Modifier Settings
