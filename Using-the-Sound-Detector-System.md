@@ -105,15 +105,9 @@ Display a debug message that reads "What was that?!" to the Unity Console, have 
 Ensure your AI is fully setup through the Emerald AI Setup Manager and that it is fully working with all needed animations and settings. If you have not done this yet, please see the [Setting up an AI](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Creating-a-New-AI) section.
 
 ## Step 1 - Adding the Emerald AI Sound Detector component
-Attach an SoundDetector script to your AI by going to the bottom of your AI and pressing the Add Component button.
+Find the SoundDetector script by searching for Sound Detector within the Project tab. Drag and drop it at the top of your AI.
 
-![](https://i.imgur.com/CxP9pBU.png)
-
-To make things easier to edit, you can minimize the component by clicking it and then dragging the it as the top component on your AI.
-
-![](https://i.imgur.com/yFOTSF3.png)
-
-![](https://i.imgur.com/zrTsRcV.png)
+![](https://i.imgur.com/wG5Q6Fv.gif)
 
 Select the Sound Detector component so that it is visible like below.
 
