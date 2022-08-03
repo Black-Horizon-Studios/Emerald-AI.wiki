@@ -38,6 +38,7 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
    * [Using the Built-in IK System]
    * [Setting up Non-AI Targets]
    * [Setting up Custom Damage with Emerald AI]
+   * [Using the Sound Detector System]
 
 ### Troubleshooting
    * [Identifying Detection Issues]
@@ -140,3 +141,4 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
 [Using the Built-in IK System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Built-in-IK-System#using-the-built-in-ik-system
 [Setting up Non-AI Targets]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-Non-AI-Targets#setting-up-non-ai-targets
 [Setting up Custom Damage with Emerald AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-Custom-Damage-with-Emerald-AI#setting-up-custom-damage-with-emerald-ai
+[Using the Sound Detector System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#using-the-sound-detector-systemhttps://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#using-the-sound-detector-system
