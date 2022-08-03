@@ -53,17 +53,17 @@ The Sound Detector System is what allows AI the ability to hear sounds and detec
 The sound detector system and its settings are split into 2 sections (Sound Detection Info and Sound Detection Settings) with each of the 3 Threat Levels (Unaware, Suspicious, and Aware) having their own settings.
 
 ### Info
-The Sound Detection Info gives real-time information on the AI's current threat level and its currently detected noise levels.
+The Sound Detector Info gives real-time information on the AI's current threat level and its currently detected noise levels.
 
 ![](https://i.imgur.com/m1FmTcz.png)
 
 ### Settings
-The Sound Detection Settings gives users control over how often sound detection calculations are made, the minimum needed velocity, the how quickly noise level will raise, and how quickly the noise level will fall. There's also an option to control how often an AI can detect [Attract Modifiers](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detection-System#using-an-attract-modifier).
+The Sound Detector Settings gives users control over how often sound detection calculations are made, the minimum needed velocity, the how quickly noise level will raise, and how quickly the noise level will fall. There's also an option to control how often an AI can detect [Attract Modifiers](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detection-System#using-an-attract-modifier).
 
 ![](https://i.imgur.com/knJrkIZ.png)
 
 ### Threat Levels
-There are 3 threat levels with each being triggered when the Current Noise Level value threshold is met. When a target is within an AI's Detection Radius, it will automatically be added to the AI's Sound Detection System so its noise level can be tracked. Multiple targets can be tracked at once and each target's noise data is stored. All targets will contribute to the AI's Noise Detection Level. When an AI's Threat Level thresholds is met, it will invoke the reaction for that Threat Level.
+There are 3 threat levels with each being triggered when the Current Threat Amount value threshold is met. When a target is within an AI's Detection Radius, it will automatically be added to the AI's Sound Detector so its noise level can be tracked. Multiple player targets can be tracked at once and each target's noise data is stored. All targets will contribute to the AI's Current Threat Amount. When an AI's Threat Level thresholds is met, it will invoke the reaction for that Threat Level.
 
 | Threat Level  | Description |
 | ------------- | ------------- |
