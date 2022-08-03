@@ -4,7 +4,7 @@
 
 Emerald AI's Sound Detector is an external component that gives AI the ability to hear unseen targets by tracking their noise levels. When player targets enter an AI's Detection Radius, their movement and velocity are tracked to simulate noise levels. As a target is moving, their sound level is stored and incrementally raises any nearby AI's Threat Amount and when all targets are slow enough, it will lower any nearby AI's Threat Amount. Depending on the Threat Amount an AI reaches, it will trigger a list of modular user set reactions.
 
-![](https://i.imgur.com/7pkgbov.gif)
+![](https://i.imgur.com/5r4tQ1d.png)
 
 # Table of Contents
 * [Sound Detector System]
