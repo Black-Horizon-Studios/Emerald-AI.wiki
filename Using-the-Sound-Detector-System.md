@@ -8,8 +8,8 @@ Emerald AI's Sound Detector is an external component that gives AI the ability t
 
 # Table of Contents
 * [Sound Detector System]
-   * [Sound Detection Info]
-   * [Sound Detection Settings]
+   * [Info]
+   * [Settings]
    * [Threat Levels]
 * [Reaction Objects]
    * [Very Simple Example]
@@ -28,8 +28,8 @@ Emerald AI's Sound Detector is an external component that gives AI the ability t
    * [Step 4 - Adjusting the Attract Modifier Settings]
 
 [Sound Detector System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#sound-detector-system
-[Sound Detection Info]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detection-System#sound-Detection-info
-[Sound Detection Settings]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#sound-Detection-settings
+[Info]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#info
+[Settings]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#settings
 [Threat Levels]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#threat-levels
 [Reaction Objects]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#reaction-objects
 [Very Simple Example]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#very-simple
