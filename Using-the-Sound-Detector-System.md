@@ -132,8 +132,6 @@ The Attract Modifier will attract AI that are within range and invoke the 'Attra
 
 ![](https://i.imgur.com/7pkgbov.gif)
 
-![](https://i.imgur.com/OOAm2wt.png)
-
 ## Step 1 - Adding an Attract Modifier to a Gameobject
 Find the AttractModifier script by searching for AttractModifier within the Project tab. Drag and drop it at the top of your AI.
 
@@ -151,3 +149,5 @@ Next, you will need to assign a Reaction Object. For this tutorial, just using o
 
 ## Step 4 - Adjusting the Attract Modifier Settings
 Adjust the Attract Modifier settings as needed. There are options to have the Attract Modifier triggered OnStart, OnTrigger, OnCollision, and with a custom call. Ensure you have a rigidbody component on your game object if your Attract Modifier will be using OnTrigger or OnCollision.
+
+![](https://i.imgur.com/OOAm2wt.png)
