@@ -1,4 +1,4 @@
-# Using the Sound Detection System
+# Using the Sound Detector System
 
 **(Emerald AI's Sound Detector System is an upcoming feature that will be available with the v3.2 update. Some names or information may change slightly prior to this update being live)**
 
