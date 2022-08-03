@@ -58,7 +58,7 @@ The Sound Detector Info gives real-time information on the AI's Current Threat L
 ![](https://i.imgur.com/m1FmTcz.png)
 
 ### Settings
-The Sound Detector Settings gives users control over how often sound detection calculations are made, the minimum needed velocity, the how quickly noise level will raise, and how quickly the noise level will fall. There's also an option to control how often an AI can detect [Attract Modifiers](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detection-System#using-an-attract-modifier).
+The Sound Detector Settings gives users control over how often sound detection calculations are made, the minimum needed velocity, the how quickly noise level will raise, and how quickly the noise level will fall. There's also an option to control how often an AI can detect [Attract Modifiers](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#using-an-attract-modifier).
 
 ![](https://i.imgur.com/knJrkIZ.png)
 
