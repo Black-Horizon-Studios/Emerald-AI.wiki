@@ -74,7 +74,9 @@ There are 3 threat levels with each being triggered when the Current Threat Amou
 ![](https://i.imgur.com/k37x6BE.png)
 
 # Reaction Objects
-Reaction Objects are a list of modular reaction an AI will make when certain sound related mechanics happen, such as hearing a collision noise or reaching different Threat Levels. These reaction are always followed from top to bottom with various settings for controlling delays and conditions allowing for further unique and believable functionality. Since this is a pretty in-depth and complex system, it will be explained in segments from very simple reaction to more complex ones. Assume the following Reaction Object is called when an AI reaches the Suspicious Threat Level.
+Reaction Objects are a list of modular reactions an AI will make when certain sound related mechanics happen, such as hearing a collision noise or reaching different Threat Levels. These reaction are always followed from top to bottom with various settings for controlling delays and conditions allowing for further unique and believable functionality. Since this is a pretty in-depth and complex system, it will be explained in segments from very simple reaction to more complex ones. Assume the following Reaction Object is called when an AI reaches the Suspicious Threat Level.
+
+![](https://i.imgur.com/TNJ4Wrs.png)
 
 ### Very Simple
 Display a debug message that reads "What was that?!" to the Unity Console.
