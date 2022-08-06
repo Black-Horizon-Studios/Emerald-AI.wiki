@@ -76,7 +76,7 @@ There are 3 threat levels with each being triggered when the Current Threat Amou
 # Reaction Objects
 Reaction Objects are a list of modular reactions an AI will make when certain sound related mechanics happen, such as hearing a collision noise or reaching different Threat Levels. These reaction are always followed from top to bottom with various settings for controlling delays and conditions allowing for further unique and believable functionality.
 
-## Creating a Reaction Object
+### Creating a Reaction Object
 A Reaction Object can be created by right clicking in the Project area and going to Create>Emerald AI>Create>Reaction Object
 
 ![](https://i.imgur.com/lv8yUbA.png)
