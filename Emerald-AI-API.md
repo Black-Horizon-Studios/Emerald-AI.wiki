@@ -2,7 +2,7 @@
 Emerald AI has tons of API that can be accessed to allow for added functionality, custom mechanics, and more. 
 
 ## Table of Contents
-* [Getting Started](#Getting-Started-using-Emerald-AIs-API)
+* [Getting Started using Emerald AI's API](#Getting-Started-using-Emerald-AIs-API)
 * [Damaging an AI](#damaging-an-ai)
 * [General API](#General-API)
    * [OverrideCombatTarget](#OverrideCombatTarget)
