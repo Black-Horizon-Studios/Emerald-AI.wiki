@@ -2,7 +2,7 @@
 Emerald AI has tons of API that can be accessed to allow for added functionality, custom mechanics, and more. 
 
 ## Table of Contents
-* [Getting Started using Emerald AI's API](#Getting-Started-using-Emerald-AIs-API)
+* [Getting Started with Emerald AI's API](#Getting-Started-with-Emerald-AIs-API)
 * [Damaging an AI](#damaging-an-ai)
 * [General API](#General-API)
    * [OverrideCombatTarget](#OverrideCombatTarget)
@@ -101,7 +101,7 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
 
 &emsp;
 
-# Getting Started using Emerald AI's API
+# Getting Started with Emerald AI's API
 In order for Emerald AI's API to be accessed via code, users must reference their AI’s EmeraldAISystem component. Once this is accessed, users will need to find the EmeraldAIEventsManager that holds all of the AI’s API. 
 It is recommended that you use the EmeraldAI namespace at the top of your scripts to make accessing the Emerald AI scripts easier using:
 ```c#
