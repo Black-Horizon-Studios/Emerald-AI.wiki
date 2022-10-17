@@ -2,7 +2,6 @@
 Emerald AI has tons of API that can be accessed to allow for added functionality, custom mechanics, and more. 
 
 ## Table of Contents
-* [Table of Contents](#table-of-contents)
 * [Getting Started]
 * [Damaging an AI](#damaging-an-ai)
 * [General API](#General-API)
