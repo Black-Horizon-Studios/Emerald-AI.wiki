@@ -3,7 +3,7 @@ Emerald AI has tons of API that can be accessed to allow for added functionality
 
 ## Table of Contents
 * [Table of Contents](#table-of-contents)
-* [Getting Started](#getting-started)
+* [Getting Started]
 * [Damaging an AI](#damaging-an-ai)
 * [General API](#General-API)
    * [OverrideCombatTarget](#OverrideCombatTarget)
@@ -941,3 +941,5 @@ EventsManager.UpdateHealth(int MaxHealth, int CurrentHealth)
 ```
 
 ***
+
+[Getting Started]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Emerald-AI-API#getting-started
