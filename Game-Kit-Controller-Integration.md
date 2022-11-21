@@ -37,7 +37,7 @@ void DamageGameKitController (int DamageAmount)
 {
    if (GetComponent<health>() != null)
    {
-      GetComponent<health>().setDamage((float)DamageAmount, Vector3.forward, this.transform.position, this.gameObject, this.gameObject, true, false);
+      GetComponent<health>().setDamage((float)DamageAmount, Vector3.forward, this.transform.position, this.gameObject, this.gameObject, true, false, false, false, true, false, 0, 0);
    }
 }
 ```
