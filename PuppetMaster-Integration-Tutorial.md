@@ -44,4 +44,4 @@ Next, go to your AI's (Emerald AI) Animator Controller and paste the states you 
 ## Step 7
 The AI should now be working with PuppetMaster. Test the AI out to ensure everything is working correctly. The AI should be able to be knocked down with ragdoll physics and get back up.
 
-**Note: Because the Layer Collision Matrix is project dependent, you may need to adjust these based on what Puppet Master suggests. These will be visible in the form of error in the Unity Console from PuppetMaster.**
+**Note: Because the Layer Collision Matrix is project dependent, you may need to adjust these based on what PuppetMaster suggests. These will be visible in the form of error in the Unity Console from PuppetMaster.**
