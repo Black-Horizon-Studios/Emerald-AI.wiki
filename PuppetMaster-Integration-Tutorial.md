@@ -7,6 +7,8 @@ First, users will need to import the included PuppetMaster Support (UnityPackage
 
 ![](https://i.imgur.com/6GwFzmN.png)
 
+After you have imported the PuppetMaster Support (UnityPackage) file, you should see the following.
+
 ![](https://i.imgur.com/ZbKWQPP.png)
 
 ## Step 2
