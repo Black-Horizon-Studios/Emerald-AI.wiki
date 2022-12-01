@@ -68,6 +68,7 @@
 
 
 ### Asset Integration Tutorials
+* [PuppetMaster Integration Tutorial]
 * [(STP) Survival Template PRO Integration]
 * [Invector Integration]
 * [Game Kit Controller Integration]
@@ -140,3 +141,4 @@
 [Setting up Non-AI Targets]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-Non-AI-Targets#setting-up-non-ai-targets
 [Setting up Custom Damage with Emerald AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-Custom-Damage-with-Emerald-AI#setting-up-custom-damage-with-emerald-ai
 [Using the Sound Detector System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#using-the-sound-detector-systemhttps://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#using-the-sound-detector-system
+[PuppetMaster Integration Tutorial]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/PuppetMaster-Integration-Tutorial#puppetmaster-integration-tutorial
