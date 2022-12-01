@@ -16,7 +16,7 @@ Find the gameobject containing your Emerald AI Editor and apply a Location Based
 ![](https://i.imgur.com/2WLGjV1.png)
 
 ## Step 4
-Find the PMEmeraldAIExtension script and assign it to the gameobject containing your Emerald AI Editor. This stops certain functionality when the AI is unbalanced or killed.
+Find the PMEmeraldAIExtension script and assign it to the gameobject containing your Emerald AI Editor. This stops certain functionality when the AI is unbalanced or killed. You can manually assign the PuppetMaster components or the script will attempt to automatically find them.
 
 ![](https://i.imgur.com/FY4ECwf.png)
 
