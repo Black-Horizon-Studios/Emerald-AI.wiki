@@ -15,7 +15,16 @@ Find the gameobject containing your Emerald AI Editor and apply a Location Based
 Find the PMEmeraldAIExtension script and assign it to the gameobject containing your Emerald AI Editor. This stops certain functionality when the AI is unbalanced or killed.
 
 ## Step 5
-PuppetMaster requires certain Animation States be added to an AI's Animator Controller. All you have to do is find the Humanoid Puppet (included with PuppetMaster) and 
+PuppetMaster requires certain Animation States be added to an AI's Animator Controller. All you have to do is find the Humanoid Puppet (included with PuppetMaster), select the BehaviorPuppet and BehaviorFall states, and copy them.
+
+![](https://i.imgur.com/TiFNiZX.png)
+
+![](https://i.imgur.com/oZTqRcF.png)
 
 ## Step 6
+Next, go to your AI's Animator Controller and paste the states you just copied. You will need to manually change the PuppetMaster animations through these states if you want to customize the animations (as recommended by PuppetMaster).
+
+![](https://i.imgur.com/TfeK69d.png)
+
+## Step 7
 The AI should now be working with PuppetMaster. Test the AI out to ensure everything is working correctly. The AI should be able to be knocked down with ragdoll physics and get back up.
