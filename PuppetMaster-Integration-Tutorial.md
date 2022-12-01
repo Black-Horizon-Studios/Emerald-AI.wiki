@@ -3,7 +3,9 @@ This tutorial will help users get Emerald AI working with PuppetMaster. This all
 **Note: Emerald AI 3.2.1 or above is required for this tutorial.**
 
 ## Step 1
-First, users will need to import the included PuppetMaster Support UnityPackage file. Ensure that you have PuppetMaster within your project before importing. This will add additional items to PuppetMaster Support folder. It is recommended that users test out the included PuppetMaster Example scene to see how things work and are setup.
+First, users will need to import the included PuppetMaster Support (UnityPackage) file. Ensure that you have PuppetMaster within your project before importing. This will add additional items to PuppetMaster Support folder. It is recommended that users test out the included PuppetMaster Example scene to see how things work and are setup.
+
+![](https://i.imgur.com/6GwFzmN.png)
 
 ## Step 2
 Select the desired AI and set it up as PuppetMaster recommends. This will add additional PuppetMaster components and place your Emerald AI agent within a Puppet parent.
