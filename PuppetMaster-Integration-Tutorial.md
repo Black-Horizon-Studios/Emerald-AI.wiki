@@ -34,7 +34,9 @@ PuppetMaster requires certain Animation States be added to an AI's Animator Cont
 ![](https://i.imgur.com/oZTqRcF.png)
 
 ## Step 6
-Next, go to your AI's (Emerald AI) Animator Controller and paste the states you just copied. You will need to manually change the PuppetMaster animations through these states if you want to customize the animations (as recommended by PuppetMaster).
+Next, go to your AI's (Emerald AI) Animator Controller and paste the states you just copied. 
+
+**Note: You will need to manually change the PuppetMaster animations through these states if you want to customize the animations (as recommended by PuppetMaster). These animations may not be compatible with your model so ensure they work. If your AI cannot stand up, or goes continuously through the floor, it most likely means the animations will need to be swapped out for ones that are compatible.**
 
 ![](https://i.imgur.com/TfeK69d.png)
 
