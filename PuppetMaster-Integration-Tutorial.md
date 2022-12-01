@@ -13,6 +13,8 @@ Select the desired AI and set it up as PuppetMaster recommends. This will add ad
 ## Step 3
 Find the gameobject containing your Emerald AI Editor and apply a Location Based Damage component to it. Once done, press the Get Colliders button on the Location Based Damage component. This will get all the ragdoll components that were created during the PuppetMaster setup from the step above.
 
+![](https://i.imgur.com/2WLGjV1.png)
+
 ## Step 4
 Find the PMEmeraldAIExtension script and assign it to the gameobject containing your Emerald AI Editor. This stops certain functionality when the AI is unbalanced or killed.
 
