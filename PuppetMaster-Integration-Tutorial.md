@@ -1,3 +1,4 @@
+# PuppetMaster Integration Tutorial
 This tutorial will help users get Emerald AI working with PuppetMaster. This allows AI to be knocked with down ragdoll physics and get back up. 
 
 **Note: Emerald AI 3.2.1 or above is required for this tutorial.**
