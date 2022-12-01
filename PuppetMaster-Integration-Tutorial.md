@@ -7,6 +7,8 @@ First, users will need to import the included PuppetMaster Support (UnityPackage
 
 ![](https://i.imgur.com/6GwFzmN.png)
 
+![](https://i.imgur.com/ZbKWQPP.png)
+
 ## Step 2
 Select the desired AI and set it up as PuppetMaster recommends. This will add additional PuppetMaster components and place your Emerald AI agent within a Puppet parent.
 
