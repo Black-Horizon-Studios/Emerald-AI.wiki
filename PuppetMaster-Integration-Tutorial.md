@@ -8,7 +8,7 @@ First, users will need to import the included PuppetMaster Support UnityPackage 
 ## Step 2
 Select the desired AI and set it up as PuppetMaster recommends. This will add additional PuppetMaster components and place your Emerald AI agent within a Puppet parent. 
 
-##Step 3
+## Step 3
 Find the gameobject containing your Emerald AI Editor and apply a Location Based Damage component to it. Once done, press the Get Colliders button on the Location Based Damage component. This will get all the ragdoll components that were created during the PuppetMaster setup from the step above.
 
 ## Step 4
