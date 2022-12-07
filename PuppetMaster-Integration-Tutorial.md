@@ -42,9 +42,9 @@ Next, go to your AI's (Emerald AI) Animator Controller and paste the states you 
 ![](https://i.imgur.com/TfeK69d.png)
 
 ## Step 7
-Since AI who use PuppetMaster have to use the Location Based Damage component, you will need to follow [This Step](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Location-Based-Damage#step-3) if you would like to apply custom damage.
+Since AI who use PuppetMaster have to use the Location Based Damage (LBD) component, you will need to follow [This Step](https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-Location-Based-Damage#step-3) if you would like to apply custom damage to your AI. AI who use LBD use different components and code for damage.
 
-## Step 7
+## Step 8
 The AI should now be working with PuppetMaster. Test the AI out to ensure everything is working correctly. The AI should be able to be knocked down with ragdoll physics and get back up.
 
 **Note: Because the Layer Collision Matrix is project dependent, you may need to adjust these based on what PuppetMaster suggests. These will be visible in the form of error in the Unity Console from PuppetMaster.**
