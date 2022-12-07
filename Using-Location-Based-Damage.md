@@ -31,8 +31,3 @@ If you would like to create an impact effect at the position the AI's collider i
 ```c#
 hit.collider.GetComponent<EmeraldAI.LocationBasedDamageArea>().CreateImpactEffect(hit.point);
 ```
-
-## Step 4
-Ensure that your AI's Death Type is set to Ragdoll (Located under AI's Settings>Combat>Combat Actions) as the AI will need the components within the AI when it dies to create a ragdoll effect. 
-
-![](https://i.imgur.com/eTBoEbW.png)
