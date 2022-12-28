@@ -38,7 +38,7 @@ Find the vProjectileControl script within your projects and open it. This code s
 //Emerald AI Damage
 if (hitInfo.collider.gameObject.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
 {                       
-   hitInfo.collider.gameObject.GetComponent<EmeraldAI.EmeraldAISystem>().Damage(damage.damageValue, EmeraldAI.EmeraldAISystem.TargetType.Player);
+   hitInfo.collider.gameObject.GetComponent<EmeraldAI.EmeraldAISystem>().Damage((int)damage.damageValue, EmeraldAI.EmeraldAISystem.TargetType.Player);
 }
 ```
 
@@ -48,7 +48,7 @@ Find the vExplosive script within your projects and open it. This code should be
 //Emerald AI Damage
 if (colliders[i].gameObject.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
 {                      
-   colliders[i].gameObject.GetComponent<EmeraldAI.EmeraldAISystem>().Damage(damage.damageValue, EmeraldAI.EmeraldAISystem.TargetType.Player);
+   colliders[i].gameObject.GetComponent<EmeraldAI.EmeraldAISystem>().Damage((int)damage.damageValue, EmeraldAI.EmeraldAISystem.TargetType.Player);
 }
 ```
 
