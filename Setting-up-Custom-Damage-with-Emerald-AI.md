@@ -19,6 +19,9 @@ Damage (int DamageAmount, TargetType AttackersTargetType, Transform YourTargetsT
 ```
 
 An example of this could look something like the following. It is important that you use EmeraldAI.EmeraldAISystem.TargetType.Player so the AI know that the target they are attacking is a player. Not doing so can cause detection issues.
+
+*Note:* YourTargetReference is referring to the target from a collision or raycast that comes from something like a player's weapon.
+
 ```c#
 //Damages an AI to the YourTargetReference object
 if (YourTargetReference.GetComponent<EmeraldAI.EmeraldAISystem>() != null)
