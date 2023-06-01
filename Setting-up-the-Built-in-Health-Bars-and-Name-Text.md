@@ -13,7 +13,9 @@ Set the following up according to your project.
 * UI Layers (should be your Player's layer)
 
 ## Step 3
-You can now choose to enable Auto Create Health Bars and/or Display AI Name. In doing so, you will enable further options for these settings. Adjust these as needed. Note: An AI's name is taken from the AI Name variable located under AI's Settings>Stats tab.
+You can now choose to enable Auto Create Health Bars and/or Display AI Name. In doing so, you will enable further options for these settings. Adjust these as needed. 
+
+**Note:** An AI's name is taken from the AI Name variable located under AI's Settings>Stats tab.
 
 ![](https://imgur.com/AZtmdCH.png)
 
