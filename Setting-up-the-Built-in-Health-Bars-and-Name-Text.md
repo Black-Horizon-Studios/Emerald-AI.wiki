@@ -21,6 +21,8 @@ You can now choose to enable Auto Create Health Bars and/or Display AI Name. In 
 Test out your scene to ensure everything is working correctly. If not, double check your layer and tag settings have been setup correctly. Also, ensure that the health bars and/or name text settings have been enabled.
 
 ## Step 5 (Optional)
-Emerald AI's build-in name text also supports Markup formats which allow you to adjust the color, size, and styling of different portions of text. This can be done by including your Markup format within the AI's name. For example, if you want your AI's name text color to be yellow, you would do the following: "<Color=yellow>Your AI Name</color>"
+Emerald AI's build-in name text also supports Markup formats which allow you to adjust the color, size, and styling of different portions of text. This can be done by including your Markup format within the AI's name. For example, if you want your AI's name text color to be yellow, you would do the following:
+
+![](https://i.imgur.com/gjjuLJQ.png)
 
 For more information, and a detailed guide on this feature, you can see Unity's official guide here: [https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/StyledText.html](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/StyledText.html)
