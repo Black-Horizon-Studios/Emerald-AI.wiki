@@ -39,6 +39,7 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
    * [Setting up Non-AI Targets]
    * [Setting up Custom Damage with Emerald AI]
    * [Using the Sound Detector System]
+   * [Setting up the Built in Health Bars and Name Text]
 
 ### Troubleshooting
    * [Identifying Detection Issues]
@@ -144,3 +145,4 @@ Emerald AI can be found on the Asset Store: [Get Emerald AI](https://assetstore.
 [Setting up Custom Damage with Emerald AI]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-Custom-Damage-with-Emerald-AI#setting-up-custom-damage-with-emerald-ai
 [Using the Sound Detector System]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#using-the-sound-detector-systemhttps://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Using-the-Sound-Detector-System#using-the-sound-detector-system
 [PuppetMaster Integration Tutorial]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/PuppetMaster-Integration-Tutorial#puppetmaster-integration-tutorial
+[Setting up the Built in Health Bars and Name Text]: https://github.com/Black-Horizon-Studios/Emerald-AI/wiki/Setting-up-the-Built-in-Health-Bars-and-Name-Text
