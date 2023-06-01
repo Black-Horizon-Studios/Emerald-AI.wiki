@@ -1,5 +1,5 @@
 # Setting up the Built-in Health Bars and Name Text
-Emerald AI features a built-in health bar and name text system. This allow an AI to have a health bar and name text displayed above them, when enabled. The health bar will react to any damage an AI receives.
+Emerald AI features a built-in health bar and name text system. This allow an AI to have a health bar and name text displayed above them, when enabled. The health bar will react to any damage an AI receives. The color, size, and style of the text can also be customized with the markup format. 
 ![](https://imgur.com/Z08Axqt.png)
 
 ## Step 1
